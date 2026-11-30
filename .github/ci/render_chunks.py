@@ -61,7 +61,8 @@ with ThreadPoolExecutor(workers) as ex:      # the pool is the queue: a free wor
 wall = time.time() - t0
 frames = sum(r or 0 for r in results)
 os.makedirs(os.path.join(clip, "segs"), exist_ok=True)
-json.dump({"runner": a.runner, "frames": frames, "seconds": round(wall, 1), "pieces": len(pieces), "workers": workers},
+cpu = next((l.split(":", 1)[1].strip() for l in open("/proc/cpuinfo") if l.startswith("model name")), "?")
+json.dump({"cpu": cpu, "runner": a.runner, "frames": frames, "seconds": round(wall, 1), "pieces": len(pieces), "workers": workers},
           open(os.path.join(clip, "segs", "timing_%d.json" % a.runner), "w"))
 print("runner %d: %d frames in %.0f s = %.1f s/frame" % (a.runner, frames, wall, wall / max(1, frames)))
 shutil.rmtree(os.path.join(clip, "parts"), ignore_errors=True)

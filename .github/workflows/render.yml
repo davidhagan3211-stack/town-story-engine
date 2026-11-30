@@ -25,8 +25,8 @@ on:
         description: "Render samples (blank = 8)"
         default: ""
       runners:
-        description: "Parallel render runners"
-        default: "15"
+        description: "Parallel render runners (20 = the most a free account runs at once)"
+        default: "20"
       workers_per_runner:
         description: "Blender processes side by side on each runner"
         default: "2"
@@ -203,9 +203,9 @@ jobs:
                                  "-of", "compact=p=0:nk=1", d + "/out.mp4"], capture_output=True, text=True).stdout.split()
           print("### %s: %d frames on %d runners" % (d.split("/")[-1], p["total_frames"], len(t)))
           print("output: %s" % " / ".join(info))
-          print("| runner | frames | render seconds | s/frame |\n|---|---|---|---|")
+          print("| runner | frames | render seconds | s/frame | CPU |\n|---|---|---|---|---|")
           for r in sorted(t, key=lambda r: r["runner"]):
-              print("| %d | %d | %.0f | %.1f |" % (r["runner"], r["frames"], r["seconds"], r["seconds"] / max(1, r["frames"])))
+              print("| %d | %d | %.0f | %.1f | %s |" % (r["runner"], r["frames"], r["seconds"], r["seconds"] / max(1, r["frames"]), r.get("cpu", "?")))
           print("\nslowest runner: %.0f s; mean %.1f s/frame per runner" %
                 (max(r["seconds"] for r in t), sum(r["seconds"] for r in t) / max(1, sum(r["frames"] for r in t))))
           EOF
