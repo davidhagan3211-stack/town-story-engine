@@ -138,6 +138,7 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--wait-minutes", type=float, default=60)
     ap.add_argument("--idea", default="", help="skip the list: use this premise")
+    ap.add_argument("--name", default="", help="folder name for --idea")
     ap.add_argument("--slot", default="Today")
     a = ap.parse_args()
     gh_out = open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a")
@@ -145,7 +146,7 @@ def main():
 
     if a.idea.strip():
         words = re.sub(r"(?i)^in this (town|world),?\s*", "", a.idea.strip()).split()
-        choice = clean([{"name": "_".join(words[:3]), "title": "", "first_line": a.idea.strip(),
+        choice = clean([{"name": a.name.strip() or "_".join(words[:3]), "title": "", "first_line": a.idea.strip(),
                          "seeds": "your own idea", "score": 0}])[0]
         how = "your own idea"
     else:

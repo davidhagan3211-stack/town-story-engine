@@ -22,6 +22,9 @@ on:
       idea:
         description: "Your own premise (blank = 5 ideas on Telegram)"
         default: ""
+      name:
+        description: "Folder name for your own idea (blank = made from the idea)"
+        default: ""
       wait_minutes:
         description: "Minutes to wait for your Telegram reply"
         default: "60"
@@ -83,9 +86,10 @@ jobs:
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           IDEA: ${{ inputs.idea }}
+          IDEA_NAME: ${{ inputs.name }}
           WAIT: ${{ inputs.wait_minutes || '60' }}
           SLOT: ${{ steps.gate.outputs.slot }}
-        run: python3 bot/pick.py --out bot_out/idea.json --wait-minutes "$WAIT" --slot "$SLOT" --idea "$IDEA"
+        run: python3 bot/pick.py --out bot_out/idea.json --wait-minutes "$WAIT" --slot "$SLOT" --idea "$IDEA" --name "$IDEA_NAME"
 
       - uses: actions/upload-artifact@v4
         if: steps.pick.outputs.skip == 'false'
@@ -155,7 +159,7 @@ jobs:
           for f in "$src"/audio/vo_raw.* "$src"/audio/music.*; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- . ':!bot_out'
+          git add -A                     # bot_out/ is git-ignored
           git status --short
           git commit -q -m "video: $NAME (daily-short bot)"
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
