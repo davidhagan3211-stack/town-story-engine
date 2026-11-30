@@ -44,8 +44,9 @@ KOKORO_FILES = {
 def edge(text, voice, speed, out_dir):
     import edge_tts
     rate = "%+d%%" % round((speed - 1.0) * 100)
+    pitch = str(settings.load()["voice"].get("edge_pitch") or "+0Hz")   # e.g. "+10Hz" (edge-tts takes Hz only)
     path = os.path.join(out_dir, "vo_raw.mp3")
-    asyncio.run(edge_tts.Communicate(text, voice, rate=rate).save(path))
+    asyncio.run(edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(path))
     if os.path.getsize(path) < 2000:
         raise RuntimeError("Microsoft sent back an empty voice file")
     return path
@@ -115,7 +116,8 @@ def make(clip, provider=None, voice=None, speed=None):
         v = (v or DEFAULT_VOICE[p]).split(" ")[0]
         try:
             path = PROVIDERS[p](text, v, speed, out_dir)
-            print("voice made with %s (%s) -> %s" % (p, v, path))
+            extra = " pitch %s" % cfg.get("edge_pitch") if p == "edge" and cfg.get("edge_pitch") else ""
+            print("voice made with %s (%s, speed %.2f%s) -> %s" % (p, v, speed, extra, path))
             return path
         except Exception as e:  # noqa: BLE001  (try the next free one)
             print("the %s voice did not work: %s" % (p, e))
