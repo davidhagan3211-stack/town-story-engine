@@ -383,6 +383,70 @@ def bug_to(a, t, stage, dur=0.6):
     a.bug_keys.append((t, max(0.0, min(3.0, stage)), dur))
 
 
+# ------------------------------------------------------------------ hair kit (2026-11-30, "one hair")
+# Baked per actor (anim chan_keys): "hairs" = how many single lie-hairs stand on top of the head (each pops up with a
+# spring as the count passes it), "mane" 0..1 = long hair down the back (0-0.55) then trailing on the floor
+# (0.55-1), "bald" 0/1 = the avatar's own hair accessories are gone (shaved). Rendered by blender_render (_hair_kit).
+HAIR_WORDS = re.compile(r"hair|cut|bun|pony|braid|bang|fringe|mohawk|afro|curl|locs|wig|mullet|pigtail|dread", re.I)
+ROOT = os.path.dirname(B)
+
+
+def hair_accessories(avatar):
+    """-> [(index, accessory)] of an avatar's hair (avatar.json accessory "hair": true, or a hair-like name)."""
+    p = os.path.join(ROOT, "assets", "avatars_classic", avatar, "avatar.json")
+    if not os.path.exists(p):
+        return []
+    accs = json.load(open(p)).get("accessories", [])
+    return [(i, ac) for i, ac in enumerate(accs)
+            if ac.get("hair", bool(HAIR_WORDS.search(ac.get("name", ""))))]
+
+
+def hair_color(avatar, default="#2a1d16"):
+    """Average colour of the avatar's hair texture (tinted), or `default` for a bald avatar."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return default
+    for _i, ac in hair_accessories(avatar):
+        tex = os.path.join(ROOT, "assets", "avatars_classic", avatar, ac.get("texture") or "")
+        if not ac.get("texture") or not os.path.exists(tex):
+            continue
+        im = Image.open(tex).convert("RGBA").resize((64, 64))
+        px = [p for p in im.getdata() if p[3] > 200 and sum(p[:3]) > 30]
+        if not px:
+            continue
+        tint = ac.get("tint", [1, 1, 1])
+        rgb = [min(255, int(sum(p[c] for p in px) / len(px) * tint[c])) for c in range(3)]
+        return "#%02x%02x%02x" % tuple(rgb)
+    return default
+
+
+def hair_init(a, info=None):
+    """Mark an actor for the hair kit (once) and set its colours: info {"color", "lie_color"}."""
+    if not hasattr(a, "hair_info"):
+        col = hair_color(a.avatar)
+        a.hair_info = {"color": col, "lie_color": col if hair_accessories(a.avatar) else "#1c1410"}
+        a.chan_keys = getattr(a, "chan_keys", {})
+    for k in ("color", "lie_color"):
+        if info and info.get(k):
+            a.hair_info[k] = info[k]
+
+
+def chan_to(a, ch, t, v, dur=0.0):
+    hair_init(a)
+    keys = a.chan_keys.setdefault(ch, [(0.0, getattr(a, ch + "_start", 0.0), 0.0)])
+    keys.append((t, v, dur))
+
+
+def chan_at(a, ch, t):
+    return anim.keyed_value(getattr(a, "chan_keys", {}).get(ch, []), t)
+
+
+def _head_top(a, t):
+    """World point at the top of the head (every avatar is drawn 5.2 studs tall), for sparkles and flying hair."""
+    return a.value("root.x", t), a.value("root.y", t), 5.2 + a.value("root.z", t)
+
+
 def _fly_layer(a):
     """Additive root.z layer from a.fly_keys [(t, height, dur)]: eased take-off/landing, a buzz bob in the air."""
     if getattr(a, "_fly_on", False):
@@ -478,6 +542,13 @@ def build_beat(plan, i):
         if name in actors:
             actors[name].fly_start = float(h)
             fly_to(actors[name], 0.0, float(h), 0.0)
+    for name, hs in (b.get("hair") or {}).items():     # "hair": {"jax": {"mane": 1, "hairs": 1, "bald": 1}}
+        if name in actors:
+            hair_init(actors[name], hs)
+            for ch in ("hairs", "mane", "bald"):
+                if ch in hs:
+                    setattr(actors[name], ch + "_start", float(hs[ch]))
+                    chan_to(actors[name], ch, 0.0, float(hs[ch]), 0.0)
     at = lambda v: _at(b, v, T0)  # noqa: E731
     dur = S.duration
     busy, falls, walkers, reactions = set(), [], [], []
@@ -742,6 +813,40 @@ def build_beat(plan, i):
                   a.value("root.yaw", t) + 90.0, face=d.get("face"))
             S.effect(t, "sfx", name="whoosh", gain=0.4)
             reactions.append((t, a))
+        elif verb == "hair":                         # {"add": 1 | "to": n, "dur"}: single lie-hairs boing up
+            hair_init(a, d)
+            n = float(d["to"]) if "to" in d else chan_at(a, "hairs", t) + float(d.get("add", 1))
+            chan_to(a, "hairs", t, n, d.get("dur", 0.18))
+            hx, hy, hz = _head_top(a, t)
+            S.effect(t, "sfx", name="boing", gain=d.get("gain", 0.7))
+            S.effect(t + 0.1, "sparkle", pos=(hx, hy, hz + 1.3), n=2, area=0.5, size=0.6)
+        elif verb == "mane":                         # {"to": 0..1, "dur"}: long hair grows down the back + floor
+            hair_init(a, d)
+            chan_to(a, "mane", t, max(0.0, min(1.0, float(d.get("to", 1.0)))), d.get("dur", 0.9))
+            S.effect(t, "sfx", name="rise", gain=0.45)
+        elif verb == "shave":                        # {"target": "jax", "until", "item": "clippers"}: buzz cut
+            tg = actors[d["target"]]
+            busy.add(d["target"])
+            t_end = at(d["until"]) if "until" in d else min(dur, t + 1.4)
+            hold_item(a, d.get("item", "clippers"), t, t_end)
+            W.face(a, t - 0.2, tg.value("root.x", t), tg.value("root.y", t) + CHEAT, scene=S)
+            _contact(S, a, tg, t - 0.2, t_end + 0.3)
+            A.loop(a, t, t_end, kind="shave")
+            if t_end < dur - 0.2:
+                A.pose(a, t_end, "neutral")
+            hair_init(tg)
+            if chan_at(tg, "mane", t) > 0:
+                chan_to(tg, "mane", t + 0.15, 0.0, max(0.2, (t_end - t) * 0.7))
+            chan_to(tg, "bald", t + max(0.2, (t_end - t) * 0.6), 1.0, 0.0)
+            chan_to(tg, "hairs", t + 0.1, 0.0, 0.0)
+            S.effect(t, "sfx", name="buzz", gain=d.get("gain", 0.55), dur=t_end - t + 0.1)
+            tt = t + 0.15
+            while tt < t_end - 0.05:                 # clumps of the target's hair fly off and land on the floor
+                hx, hy, hz = _head_top(tg, tt)
+                S.effect(tt, "hair_burst", pos=(hx, hy, hz - 0.3), color=tg.hair_info["color"],
+                         n=d.get("clumps", 7), floor=0.0)
+                tt += 0.3
+            reactions.append((t_end, tg))
         elif verb == "fly":                          # {"h": 5 (studs), "dur"}: hover with a buzz bob
             fly_to(a, t, d.get("h", 5.0), d.get("dur", 0.6))
             S.effect(t, "sfx", name="whoosh", gain=0.5)

@@ -995,6 +995,49 @@
     "verb:run",
     "prop:finish_ribbon"
    ]
+  },
+  {
+   "words": [
+    "hair",
+    "hairs",
+    "haircut"
+   ],
+   "need": [
+    "verb:hair",
+    "verb:mane",
+    "verb:shave",
+    "hair:state"
+   ]
+  },
+  {
+   "words": [
+    "bald",
+    "shiny",
+    "shaved"
+   ],
+   "need": [
+    "hair:bald",
+    "verb:shave"
+   ]
+  },
+  {
+   "words": [
+    "clippers",
+    "clipper"
+   ],
+   "need": [
+    "held:clippers",
+    "verb:shave"
+   ]
+  },
+  {
+   "words": [
+    "shave",
+    "shaving"
+   ],
+   "need": [
+    "verb:shave"
+   ]
   }
  ]
 }

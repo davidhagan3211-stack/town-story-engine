@@ -343,6 +343,17 @@ def marker(k):
     k.cyl(0.11, 0.24, (0, 0, 2.62), "#16a34a", r2=0.04, sides=12, bevel=0.0)            # nib
 
 
+def clippers(k):
+    # chunky cartoon hair clippers (about 1.8x real size): body, blade head with teeth at the top, switch, cord
+    k.box((0.72, 0.5, 1.7), (0, 0, 0.85), "#1f2937", rough=0.4, bevel=0.2)                  # body
+    k.box((0.76, 0.54, 0.35), (0, 0, 0.95), "#ef4444", rough=0.45, bevel=0.08)              # grip band
+    k.box((0.86, 0.42, 0.42), (0, 0, 1.92), "#cbd5e1", rough=0.25, bevel=0.06)              # blade head
+    for i in range(7):                                                                       # teeth
+        k.box((0.07, 0.3, 0.2), (-0.36 + i * 0.12, 0, 2.2), "#e2e8f0", rough=0.25, bevel=0.0)
+    k.box((0.22, 0.12, 0.36), (0, 0.27, 1.25), "#facc15", rough=0.5, bevel=0.04)            # switch
+    k.cyl(0.08, 0.5, (0, 0, -0.2), "#111827", sides=10, bevel=0.0)                          # cord stub
+
+
 def pool_noodle(k):
     k.cyl(0.32, 5.0, (0, 1.9, 0.32), "#f472b6", rot=(90, 0, 0), sides=10, rough=0.7, bevel=0.06)
     k.cyl(0.12, 5.02, (0, 1.9, 0.32), "#be185d", rot=(90, 0, 0), sides=10, bevel=0.0)   # hollow core
@@ -609,7 +620,7 @@ def finish_ribbon(k):
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
-    "swing_set bleachers stairs marker pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
+    "swing_set bleachers stairs marker clippers pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
     "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
 

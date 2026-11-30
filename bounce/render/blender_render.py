@@ -332,6 +332,226 @@ def _bug_update(name, st, vis, t_now):
             o.hide_render = (not vis) or w <= 0.02
 
 
+# hair kit (2026-11-30): baked "hairs" (count of single curly lie-hairs on top of the head, each springs up as the
+# count passes it), "mane" 0..1 (long hair: down the back 0-0.55, then a trail along the floor 0.55-1), "bald" 0/1
+# (the avatar's own hair accessories are hidden: shaved). Colours from the bake's "hair": {actor: {color, lie_color}}.
+import re as _re  # noqa: E402
+HAIR = {}
+HAIR_RE = _re.compile(r"hair|cut|bun|pony|braid|bang|fringe|mohawk|afro|curl|locs|wig|mullet|pigtail|dread", _re.I)
+HAIR_SPOTS = [(0.0, 0.0), (-0.45, 0.15), (0.45, -0.1), (-0.15, -0.45), (0.25, 0.42), (-0.55, -0.35),
+              (0.6, 0.3), (0.05, 0.6), (-0.4, 0.55), (0.5, -0.5), (-0.65, 0.0), (0.15, -0.65)]
+
+
+def _tube_mesh(name, pts, radii, material, sides=10):
+    import bmesh
+    me = bpy.data.meshes.new(name)
+    bm = bmesh.new()
+    rings = []
+    for i, p in enumerate(pts):
+        p = Vector(p)
+        tan = (Vector(pts[min(i + 1, len(pts) - 1)]) - Vector(pts[max(i - 1, 0)])).normalized()
+        ref = Vector((0, 1, 0)) if abs(tan.y) < 0.9 else Vector((1, 0, 0))
+        u = tan.cross(ref).normalized()
+        v = tan.cross(u).normalized()
+        rings.append([bm.verts.new(p + (u * math.cos(2 * math.pi * k / sides) + v * math.sin(2 * math.pi * k / sides))
+                                   * radii[i]) for k in range(sides)])
+    for i in range(len(rings) - 1):
+        for k in range(sides):
+            bm.faces.new((rings[i][k], rings[i][(k + 1) % sides], rings[i + 1][(k + 1) % sides], rings[i + 1][k]))
+    bm.faces.new(list(reversed(rings[0])))
+    bm.faces.new(rings[-1])
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    bm.to_mesh(me)
+    bm.free()
+    for p in me.polygons:
+        p.use_smooth = True
+    me.materials.append(material)
+    return me
+
+
+def _curly_hair_mesh(name, material):
+    """One cartoon hair, base at the origin: a stem straight up, then a curl over to the side (+x)."""
+    pts, radii = [], []
+    stem, cr = 1.05, 0.27
+    for i in range(8):
+        s = i / 7
+        pts.append((0.06 * math.sin(math.pi * s), 0.0, stem * s))
+        radii.append(0.085 - 0.012 * s)
+    for i in range(1, 15):
+        a = math.pi - 1.65 * math.pi * i / 14
+        pts.append((cr + cr * math.cos(a), 0.0, stem + cr * math.sin(a)))
+        radii.append(0.073 - 0.025 * i / 14)
+    return _tube_mesh(name, pts, radii, material)
+
+
+def _rest_bbox(ob, space=None):
+    """World (or `space` object's local) bounding box of ob at the rest pose -> (lo, hi) Vectors."""
+    mw = ob.matrix_world if space is None else space.matrix_world.inverted() @ ob.matrix_world
+    cs = [mw @ Vector(c) for c in ob.bound_box]
+    return (Vector((min(c.x for c in cs), min(c.y for c in cs), min(c.z for c in cs))),
+            Vector((max(c.x for c in cs), max(c.y for c in cs), max(c.z for c in cs))))
+
+
+def _slab(name, x0, x1, y0, y1, z0, z1, pivot, material, bevel=0.12):
+    """A bevelled box (world coords at rest) whose origin is at `pivot`, so scaling grows it from there."""
+    me = bpy.data.meshes.new(name)
+    px, py, pz = pivot
+    v = [(x0 - px, y0 - py, z0 - pz), (x1 - px, y0 - py, z0 - pz), (x1 - px, y1 - py, z0 - pz), (x0 - px, y1 - py, z0 - pz),
+         (x0 - px, y0 - py, z1 - pz), (x1 - px, y0 - py, z1 - pz), (x1 - px, y1 - py, z1 - pz), (x0 - px, y1 - py, z1 - pz)]
+    f = [(0, 3, 2, 1), (4, 5, 6, 7), (0, 1, 5, 4), (1, 2, 6, 5), (2, 3, 7, 6), (3, 0, 4, 7)]
+    me.from_pydata(v, [], f)
+    me.materials.append(material)
+    ob = bpy.data.objects.new(name, me)
+    scene.collection.objects.link(ob)
+    ob.location = pivot
+    md = ob.modifiers.new("bevel", "BEVEL")
+    md.width = min(bevel, (x1 - x0) * 0.3, (y1 - y0) * 0.3, (z1 - z0) * 0.3)
+    md.segments = 3
+    md.limit_method = "ANGLE"
+    for p in me.polygons:
+        p.use_smooth = True
+    ob.hide_render = True
+    return ob
+
+
+def _parent_keep(ob, parent):
+    ob.parent = parent
+    ob.matrix_parent_inverse = parent.matrix_world.inverted()
+
+
+def _shade(col, k):
+    c = col.lstrip("#")
+    return "#%02x%02x%02x" % tuple(max(0, min(255, int(int(c[i:i + 2], 16) * k))) for i in (0, 2, 4))
+
+
+def _hair_kit(aname, rig, info):
+    bpy.context.view_layer.update()
+    head, tor, root = rig["parts"].get("Head"), rig["parts"].get("Torso"), rig["root"]
+    if head is None or tor is None:
+        return
+    col = info.get("color", "#2a1d16")
+    lie_m = bsets.mat("%s_liehair" % aname, info.get("lie_color", col), 0.45, spec=0.5)
+    hair_m = bsets.mat("%s_mane" % aname, col, 0.55, spec=0.45)
+    lock_m = bsets.mat("%s_mane_dk" % aname, _shade(col, 0.78), 0.6, spec=0.4)
+    own = [ob for a, ob in rig.get("accessories", []) if a.get("part") == "Head"
+           and a.get("hair", bool(HAIR_RE.search(a.get("name", ""))))]
+    hlo, hhi = _rest_bbox(head, head)                       # head-local box
+    top_bald = hhi.z - 0.06
+    top_hair = max([top_bald] + [_rest_bbox(o, head)[1].z - 0.12 for o in own])
+    cx, cy = (hlo.x + hhi.x) / 2, (hlo.y + hhi.y) / 2
+    rx, ry = (hhi.x - hlo.x) / 2 * 0.55, (hhi.y - hlo.y) / 2 * 0.55
+    n = int(math.ceil(max(fr["actors"].get(aname, {}).get("hairs", 0.0) for fr in frames) - 1e-3))
+    hairs = []
+    if n > 0:
+        me = _curly_hair_mesh("%s_liehair" % aname, lie_m)
+        for i in range(min(n, len(HAIR_SPOTS))):
+            piv = bpy.data.objects.new("%s_hairpiv%d" % (aname, i), None)
+            scene.collection.objects.link(piv)
+            piv.parent = head
+            sx, sy = HAIR_SPOTS[i]
+            piv.location = (cx + sx * rx, cy + sy * ry, top_bald)
+            piv.rotation_euler = (0, 0, 0 if i == 0 else math.radians((i * 137) % 360))
+            ob = bpy.data.objects.new("%s_liehair%d" % (aname, i), me)
+            scene.collection.objects.link(ob)
+            ob.parent = piv
+            ob.hide_render = True
+            hairs.append((piv, ob, cx + sx * rx, cy + sy * ry))
+    mane = []
+    if any(fr["actors"].get(aname, {}).get("mane", 0.0) > 0 for fr in frames):
+        wlo, whi = _rest_bbox(head)
+        tlo, thi = _rest_bbox(tor)
+        hw = whi.x - wlo.x
+        mx = (wlo.x + whi.x) / 2
+        # cap: back and sides of the head (the face stays clear)
+        cap = _slab(aname + "_manecap", wlo.x - 0.1, whi.x + 0.1, wlo.y - 0.14, (wlo.y + whi.y) / 2 + 0.12,
+                    wlo.z + 0.12, whi.z + 0.1, ((wlo.x + whi.x) / 2, (wlo.y + whi.y) / 2, (wlo.z + whi.z) / 2), hair_m, 0.2)
+        _parent_keep(cap, head)
+        # fall: three locks from the back of the head to the floor (pivot at the top: grows downward)
+        ztop, yb = whi.z - 0.25, tlo.y - 0.04
+        falls = []
+        for j, (fx0, fx1) in enumerate(((-0.5, -0.17), (-0.18, 0.18), (0.17, 0.5))):
+            ob = _slab("%s_manefall%d" % (aname, j), mx + fx0 * hw * 0.95, mx + fx1 * hw * 0.95,
+                       yb - 0.42 - (0.06 if j == 1 else 0.0), yb, 0.1, ztop, (mx, yb, ztop),
+                       lock_m if j == 1 else hair_m, 0.14)
+            _parent_keep(ob, tor)
+            falls.append(ob)
+        # trail: three locks fanning out along the floor behind (pivot at the front: grows backward)
+        trails = []
+        for j, (fx0, fx1, yaw) in enumerate(((-0.5, -0.17, -7), (-0.18, 0.18, 0), (0.17, 0.5, 7))):
+            ob = _slab("%s_manetrail%d" % (aname, j), mx + fx0 * hw * 0.95, mx + fx1 * hw * 0.95,
+                       yb - 0.42 - 4.6 - (0.3 if j == 1 else 0.0), yb - 0.2, 0.02, 0.3, (mx, yb - 0.2, 0.02),
+                       lock_m if j == 1 else hair_m, 0.13)
+            ob.rotation_euler = (0, 0, math.radians(yaw))
+            _parent_keep(ob, root)
+            trails.append(ob)
+        mane = [cap, falls, trails]
+    # when each hair last reached full height (frame index), for its wobble
+    full = []
+    for i in range(len(hairs)):
+        last, seq = None, []
+        prev = 0.0
+        for fr in frames:
+            h = fr["actors"].get(aname, {}).get("hairs", 0.0)
+            if h >= i + 1 - 1e-3 and prev < i + 1 - 1e-3:
+                last = fr["t"]
+            if h < i + 1e-3:
+                last = None
+            seq.append(last)
+            prev = h
+        full.append(seq)
+    HAIR[aname] = dict(hairs=hairs, mane=mane, own=own, top=(top_bald, top_hair), full=full)
+
+
+def _back_out(u):
+    c1 = 1.70158 * 1.6
+    return 1 + (c1 + 1) * (u - 1) ** 3 + c1 * (u - 1) ** 2
+
+
+def _hair_update(name, st, vis, t_now, fi):
+    k = HAIR[name]
+    bald = st.get("bald", 0.0) >= 0.5
+    for o in k["own"]:
+        o.hide_render = (not vis) or bald
+    h = st.get("hairs", 0.0)
+    top = k["top"][0] if (bald or not k["own"]) else k["top"][1]
+    for i, (piv, ob, x, y) in enumerate(k["hairs"]):
+        u = max(0.0, min(1.0, h - i))
+        ob.hide_render = (not vis) or u <= 0.02
+        if u <= 0.02:
+            continue
+        s = _back_out(u) if u < 1 else 1.0
+        piv.scale = (max(0.05, 0.6 + 0.4 * s), max(0.05, 0.6 + 0.4 * s), max(0.001, s))
+        piv.location = (x, y, top)
+        t_full = k["full"][i][fi] if fi < len(k["full"][i]) else None
+        wob = 0.0
+        if t_full is not None and t_now >= t_full:
+            dt = t_now - t_full
+            wob = 22.0 * math.exp(-dt * 5.0) * math.sin(dt * 2 * math.pi * 4.5)
+        base_yaw = piv.rotation_euler[2]
+        piv.rotation_euler = (0.0, math.radians(wob), base_yaw)
+    if k["mane"]:
+        cap, falls, trails = k["mane"]
+        m = st.get("mane", 0.0)
+        on = vis and m > 0.01
+        cs = min(1.0, m / 0.12)
+        cap.hide_render = not on
+        cap.scale = (max(0.001, 0.8 + 0.2 * cs),) * 3
+        f = min(1.0, m / 0.55)
+        for ob in falls:
+            ob.hide_render = (not on) or f <= 0.02
+            ob.scale = (1.0, 1.0, max(0.001, f))
+        tr = max(0.0, min(1.0, (m - 0.55) / 0.45))
+        for ob in trails:
+            ob.hide_render = (not on) or tr <= 0.02
+            ob.scale = (1.0, max(0.001, tr), 1.0)
+
+
+for aname, rig in rigs.items():
+    st_any = [fr["actors"].get(aname, {}) for fr in frames]
+    if any(("hairs" in s or "mane" in s or "bald" in s) for s in st_any):
+        _hair_kit(aname, rig, (data.get("hair") or {}).get(aname, {}))
+
+
 # holes: anyone below the floor stands in a visible pit (dark hole + cracked rim chunks) that follows them
 HOLES = {}
 
@@ -590,6 +810,8 @@ def _apply_frame(scn, *_):
                 root.scale = (rad, rad, 1.0)
         if name in BUGS:
             _bug_update(name, st, vis, t_now)
+        if name in HAIR:
+            _hair_update(name, st, vis, t_now, i)
         if name in BELLY:
             g = st.get("girth", 0.0)
             BELLY[name].hide_render = (not vis) or g < 0.03

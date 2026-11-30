@@ -1,0 +1,60 @@
+# Render one test scene (bounce/scenes/*.py) on a single runner and keep the stills: a quick cloud look at a new
+# effect, prop or character (~5-10 min) without a full video render.
+#
+#   gh workflow run scene-test.yml -f scene=bounce/scenes/hairtest.py [-f env="SET=cafeteria"] [-f res=540x960]
+#   -> artifact "scene-<scene name>": frames/*.png + sheet_*.jpg (7 days)
+name: scene-test
+run-name: scene-test ${{ inputs.scene }} ${{ inputs.env }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      scene:
+        description: "Scene script, e.g. bounce/scenes/hairtest.py"
+        required: true
+      env:
+        description: "Extra environment, space separated (e.g. SET=cafeteria ONLY=clippers HANDS=1)"
+        default: ""
+      res:
+        description: "Resolution"
+        default: "540x960"
+      samples:
+        description: "Render samples"
+        default: "8"
+
+permissions:
+  contents: read
+
+env:
+  LIBGL_ALWAYS_SOFTWARE: "1"
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/actions/setup
+        with:
+          blender: "true"
+      - name: Render the scene
+        env:
+          SCENE: ${{ inputs.scene }}
+          EXTRA: ${{ inputs.env }}
+          RES: ${{ inputs.res }}
+          SAMPLES: ${{ inputs.samples }}
+        run: |
+          for kv in $EXTRA; do export "$kv"; done
+          xvfb-run -a -s "-screen 0 1280x1024x24" \
+            python bounce/run.py "$SCENE" --fps 24 --sheet-only --res "$RES" --samples "$SAMPLES" --out out
+          echo "SCENE_NAME=$(basename "$SCENE" .py)" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scene-${{ env.SCENE_NAME }}
+          path: |
+            out/frames/
+            out/sheet_*.jpg
+          retention-days: 7
+          if-no-files-found: warn

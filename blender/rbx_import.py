@@ -153,11 +153,13 @@ def import_avatar(avatar_dir, name=None):
             ob.location = conv(p["center"]) - conv(p["pivot"])
         parts[pname], joints[pname] = ob, joint
 
+    accs = []
     for a in data["accessories"]:
         tex = os.path.join(avatar_dir, a["texture"]) if a["texture"] else None
         mat = accessory_material("%s_acc_%s" % (name, a["id"]), tex, a["tint"])
         ob = make_mesh("%s_%s" % (name, a["name"]), a, mat, col)
         ob.parent = parts[a["part"]]
+        accs.append((a, ob))
 
-    return dict(root=root, joints=joints, parts=parts, collection=col, height=data.get("height", 1.0),
+    return dict(root=root, joints=joints, parts=parts, collection=col, height=data.get("height", 1.0), accessories=accs,
                 type=data.get("rig", "R6"), root_part=data.get("root_part", "Torso"), data=data)

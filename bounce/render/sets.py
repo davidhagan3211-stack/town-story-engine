@@ -1393,6 +1393,39 @@ def build_effects(data):
                     ob.scale = (s, s, s * 0.8)
                     ob.keyframe_insert("location", frame=f)
                     ob.keyframe_insert("scale", frame=f)
+        elif kind == "hair_burst":                    # hair kit: clumps fly off a head, tumble, land and stay
+            hm = mat("hair_clump_%s" % e.get("color", "#2a1d16").strip("#"), e.get("color", "#2a1d16"), rough=0.6)
+            n = e.get("n", 7)
+            last = len(data["frames"])
+            fly = max(6, int(round(e.get("dur", 1.5) * fps)))   # long enough to land from head height
+            for i in range(n):
+                bpy.ops.mesh.primitive_cube_add(size=1.0)
+                ob = bpy.context.object
+                ob.data.materials.append(hm)
+                md = ob.modifiers.new("bevel", "BEVEL")
+                md.width, md.segments = 0.06, 2
+                sz = e.get("size", 0.32) * rng.uniform(0.7, 1.3)
+                ob.scale = (sz * rng.uniform(1.4, 2.2), sz * rng.uniform(0.5, 0.9), sz * 0.45)
+                a = 2 * math.pi * (i + rng.uniform(-0.4, 0.4)) / n
+                spd = e.get("spread", 2.6) * rng.uniform(0.6, 1.2)
+                p0 = Vector(e["pos"]) + Vector((math.cos(a) * 0.4, math.sin(a) * 0.4, rng.uniform(-0.1, 0.25)))
+                v = Vector((math.cos(a) * spd, math.sin(a) * spd, rng.uniform(2.5, 4.5)))
+                floor = e.get("floor", 0.0) + 0.05
+                spin = Vector((rng.uniform(-9, 9), rng.uniform(-9, 9), rng.uniform(-6, 6)))
+                _key_life(ob, f0, last)
+                landed = None
+                for j in range(fly + 1):
+                    tt = j / fps
+                    p = p0 + v * tt + Vector((0, 0, -0.5 * 16.0 * tt * tt))
+                    if p.z <= floor or landed is not None:
+                        landed = landed or Vector((p.x, p.y, floor))
+                        ob.location = landed
+                        ob.rotation_euler = (0, 0, spin.z * 0.3)
+                    else:
+                        ob.location = p
+                        ob.rotation_euler = tuple(spin * tt)
+                    ob.keyframe_insert("location", frame=f0 + j)
+                    ob.keyframe_insert("rotation_euler", frame=f0 + j)
         elif kind == "sparkle":
             n = e.get("n", 1)
             area = e.get("area", 0.0)

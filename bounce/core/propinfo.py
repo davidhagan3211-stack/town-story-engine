@@ -48,6 +48,8 @@ PROPS = {
     "pool_noodle":  dict(size=(0.64, 5.0, 0.64), hand=True, grip=(0.0, 0.0, -1.7)),
     "oven_mitt":    dict(size=(0.9, 0.7, 1.0), hand=True),
     "mailbag":      dict(size=(1.5, 0.6, 1.4), hand=True),
+    # hair kit (2026-11-30)
+    "clippers":     dict(size=(0.8, 0.6, 2.4), hand=True, grip=(0.0, 0.0, -1.1), hold_rot=(180.0, 0.0, 180.0)),  # blade points out of the fist
     "microphone":   dict(size=(1.2, 1.2, 4.9)),
     "soccer_ball":  dict(size=(1.3, 1.3, 1.3)),
     "cereal_bowl":  dict(size=(1.6, 1.6, 0.7)),

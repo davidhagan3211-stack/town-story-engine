@@ -58,10 +58,20 @@ def _evidence(b):
             ev.update({"held:" + d.get("item", "marker"), "held:*"})
         if v == "scoop":
             ev.update({"verb:carry", "held:*"})
+        if v == "shave":                                 # hair kit: clippers in hand, the target ends up bald
+            ev.update({"held:" + d.get("item", "clippers"), "held:*", "hair:bald", "hair:state"})
     for _n, st in (b.get("bugs") or {}).items():
         st = float(st)
         if st > 0:
             ev.update({"bug:spots"} | ({"bug:antennae"} if st >= 2 else set()) | ({"bug:wings"} if st >= 3 else set()))
+    for _n, hs in (b.get("hair") or {}).items():          # hair kit state at the beat start
+        if hs.get("hairs", 0) or hs.get("mane", 0):
+            ev.add("hair:state")
+        if hs.get("bald", 0):
+            ev.add("hair:bald")
+    if any("bald" in str(av) for nm, av in (b.get("_cast") or {}).items()
+           if nm in set(b.get("place", {})) | {d.get("who") for d in b.get("do", [])}):
+        ev.add("hair:bald")                              # a bald character (e.g. principal_bald) is in the beat
     if b.get("flying"):
         ev.add("verb:fly")
     if b.get("signs"):
@@ -116,6 +126,7 @@ def check_beat(b):
 def check_plan(plan):
     out = []
     for i, b in enumerate(plan["beats"]):
+        b = dict(b, _cast=plan.get("cast", {}))
         m, w, x = check_beat(b)
         out.append((i, m, w, x))
     return out

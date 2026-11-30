@@ -676,13 +676,16 @@ class Scene:
                         else:
                             break
                     fr["actors"][a.name]["bug"] = round(g, 4)
+                for ch, keys in getattr(a, "chan_keys", {}).items():   # hair kit: hairs / mane / bald (plan_story)
+                    fr["actors"][a.name][ch] = round(keyed_value(keys, t), 4)
             frames.append(fr)
         _hide_blocking_extras(self, frames)
         extra = {"look": self.look} if self.look else {}
         return dict(name=self.name, fps=fps, set=self.set, frames=frames, **extra, joint_order=JOINT_ORDER,
                     actors={a.name: a.avatar for a in self.actors},
                     captions=self.captions, effects=self.effects, props=self.props, events=self.events(),
-                    held={a.name: a.held for a in self.actors if getattr(a, "held", None)})
+                    held={a.name: a.held for a in self.actors if getattr(a, "held", None)},
+                    hair={a.name: a.hair_info for a in self.actors if getattr(a, "hair_info", None)})
 
     def collisions(self, fps=12, shrink=0.35, min_overlap=0.25, skip_extras=True):
         """Body-overlap check: pairs of visible actors whose posed boxes (shrunk by `shrink` studs) overlap by more
@@ -724,6 +727,20 @@ class Scene:
             self.prepare()
         names = names or ALL
         return {c: [actor.sample(i / fps)[c] for i in range(n)] for c in names}
+
+
+def keyed_value(keys, t):
+    """[(t0, value, dur)] -> value at t: each key ramps linearly from the previous value over dur (0 = a step)."""
+    g = 0.0
+    for (t0, val, dur) in sorted(keys):
+        if t >= t0 + dur:
+            g = val
+        elif t > t0:
+            g = g + (val - g) * (t - t0) / dur
+            break
+        else:
+            break
+    return g
 
 
 def _hide_blocking_extras(scene, frames, near=5.5, far=10.0):

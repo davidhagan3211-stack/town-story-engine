@@ -503,6 +503,13 @@ def loop(a, t0, t1, kind="scrub", scene=None):
         ch = {"rarm.swing": (9, 0), "rarm.raise": (9, 1.0)}
         _wave_layer(a, t0 + 2 * F, t1, segs, ch, bounce=0.1, ramp_fr=1.0)
         return t1
+    if kind == "shave":                      # clippers run back and forth over someone's head (hair kit)
+        pose(a, t0, {"rarm.swing": 104, "rarm.raise": -6, "rarm.twist": 0, "head.nod": 12,
+                     "larm.swing": 40, "larm.raise": -12}, dip=False)
+        segs = [(1.0, 2.0, 1.0), (-1.0, 2.0, 1.0)]
+        ch = {"rarm.swing": (10, 0), "rarm.twist": (14, 0), "torso.twist": (4, 0)}
+        _wave_layer(a, t0 + 2 * F, t1, segs, ch, bounce=0.15, ramp_fr=1.0)
+        return t1
     if kind == "tantrum":
         pose(a, t0, {"arms.raise": (-60, -60), "arms.swing": (170, 170), "arms.twist": (0, 0), "head.nod": -12},
              dip=False)
