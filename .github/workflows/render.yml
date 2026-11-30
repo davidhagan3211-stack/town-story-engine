@@ -21,12 +21,12 @@ on:
         options: [final, preview]
         default: final
       samples:
-        description: "Render samples (blank = 12 for final, 8 for preview)"
+        description: "Render samples (blank = 8)"
         default: ""
       runners:
         description: "Parallel render runners"
         default: "15"
-      chunks_per_runner:
+      workers_per_runner:
         description: "Blender processes side by side on each runner"
         default: "2"
       target_seconds:
@@ -100,7 +100,7 @@ jobs:
           SAMPLES: ${{ inputs.samples }}
         run: |
           if [ "$QUALITY" = "final" ]; then
-            echo "res=720x1280" >> "$GITHUB_OUTPUT";  echo "samples=${SAMPLES:-12}" >> "$GITHUB_OUTPUT"
+            echo "res=720x1280" >> "$GITHUB_OUTPUT";  echo "samples=${SAMPLES:-8}" >> "$GITHUB_OUTPUT"
             echo "qflag=--quality final" >> "$GITHUB_OUTPUT"; echo "upscale=1080x1920" >> "$GITHUB_OUTPUT"
           else
             echo "res=540x960" >> "$GITHUB_OUTPUT";  echo "samples=${SAMPLES:-8}" >> "$GITHUB_OUTPUT"
@@ -111,7 +111,7 @@ jobs:
         id: plan
         env:
           RUNNERS: ${{ inputs.runners }}
-          PER: ${{ inputs.chunks_per_runner }}
+          PER: ${{ inputs.workers_per_runner }}
         run: echo "matrix=$(python .github/ci/plan_chunks.py "bounce/clips/$CLIP" "$RUNNERS" "$PER")" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-artifact@v4

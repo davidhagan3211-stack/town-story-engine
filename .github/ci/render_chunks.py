@@ -1,4 +1,4 @@
-"""Render this runner's share of a clip (see plan_chunks.py). Chunks run side by side, pieces in a chunk in order.
+"""Render this runner's share of a clip (see plan_chunks.py). plan["workers"] Blender processes pull pieces from one queue.
 
     python .github/ci/render_chunks.py <clip_dir> <runner_index> --res 720x1280 --samples 12 [--quality final]
 
@@ -25,7 +25,8 @@ ap.add_argument("--quality", default=None)
 a = ap.parse_args()
 clip = os.path.abspath(a.clip)
 plan = json.load(open(os.path.join(clip, "ci_plan.json")))
-chunks = plan["runners"][a.runner]
+pieces = plan["runners"][a.runner]
+workers = min(plan.get("workers", 2), len(pieces))
 
 
 def piece(seg, f0, f1):
@@ -54,23 +55,13 @@ def piece(seg, f0, f1):
     return len(want)
 
 
-def chunk(pieces):
-    done = 0
-    for seg, f0, f1 in pieces:
-        n = piece(seg, f0, f1)
-        if n is None:
-            return None
-        done += n
-    return done
-
-
 t0 = time.time()
-with ThreadPoolExecutor(len(chunks)) as ex:
-    results = list(ex.map(chunk, chunks))
+with ThreadPoolExecutor(workers) as ex:      # the pool is the queue: a free worker takes the next piece
+    results = list(ex.map(lambda p: piece(*p), pieces))
 wall = time.time() - t0
 frames = sum(r or 0 for r in results)
 os.makedirs(os.path.join(clip, "segs"), exist_ok=True)
-json.dump({"runner": a.runner, "frames": frames, "seconds": round(wall, 1), "chunks": len(chunks)},
+json.dump({"runner": a.runner, "frames": frames, "seconds": round(wall, 1), "pieces": len(pieces), "workers": workers},
           open(os.path.join(clip, "segs", "timing_%d.json" % a.runner), "w"))
 print("runner %d: %d frames in %.0f s = %.1f s/frame" % (a.runner, frames, wall, wall / max(1, frames)))
 shutil.rmtree(os.path.join(clip, "parts"), ignore_errors=True)
