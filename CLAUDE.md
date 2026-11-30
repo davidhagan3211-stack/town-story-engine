@@ -14,6 +14,7 @@ computer: read "This setup" below first. It overrides anything else in this file
 | local Python | `.venv/` (requirements.txt, not committed). Use `.venv/bin/python make_video.py ...` for `new`, `cast`, `voice`, `check`: they are light and run fine here (voice ~90 s, check ~15 s for 60 s of video). |
 | make a video | **`/new-short [idea]`** (`.claude/commands/new-short.md`): idea (or 3 pitches) -> script -> plan.json -> voice -> check -> cloud render -> `finished/<name>.mp4`. |
 | render only | `./cloud_render.sh <name> [final\|preview]`: copies the video to `videos/<name>/` (script.txt, plan.json, story.py, audio/vo_raw.*, audio/music.*), commits + pushes, starts the `render` workflow with the local voice length as `target_seconds`, waits, downloads to `finished/<name>.mp4`. |
+| test a new effect | `gh workflow run scene-test.yml -f scene=bounce/scenes/<test>.py [-f env="SET=cafeteria"]`: one runner draws a test scene (~5 min), artifact `scene-<test>` = every frame + contact sheets. Use it before a full render whenever engine drawing code changes. |
 | finished videos | `finished/` (not committed). The cloud keeps only the `video-<name>` artifact (out.mp4, 30 days). |
 
 **How the cloud render works** (`.github/workflows/render.yml`, helpers in `.github/ci/`, shared setup in

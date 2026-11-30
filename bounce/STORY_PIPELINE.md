@@ -93,7 +93,7 @@ Saved sets: `north_pole` (Santa's Workshop, snow, tree, sleigh, reindeer).
 `python make_video.py cast` lists every character (picture: `assets/cast_lineup.jpg`). 33 come bundled, in real
 catalogue clothing:
 - **Kids:** red (Leo), mia, jax, nora, theo, zoe, ben, kai, lily, remy, tess, skye, rosa, milo, ivy, dex.
-- **Adults:** mom, dad, dad_rain, teacher, principal, lunchlady, mayor, grandma, doctor, doctor_suit, fogg, gary,
+- **Adults:** mom, dad, dad_rain, teacher, principal, principal_bald, lunchlady, mayor, grandma, doctor, doctor_suit, fogg, gary,
   pizza_guy.
 - **Christmas:** santa, mrsclaus, and the elves pip and holly.
 
@@ -366,6 +366,32 @@ walls with ivy, a real random grid maze, lanterns, moon fills, houses, the tiny 
   invisible framing box. Shoot it with `{"on": "prop:maze_ring", "size": "wide", "height": "top"}`.
 - **Cast**: `gary` (long grey beard) and `pizza_guy` (red cap, beard).
 - **Test**: `python bounce/run.py bounce/scenes/gktest.py ...` renders the Gatekeeper.
+
+### Hair kit: lie-hairs, long hair, shaving, clippers (2026-11-30, "one hair")
+
+Built for "every lie grows a hair"; reusable for any hair, haircut, growing or shaving premise.
+
+- **Single hairs** (a curly cartoon hair springs up on top of the head with a boing, sparkle and wobble):
+  `{"who": "principal", "do": "hair", "add": 1}` (or `"to": n`, up to 12). On a head with hair they stand on top
+  of it. Colour: the character's own hair colour, dark brown on a bald head, or `"lie_color": "#7a4a0c"`.
+- **Long hair**: `{"do": "mane", "to": 1, "dur": 0.9}`. 0-0.55 grows a wide curtain down the back to the floor
+  (with locks beside the face, so it reads from the front); 0.55-1 trails ~5 studs along the floor behind them.
+  Colour from the character's hair texture (or `"color"`). It turns and drags with them when they walk.
+- **Shaving**: `{"who": "lady", "do": "shave", "target": "jax", "until": "w9"}`: clippers in the right hand held
+  over the target's head, a back-and-forth stroke, a clipper buzz (`buzz` sound), clumps of the target's hair
+  flying off and landing on the floor (`hair_burst` effect); the long hair shrinks away and the target ends bald.
+  Stand the shaver ~4 studs from the target (the reach includes the clippers).
+- **Start a beat with hair already changed**: `"hair": {"jax": {"mane": 1}}`, `{"bald": 1, "hairs": 1,
+  "lie_color": "#7a4a0c"}`. Each beat is built fresh, so carry the state into every later beat.
+- **Bald** hides the character's own hair accessories: those flagged `"hair": true` in avatar.json or named like
+  hair (hair, cut, bun, braid, ponytail...). Jax's is flagged; flag others the same way before shaving them.
+- **New prop:** `clippers` (hand; blade points out of the fist). **New character:** `principal_bald` (the
+  principal without his buzz cut, keeps the moustache).
+- **Checks:** `picture_words.json` knows hair/hairs, bald/shiny/shaved, clippers, shave. A beat with a bald
+  character (an avatar named `*bald*`, a `bald` hair state or a shave) counts as showing "bald".
+- **Test:** `python bounce/run.py bounce/scenes/hairtest.py --fps 24 --sheet-only` (needs Blender). In the cloud:
+  `gh workflow run scene-test.yml -f scene=bounce/scenes/hairtest.py -f env="SET=cafeteria"` -> artifact
+  `scene-hairtest` with every frame and contact sheets (~5 min). `scene-test.yml` works for any test scene.
 
 ## 4. Render
 
