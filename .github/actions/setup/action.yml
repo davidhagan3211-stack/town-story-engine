@@ -7,6 +7,13 @@ inputs:
   blender_series:
     description: "Blender release series (5.x: the engine uses the BLENDER_EEVEE engine name)"
     default: "5.2"
+  blender_file:
+    description: "Exact build file (e.g. blender-5.2.5-linux-x64.tar.xz). Set it to skip asking blender.org"
+    default: ""
+outputs:
+  blender_file:
+    description: "The Blender build file that was used"
+    value: ${{ steps.bl.outputs.file }}
 runs:
   using: composite
   steps:
@@ -37,12 +44,15 @@ runs:
       shell: bash
       env:
         S: ${{ inputs.blender_series }}
+        F: ${{ inputs.blender_file }}
       run: |
-        F=$(curl -fsSL "https://download.blender.org/release/Blender$S/" \
-            | grep -oE "blender-$S\.[0-9]+-linux-x64\.tar\.xz" | sort -uV | tail -1)
-        test -n "$F" || { echo "no Linux build found for Blender $S"; exit 1; }
+        if [ -z "$F" ]; then
+          F=$(curl -fsSL --retry 5 --retry-all-errors --retry-delay 10 "https://download.blender.org/release/Blender$S/" \
+              | grep -oE "blender-$S\.[0-9]+-linux-x64\.tar\.xz" | sort -uV | tail -1)
+        fi
+        [[ "$F" =~ ^blender-([0-9]+\.[0-9]+)\.[0-9]+-linux-x64\.tar\.xz$ ]] || { echo "no Linux build found for Blender $S"; exit 1; }
         echo "file=$F" >> "$GITHUB_OUTPUT"
-        echo "url=https://download.blender.org/release/Blender$S/$F" >> "$GITHUB_OUTPUT"
+        echo "url=https://download.blender.org/release/Blender${BASH_REMATCH[1]}/$F" >> "$GITHUB_OUTPUT"
 
     - name: Cache Blender
       id: cache
@@ -57,7 +67,7 @@ runs:
       shell: bash
       run: |
         mkdir -p ~/blender
-        curl -fsSL "${{ steps.bl.outputs.url }}" | tar xJ -C ~/blender --strip-components=1
+        curl -fsSL --retry 5 --retry-all-errors --retry-delay 15 "${{ steps.bl.outputs.url }}" | tar xJ -C ~/blender --strip-components=1
 
     - name: Put Blender on PATH
       if: inputs.blender == 'true'
