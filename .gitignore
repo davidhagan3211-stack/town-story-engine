@@ -19,3 +19,5 @@ finished/
 
 # daily-short bot scratch files
 bot_out/
+# Google app file for bot/youtube_auth.py
+client_secret*.json

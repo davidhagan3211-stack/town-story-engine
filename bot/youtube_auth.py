@@ -3,14 +3,13 @@
 
     cd ~/town-shorts && python3 bot/youtube_auth.py
 
-1. Asks once for the Google app's Client ID and Client secret (typing hidden) if keys.env doesn't have them.
-   They're in Google Cloud console -> APIs & Services -> Credentials -> your OAuth client.
+1. Reads the Google app's Client ID and secret from the Desktop-app file you downloaded (client_secret_*.json in
+   ~/town-shorts or your home folder) and copies them into keys.env. Nothing is printed.
 2. Opens Google sign-in. Pick the account, then the CHANNEL you want videos uploaded to.
 3. Saves the new login into keys.env as YT_REFRESH_TOKEN (never printed) and tells you the channel name.
 Uses only Python's standard library.
 """
 import base64
-import getpass
 import hashlib
 import json
 import os
@@ -49,6 +48,24 @@ def save_key(name, value):
     os.replace(tmp, KEYS)
 
 
+def client_from_json():
+    """The Desktop-app client file downloaded from Google Cloud (client_secret_*.json), newest first."""
+    found = sorted(list(KEYS.parent.glob("client_secret*.json")) + list(Path.home().glob("client_secret*.json")),
+                   key=lambda p: p.stat().st_mtime, reverse=True)
+    for f in found:
+        try:
+            d = json.loads(f.read_text())
+        except (OSError, ValueError):
+            continue
+        c = d.get("installed") or d.get("web") or {}
+        if c.get("client_id") and c.get("client_secret"):
+            where = "~/town-shorts" if f.parent == KEYS.parent else "your home folder"
+            print(f"Using the Google app file in {where} ({'Desktop app' if 'installed' in d else 'Web app'}).")
+            return c["client_id"].strip(), c["client_secret"].strip()
+    sys.exit("No Google client file found. Download it from Google Cloud console -> APIs & Services -> "
+             "Credentials -> your Desktop OAuth client -> Download JSON, and put it in ~/town-shorts.")
+
+
 def post(url, data):
     try:
         with urllib.request.urlopen(url, urllib.parse.urlencode(data).encode(), timeout=30) as r:
@@ -59,15 +76,9 @@ def post(url, data):
 
 
 def main():
-    keys = read_keys()
-    for name, label in (("YT_CLIENT_ID", "Client ID"), ("YT_CLIENT_SECRET", "Client secret")):
-        if not keys.get(name):
-            v = getpass.getpass(f"Paste the Google app's {label} (typing is hidden), then Enter: ").strip()
-            if not v:
-                sys.exit("Nothing pasted, stopping.")
-            save_key(name, v)
-            keys[name] = v
-    cid, csec = keys["YT_CLIENT_ID"], keys["YT_CLIENT_SECRET"]
+    cid, csec = client_from_json()
+    save_key("YT_CLIENT_ID", cid)          # replaces anything pasted earlier
+    save_key("YT_CLIENT_SECRET", csec)
 
     state = secrets.token_urlsafe(16)
     verifier = secrets.token_urlsafe(64)
