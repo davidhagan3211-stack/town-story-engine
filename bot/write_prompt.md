@@ -36,6 +36,14 @@ docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a f
   `voice {name} --target 60 --redo` only if you changed the script text. If after many honest tries one problem
   can't be fixed, rewrite that line of the script so it can be shown, re-voice, and check again.
 
+Lessons from earlier bot videos (the first one, fall_clock, had all three problems):
+- **The hook is a close shot.** Beat 1 shows the main character big in frame, mid-action, with the rule's sign or
+  effect readable in the first second. No wide shot of tiny people for the opening.
+- **Nothing between the camera and the actors.** Don't add big props in front of the stage (sets already have
+  their own equipment). If a prop must be in the beat, put it beside or behind the actors.
+- **The last shot is one you can trust.** Use verbs already used in `videos/*/plan.json` for the ending, and keep
+  two actors from overlapping (no `scoop`/carry-style contact on the final shot).
+
 ## Finally: `bounce/clips/{name}/meta.json`
 
 ```json

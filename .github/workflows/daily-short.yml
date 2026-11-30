@@ -9,14 +9,13 @@ name: daily-short
 run-name: daily short (${{ github.event_name == 'schedule' && github.event.schedule || 'by hand' }})
 
 on:
-  # SCHEDULE OFF until the first test run passes: remove the "#" in front of the 5 lines below to switch it on.
-  # schedule:
+  schedule:
     # GitHub's clock is UTC. 08:00/16:00 UK = 08/16 UTC in winter, 07/15 UTC in summer: all four start and the
     # first step lets only the two that are 08:00 or 16:00 in London go on.
-  #   - cron: "0 7 * * *"
-  #   - cron: "0 8 * * *"
-  #   - cron: "0 15 * * *"
-  #   - cron: "0 16 * * *"
+    - cron: "0 7 * * *"
+    - cron: "0 8 * * *"
+    - cron: "0 15 * * *"
+    - cron: "0 16 * * *"
   workflow_dispatch:
     inputs:
       idea:
