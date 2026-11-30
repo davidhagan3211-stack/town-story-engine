@@ -8,7 +8,7 @@ on:
     inputs:
       blender_series:
         description: "Blender release series (folder on download.blender.org)"
-        default: "4.5"
+        default: "5.2"   # the engine uses render engine "BLENDER_EEVEE": Blender 5.x (4.2-4.5 call it EEVEE_NEXT)
       final:
         description: "Also time a final-quality (1080x1920) render"
         type: boolean
