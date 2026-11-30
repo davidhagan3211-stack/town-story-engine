@@ -37,6 +37,17 @@ on:
         description: "Stop if the staging check finds problems (turn off only for benchmarks)"
         type: boolean
         default: true
+  # The daily-short bot calls this workflow as one of its jobs (same inputs; ref = the commit with the video).
+  workflow_call:
+    inputs:
+      clip: {type: string, required: true}
+      quality: {type: string, default: final}
+      samples: {type: string, default: ""}
+      runners: {type: string, default: "20"}
+      workers_per_runner: {type: string, default: "2"}
+      target_seconds: {type: string, default: "89"}
+      strict_check: {type: boolean, default: true}
+      ref: {type: string, default: "", description: "Commit to render (blank = the one that started the run)"}
 
 permissions:
   contents: read
@@ -63,6 +74,8 @@ jobs:
       blender_file: ${{ steps.setup.outputs.blender_file }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ inputs.ref || '' }}
 
       - uses: ./.github/actions/setup
         id: setup
@@ -132,6 +145,8 @@ jobs:
         runner: ${{ fromJSON(needs.prepare.outputs.matrix) }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ inputs.ref || '' }}
 
       - uses: ./.github/actions/setup
         with:
@@ -174,6 +189,8 @@ jobs:
       actions: write        # to delete this run's frame artifacts once out.mp4 is uploaded
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ inputs.ref || '' }}
 
       - uses: ./.github/actions/setup
 

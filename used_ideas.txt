@@ -1,0 +1,3 @@
+# Every idea the bot (or you) has made, newest at the bottom. The bot never pitches these again.
+# date | name | first line | seeds (place / trigger / consequence) | links
+2026-11-30 | lie_hair | In this town, every lie grows a hair on your head. Forever. | - | finished/lie_hair_andrew.mp4

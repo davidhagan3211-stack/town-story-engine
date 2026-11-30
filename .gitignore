@@ -16,3 +16,6 @@ FILMING_NOTES.md
 .venv/
 # finished videos downloaded by cloud_render.sh
 finished/
+
+# daily-short bot scratch files
+bot_out/

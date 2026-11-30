@@ -1,0 +1,14 @@
+# One place per line: "what the story calls it | engine set". Only places the engine can draw today.
+the school hallway | school_hall
+the school at night | school_hall_night
+the cafeteria | cafeteria
+the bus stop outside school | school_front
+the front yard and driveway | driveway
+my bedroom | bedroom
+the park | park
+the playground at night | playground
+the family dinner table | dining_room
+the doctor's office | doctor_office
+a giant hedge maze | maze_hall
+Santa's workshop | north_pole
+the empty Roblox baseplate | baseplate

@@ -18,6 +18,17 @@ computer: read "This setup" below first. It overrides anything else in this file
 | test a new effect | `gh workflow run scene-test.yml -f scene=bounce/scenes/<test>.py [-f env="SET=cafeteria"]`: one runner draws a test scene (~5 min), artifact `scene-<test>` = every frame + contact sheets. Use it before a full render whenever engine drawing code changes. |
 | finished videos | `finished/` (not committed). The cloud keeps only the `video-<name>` artifact (out.mp4, 30 days). |
 
+**The twice-daily bot** (`.github/workflows/daily-short.yml`, code in `bot/`, built 2026-11-30): at 08:00 and
+16:00 UK time `bot/pick.py` mixes seeds (`bot/seeds/`), Claude Code scores 5 ideas, sends them to the user's
+Telegram (@Roblox3211bot) and waits 60 min for "1"-"5", "new" or "skip" (no reply = top score). Then Claude Code
+(`claude -p`, `CLAUDE_CODE_OAUTH_TOKEN`) follows `bot/write_prompt.md` (script, plan.json, voice, check), the job
+re-checks and commits `videos/<name>/` + `meta.json`, `render.yml` is called (it has `workflow_call`), and
+`bot/publish.py` uploads to YouTube (private) + TikTok drafts, appends `used_ideas.txt` and sends the links.
+Logins reused: YouTube from the user's `youtube-bot` repo (its schedule is switched off), TikTok from `~/clipbot`
+(this bot now owns that login: don't run the clip/explainer bots on it; renewed TikTok logins are saved back to
+the secret with `GH_SECRETS_TOKEN`). Secrets are set from git-ignored `keys.env`, never printed. Test:
+`gh workflow run daily-short.yml [-f idea="..."] [-f quality=preview] [-f upload=false]`.
+
 **How the cloud render works** (`.github/workflows/render.yml`, helpers in `.github/ci/`, shared setup in
 `.github/actions/setup/`):
 1. `prepare` (~1.5 min): voice timings from the committed vo_raw, `check` (must be `0 problem(s)`; the input

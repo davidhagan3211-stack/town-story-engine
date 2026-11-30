@@ -1,0 +1,52 @@
+# Daily-short bot: write and stage one video (hands-free)
+
+You are running **unattended on a GitHub Actions runner** for the daily-short bot. Nobody is watching: never
+ask a question and never wait for an answer. Decide sensibly and carry on.
+
+This runner is not the Chromebook described in CLAUDE.md:
+- Use `python` (packages are already installed), not `.venv/bin/python`.
+- Blender is not installed. Never run `make_video.py preview`, `final` or `demo`, `setup_check.py`, or
+  `cloud_render.sh`. Drawing happens in the next job. Don't run git: the workflow commits for you.
+
+## The idea (already chosen by the user on Telegram)
+
+```json
+{idea}
+```
+
+Folder name: **`{name}`** (use exactly this).
+
+## Do this
+
+Follow `.claude/commands/new-short.md` **steps 2, 3 and 4** exactly (the script, staging `plan.json`, then voice
+and check), with all their rules. Read the files they point to before you start: the `town-story-scripts` skill,
+the `make-town-video` skill step 3, `bounce/STORY_PIPELINE.md` (whole file), the `bounce/tools/plan_story.py`
+docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a finished example.
+
+- Length: **60 s, about 260 words** (count them). Keep the idea's first line, loophole and ending unless a part
+  can't be animated; then change that part and keep the full circle.
+- Commands:
+  ```
+  python make_video.py new {name} --text "<the whole script>"
+  python make_video.py cast
+  python make_video.py voice {name} --target 60
+  python make_video.py check {name}
+  ```
+- Fix **every** `check` problem in plan.json and run `check` again until it prints `0 problem(s)`. Re-run
+  `voice {name} --target 60 --redo` only if you changed the script text. If after many honest tries one problem
+  can't be fixed, rewrite that line of the script so it can be shown, re-voice, and check again.
+
+## Finally: `bounce/clips/{name}/meta.json`
+
+```json
+{{
+  "title": "2-4 word title",
+  "youtube_title": "Title or the rule itself, under 90 characters, ending with #shorts",
+  "youtube_description": "The first line of the script, a blank line, then 3-5 hashtags (#roblox #robloxstory #shorts ...)",
+  "youtube_tags": ["roblox", "roblox story", "..."],
+  "tiktok_caption": "One hooky sentence + 4-6 hashtags, under 300 characters"
+}}
+```
+
+No copyrighted names, characters or music. When everything is done and `check` says `0 problem(s)`, end your
+answer with the line `DONE {name}`. If you truly could not finish, end with `FAILED: <one-line reason>`.
