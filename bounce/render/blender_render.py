@@ -462,29 +462,42 @@ def _hair_kit(aname, rig, info):
         tlo, thi = _rest_bbox(tor)
         hw = whi.x - wlo.x
         mx = (wlo.x + whi.x) / 2
-        # cap: back and sides of the head (the face stays clear)
-        cap = _slab(aname + "_manecap", wlo.x - 0.1, whi.x + 0.1, wlo.y - 0.14, (wlo.y + whi.y) / 2 + 0.12,
-                    wlo.z + 0.12, whi.z + 0.1, ((wlo.x + whi.x) / 2, (wlo.y + whi.y) / 2, (wlo.z + whi.z) / 2), hair_m, 0.2)
+        # cap: back, top and sides of the head, plus side locks framing the face down past the chin (the face
+        # itself stays clear), so long hair reads from the front too
+        hcx, hcy, hcz = (wlo.x + whi.x) / 2, (wlo.y + whi.y) / 2, (wlo.z + whi.z) / 2
+        cap = _slab(aname + "_manecap", wlo.x - 0.14, whi.x + 0.14, wlo.y - 0.18, hcy + 0.05,
+                    wlo.z + 0.05, whi.z + 0.16, (hcx, hcy, hcz), hair_m, 0.25)
         _parent_keep(cap, head)
-        # fall: three locks from the back of the head to the floor (pivot at the top: grows downward)
-        ztop, yb = whi.z - 0.25, tlo.y - 0.04
+        caps = [cap]
+        for sx in (-1, 1):
+            xa, xb = (whi.x + 0.02, whi.x + 0.34) if sx > 0 else (wlo.x - 0.34, wlo.x - 0.02)
+            side = _slab("%s_maneside%d" % (aname, sx), xa, xb, wlo.y - 0.12, whi.y - 0.05, wlo.z - 0.9, whi.z + 0.1,
+                         (hcx, hcy, hcz), hair_m, 0.14)
+            _parent_keep(side, head)
+            caps.append(side)
+        # fall: a wide curtain of five locks from the back of the head to the floor, wider than the shoulders so
+        # it peeks out on both sides from the front (pivot at the top: grows downward)
+        ztop, yb = whi.z - 0.3, tlo.y + 0.02
+        fw = (thi.x - tlo.x) + 0.7
         falls = []
-        for j, (fx0, fx1) in enumerate(((-0.5, -0.17), (-0.18, 0.18), (0.17, 0.5))):
-            ob = _slab("%s_manefall%d" % (aname, j), mx + fx0 * hw * 0.95, mx + fx1 * hw * 0.95,
-                       yb - 0.42 - (0.06 if j == 1 else 0.0), yb, 0.1, ztop, (mx, yb, ztop),
-                       lock_m if j == 1 else hair_m, 0.14)
+        for j in range(5):
+            x0 = mx - fw / 2 + j * fw / 5 - 0.04
+            ob = _slab("%s_manefall%d" % (aname, j), x0, x0 + fw / 5 + 0.08,
+                       yb - 0.55 - (0.08 if j % 2 else 0.0), yb, 0.1, ztop - (0.15 if j in (0, 4) else 0.0),
+                       (mx, yb, ztop), lock_m if j % 2 else hair_m, 0.16)
             _parent_keep(ob, tor)
             falls.append(ob)
-        # trail: three locks fanning out along the floor behind (pivot at the front: grows backward)
+        # trail: five locks fanning out along the floor behind (pivot at the front: grows backward)
         trails = []
-        for j, (fx0, fx1, yaw) in enumerate(((-0.5, -0.17, -7), (-0.18, 0.18, 0), (0.17, 0.5, 7))):
-            ob = _slab("%s_manetrail%d" % (aname, j), mx + fx0 * hw * 0.95, mx + fx1 * hw * 0.95,
-                       yb - 0.42 - 4.6 - (0.3 if j == 1 else 0.0), yb - 0.2, 0.02, 0.3, (mx, yb - 0.2, 0.02),
-                       lock_m if j == 1 else hair_m, 0.13)
-            ob.rotation_euler = (0, 0, math.radians(yaw))
+        for j in range(5):
+            x0 = mx - fw / 2 + j * fw / 5 - 0.04
+            ob = _slab("%s_manetrail%d" % (aname, j), x0, x0 + fw / 5 + 0.08,
+                       yb - 0.55 - 4.8 - (0.4 if j % 2 else 0.0), yb - 0.3, 0.02, 0.34 - (0.06 if j % 2 else 0.0),
+                       (mx, yb - 0.3, 0.02), lock_m if j % 2 else hair_m, 0.14)
+            ob.rotation_euler = (0, 0, math.radians((j - 2) * 6))
             _parent_keep(ob, root)
             trails.append(ob)
-        mane = [cap, falls, trails]
+        mane = [caps, falls, trails]
     # when each hair last reached full height (frame index), for its wobble
     full = []
     for i in range(len(hairs)):
@@ -530,12 +543,13 @@ def _hair_update(name, st, vis, t_now, fi):
         base_yaw = piv.rotation_euler[2]
         piv.rotation_euler = (0.0, math.radians(wob), base_yaw)
     if k["mane"]:
-        cap, falls, trails = k["mane"]
+        caps, falls, trails = k["mane"]
         m = st.get("mane", 0.0)
         on = vis and m > 0.01
         cs = min(1.0, m / 0.12)
-        cap.hide_render = not on
-        cap.scale = (max(0.001, 0.8 + 0.2 * cs),) * 3
+        for cap in caps:
+            cap.hide_render = not on
+            cap.scale = (max(0.001, 0.8 + 0.2 * cs),) * 3
         f = min(1.0, m / 0.55)
         for ob in falls:
             ob.hide_render = (not on) or f <= 0.02

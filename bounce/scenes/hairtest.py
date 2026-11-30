@@ -36,7 +36,7 @@ def build():
     P.chan_to(p3, "hairs", 0.0, 3.0)
     shot(k / FPS, p3, size="close", height="chest", az=20)
     k += 1
-    jm = S.actor("jaxmid", avatar="jax", x=8.0, y=0.0, yaw=0)
+    jm = S.actor("jaxmid", avatar="jax", x=8.0, y=-12.0, yaw=0)
     P.chan_to(jm, "mane", 0.0, 0.5)
     shot(k / FPS, jm, size="medium", height="chest", az=90)
     k += 1
