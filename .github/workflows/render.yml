@@ -1,0 +1,205 @@
+# Render a town story video in the cloud, split across many runners.
+#
+#   videos/<name>/script.txt + plan.json (+ optional story.py, audio/vo_raw.*, audio/music.*)  -> committed by you
+#   prepare  : voice + timings, staging check, split frames into equal chunks
+#   render   : N runners in parallel, each renders its chunks with Blender (software OpenGL, no GPU)
+#   assemble : join, upscale to 1080x1920 (final), grade, captions, sound mix -> artifact "video-<name>"
+#
+# Start it with ./cloud_render.sh <name> [final|preview]  or  gh workflow run render.yml -f clip=<name>
+name: render
+run-name: render ${{ inputs.clip }} (${{ inputs.quality }})
+
+on:
+  workflow_dispatch:
+    inputs:
+      clip:
+        description: "Video folder name under videos/"
+        required: true
+      quality:
+        description: "final = 720x1280 render upscaled to 1080x1920; preview = 540x960"
+        type: choice
+        options: [final, preview]
+        default: final
+      samples:
+        description: "Render samples (blank = 12 for final, 8 for preview)"
+        default: ""
+      runners:
+        description: "Parallel render runners"
+        default: "15"
+      chunks_per_runner:
+        description: "Blender processes side by side on each runner"
+        default: "2"
+      target_seconds:
+        description: "Voice length target in seconds (speeds the voice up to fit, max 1.25x)"
+        default: "89"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-${{ inputs.clip }}
+  cancel-in-progress: true
+
+env:
+  CLIP: ${{ inputs.clip }}
+  LIBGL_ALWAYS_SOFTWARE: "1"
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      res: ${{ steps.q.outputs.res }}
+      samples: ${{ steps.q.outputs.samples }}
+      qflag: ${{ steps.q.outputs.qflag }}
+      upscale: ${{ steps.q.outputs.upscale }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: ./.github/actions/setup
+        with:
+          blender: "true"          # warms the Blender cache once so the render runners all hit it
+
+      - name: Copy the video folder into the engine
+        run: |
+          [[ "$CLIP" =~ ^[A-Za-z0-9_-]+$ ]] || { echo "::error::clip name may only use letters, digits, - and _"; exit 1; }
+          for f in script.txt plan.json; do
+            test -f "videos/$CLIP/$f" || { echo "::error::videos/$CLIP/$f is missing"; exit 1; }
+          done
+          mkdir -p "bounce/clips/$CLIP"
+          cp -r "videos/$CLIP/." "bounce/clips/$CLIP/"
+          python make_video.py new "$CLIP"          # adds story.py + audio/ if missing; keeps plan.json
+
+      - name: Voice and word timings
+        env:
+          TARGET: ${{ inputs.target_seconds }}
+        run: python make_video.py voice "$CLIP" --target "$TARGET"
+
+      - name: Staging check (must be 0 problems)
+        run: |
+          python make_video.py check "$CLIP" | tee check.txt
+          grep -q "^0 problem(s)" check.txt || { echo "::error::staging check found problems: fix plan.json"; exit 1; }
+
+      - name: Quality settings
+        id: q
+        env:
+          QUALITY: ${{ inputs.quality }}
+          SAMPLES: ${{ inputs.samples }}
+        run: |
+          if [ "$QUALITY" = "final" ]; then
+            echo "res=720x1280" >> "$GITHUB_OUTPUT";  echo "samples=${SAMPLES:-12}" >> "$GITHUB_OUTPUT"
+            echo "qflag=--quality final" >> "$GITHUB_OUTPUT"; echo "upscale=1080x1920" >> "$GITHUB_OUTPUT"
+          else
+            echo "res=540x960" >> "$GITHUB_OUTPUT";  echo "samples=${SAMPLES:-8}" >> "$GITHUB_OUTPUT"
+            echo "qflag=" >> "$GITHUB_OUTPUT"; echo "upscale=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Split frames across runners
+        id: plan
+        env:
+          RUNNERS: ${{ inputs.runners }}
+          PER: ${{ inputs.chunks_per_runner }}
+        run: echo "matrix=$(python .github/ci/plan_chunks.py "bounce/clips/$CLIP" "$RUNNERS" "$PER")" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clip-${{ inputs.clip }}
+          path: bounce/clips/${{ inputs.clip }}/
+          retention-days: 3
+
+  render:
+    needs: prepare
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: true
+      max-parallel: 20
+      matrix:
+        runner: ${{ fromJSON(needs.prepare.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: ./.github/actions/setup
+        with:
+          blender: "true"
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: clip-${{ inputs.clip }}
+          path: bounce/clips/${{ inputs.clip }}/
+
+      - name: Render my frames
+        env:
+          RUNNER: ${{ matrix.runner }}
+          RES: ${{ needs.prepare.outputs.res }}
+          SAMPLES: ${{ needs.prepare.outputs.samples }}
+          QFLAG: ${{ needs.prepare.outputs.qflag }}
+        run: |
+          xvfb-run -a -s "-screen 0 1280x1024x24" \
+            python .github/ci/render_chunks.py "bounce/clips/$CLIP" "$RUNNER" --res "$RES" --samples "$SAMPLES" $QFLAG
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ inputs.clip }}-${{ matrix.runner }}
+          path: bounce/clips/${{ inputs.clip }}/segs/
+          retention-days: 1
+          compression-level: 0     # PNGs are already compressed
+
+  assemble:
+    needs: [prepare, render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: ./.github/actions/setup
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: clip-${{ inputs.clip }}
+          path: bounce/clips/${{ inputs.clip }}/
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-${{ inputs.clip }}-*
+          path: bounce/clips/${{ inputs.clip }}/segs/
+          merge-multiple: true
+
+      - name: Check frames and upscale
+        env:
+          UPSCALE: ${{ needs.prepare.outputs.upscale }}
+        run: python .github/ci/upscale_frames.py "bounce/clips/$CLIP" ${UPSCALE:+--to "$UPSCALE"}
+
+      - name: Join, grade, captions, sound -> out.mp4
+        run: python bounce/tools/story_render.py "bounce/clips/$CLIP" --only-post
+
+      - name: Summary
+        run: |
+          D="bounce/clips/$CLIP"
+          python - "$D" >> "$GITHUB_STEP_SUMMARY" <<'EOF'
+          import glob, json, subprocess, sys
+          d = sys.argv[1]
+          t = [json.load(open(f)) for f in glob.glob(d + "/segs/timing_*.json")]
+          p = json.load(open(d + "/ci_plan.json"))
+          info = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=width,height",
+                                 "-of", "compact=p=0:nk=1", d + "/out.mp4"], capture_output=True, text=True).stdout.split()
+          print("### %s: %d frames on %d runners" % (d.split("/")[-1], p["total_frames"], len(t)))
+          print("output: %s" % " / ".join(info))
+          print("| runner | frames | render seconds | s/frame |\n|---|---|---|---|")
+          for r in sorted(t, key=lambda r: r["runner"]):
+              print("| %d | %d | %.0f | %.1f |" % (r["runner"], r["frames"], r["seconds"], r["seconds"] / max(1, r["frames"])))
+          print("\nslowest runner: %.0f s; mean %.1f s/frame per runner" %
+                (max(r["seconds"] for r in t), sum(r["seconds"] for r in t) / max(1, sum(r["frames"] for r in t))))
+          EOF
+          cat "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.clip }}
+          path: |
+            bounce/clips/${{ inputs.clip }}/out.mp4
+            bounce/clips/${{ inputs.clip }}/sheet_*.jpg
+            bounce/clips/${{ inputs.clip }}/script.txt
+          retention-days: 30
