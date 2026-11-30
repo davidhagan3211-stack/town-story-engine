@@ -1,0 +1,2169 @@
+{
+ "cast": {
+  "red": "red",
+  "nora": "nora",
+  "jax": "jax",
+  "principal": "principal_bald",
+  "lady": "lunchlady",
+  "grandma": "grandma",
+  "kai": "kai",
+  "mia": "mia",
+  "teacher": "teacher",
+  "zoe": "zoe",
+  "ben": "ben"
+ },
+ "beats": [
+  {
+   "text": "In this town, every lie grows a hair on your head. Forever.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     -10,
+     1.0,
+     -90
+    ],
+    "kai": [
+     6,
+     -1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      3,
+      1.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "mane",
+     "to": 1.0,
+     "dur": 0.5,
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w9"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 0.7
+    }
+   },
+   "life": [
+    2,
+    2
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w7",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w10",
+     "on": "jax",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Say you finished your homework? Boing. One hair.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -2.2,
+     0.5,
+     25
+    ],
+    "teacher": [
+     2.2,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "grin",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "hair",
+     "add": 1,
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w5+0.2"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Tell Grandma you love her cookies? Boing.",
+   "set": "dining_room",
+   "place": {
+    "mia": [
+     -1.8,
+     1.5,
+     25
+    ],
+    "grandma": [
+     2.2,
+     1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "hair",
+     "add": 1,
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w6+0.2"
+    }
+   ],
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "Jax is the most popular kid at school, and the biggest liar.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -6,
+     0.5,
+     -90
+    ],
+    "zoe": [
+     3,
+     -3.5,
+     20
+    ],
+    "ben": [
+     5,
+     3.5,
+     160
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      2,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "love",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "wave",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w8"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      0,
+      8
+     ],
+     "at": "w9"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   },
+   "life": [
+    3,
+    2
+   ]
+  },
+  {
+   "text": "His hair drags behind him down the hallway.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "walk",
+     "to": [
+      4,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   },
+   "life": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "wide",
+     "height": "high",
+     "az": -60,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": -35,
+     "world_az": true,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Me? I'm Red. I'm too scared to lie.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "Our principal has never told a lie in his whole life. Not one. Bald as an egg.",
+   "set": "school_hall",
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ],
+    "red": [
+     -5,
+     2.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "nod",
+     "at": "w11"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w14",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "principal",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
+    },
+    {
+     "at": "w13",
+     "on": "principal",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Then on Monday, the lunch lady screamed.",
+   "set": "cafeteria",
+   "place": {
+    "lady": [
+     0,
+     -2.5,
+     0
+    ],
+    "red": [
+     -4.5,
+     1.5,
+     25
+    ],
+    "nora": [
+     4.5,
+     1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "pizza_box_open",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "scream",
+     "at": "w6"
+    },
+    {
+     "who": "lady",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w6+0.3"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w6+0.3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lady",
+      "red",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Someone ate the whole school pizza.",
+   "set": "cafeteria",
+   "place": {
+    "lady": [
+     1,
+     -2.5,
+     0
+    ],
+    "red": [
+     -5,
+     1.5,
+     25
+    ],
+    "nora": [
+     4.5,
+     1.5,
+     -25
+    ],
+    "jax": [
+     10,
+     2.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "pizza_box_open",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": "w1",
+     "until": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    },
+    {
+     "at": "w3",
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   }
+  },
+  {
+   "text": "Jax pointed straight at my best friend Nora. \"She did it!\"",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     -3.5,
+     1.0,
+     35
+    ],
+    "nora": [
+     3.5,
+     1.0,
+     -35
+    ],
+    "red": [
+     7.5,
+     2.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      4,
+      1.0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "furious",
+     "at": "w8"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w8"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Everyone stared at his head. But nobody could spot one new hair in all that hair.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     -1.0,
+     0
+    ],
+    "zoe": [
+     -4.5,
+     -0.3,
+     -65
+    ],
+    "kai": [
+     4.5,
+     -0.3,
+     65
+    ],
+    "nora": [
+     -7.5,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "hair",
+     "add": 1,
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w8"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   },
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "close",
+     "height": "high",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": [
+      "jax",
+      "zoe",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "spot": "'spot' means 'notice' here, not bug spots"
+   }
+  },
+  {
+   "text": "The principal pointed at Nora. \"Detention. Until summer.\"",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -3,
+     0.5,
+     30
+    ],
+    "nora": [
+     3.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "xy": [
+      3.5,
+      0.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "principal",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nora started crying.",
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ],
+    "red": [
+     -3.5,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w1",
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I tried to say it wasn't her, but I had no proof.",
+   "set": "cafeteria",
+   "place": {
+    "red": [
+     -2.5,
+     1.0,
+     30
+    ],
+    "principal": [
+     3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "principal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Jax just smiled and flipped his hair.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "yaw": 50,
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w5+0.15"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   },
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized: a new hair only shows on a bald head.",
+   "set": "cafeteria",
+   "place": {
+    "red": [
+     -3,
+     1.0,
+     40
+    ],
+    "principal": [
+     3,
+     0.0,
+     -30
+    ],
+    "jax": [
+     8,
+     -1.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "think",
+     "at": "w1"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   },
+   "life": [
+    2,
+    2
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w10",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "principal",
+     "size": "close",
+     "height": "high",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "So I said, \"Jax, if you're telling the truth, shave it off.\"",
+   "set": "cafeteria",
+   "place": {
+    "red": [
+     -3,
+     1.0,
+     30
+    ],
+    "jax": [
+     3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      3,
+      0.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   },
+   "life": [
+    2,
+    2
+   ],
+   "not_shown": {
+    "shave": "Red dares him here; the lunch lady shaves him two lines later"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "He laughed. \"Fine. I've got nothing to hide.\" Boing.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "hair",
+     "add": 1,
+     "at": "w7"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w7",
+     "on": "jax",
+     "size": "medium",
+     "height": "high",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady grabbed her clippers. Bzzzz.",
+   "set": "cafeteria",
+   "place": {
+    "lady": [
+     -3.2,
+     0.0,
+     -20
+    ],
+    "jax": [
+     0,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "clippers",
+     "at": 0,
+     "until": "w5",
+     "arm": "down"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "shave",
+     "target": "jax",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 1
+    }
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "lady",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Hair flew across the whole cafeteria.",
+   "set": "cafeteria",
+   "place": {
+    "lady": [
+     -2.7,
+     0.0,
+     -60
+    ],
+    "jax": [
+     0,
+     0.5,
+     20
+    ],
+    "zoe": [
+     -7,
+     3,
+     120
+    ],
+    "kai": [
+     7,
+     3,
+     -120
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "shave",
+     "target": "jax",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "mane": 0.5
+    }
+   },
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lady",
+      "jax"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "lady",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -15,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "flew": "the shaved hair clumps fly across the room (hair_burst)"
+   }
+  },
+  {
+   "text": "Ten seconds later, Jax was bald.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ],
+    "lady": [
+     -3.5,
+     0.0,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "clippers",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "smug",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "bald": 1
+    }
+   },
+   "life": [
+    2,
+    2
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "jax",
+     "size": "close",
+     "height": "high",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "The principal asked him again. \"Who ate the pizza?\"",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -3,
+     0.5,
+     30
+    ],
+    "jax": [
+     3,
+     0.5,
+     -30
+    ],
+    "lady": [
+     7,
+     -2.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "pizza_box_open",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "xy": [
+      3,
+      0.5
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "bald": 1
+    }
+   },
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "ate": "a question: the lunch lady holds up the empty pizza box"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "principal",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Nora did.\" Boing.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -6,
+      2
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "hair",
+     "add": 1,
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w2+0.2"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "bald": 1,
+     "lie_color": "#7a4a0c"
+    }
+   },
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "One shiny new hair, right on top.",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "look",
+     "turn": 10,
+     "at": "w3"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "bald": 1,
+     "hairs": 1,
+     "lie_color": "#7a4a0c"
+    }
+   },
+   "life": [
+    2,
+    2
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "The whole cafeteria gasped.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     -4,
+     1.5,
+     30
+    ],
+    "kai": [
+     0,
+     2.5,
+     0
+    ],
+    "ben": [
+     4,
+     1.5,
+     -30
+    ],
+    "lady": [
+     7.5,
+     -1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Jax got detention until summer.",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -3,
+     0.5,
+     30
+    ],
+    "jax": [
+     3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "point",
+     "xy": [
+      3,
+      0.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sob",
+     "at": "w2"
+    }
+   ],
+   "hair": {
+    "jax": {
+     "bald": 1,
+     "hairs": 1,
+     "lie_color": "#7a4a0c"
+    }
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "principal",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nora got the last slice.",
+   "set": "cafeteria",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ],
+    "red": [
+     -3.5,
+     1.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "item": "pizza_slice",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "eat",
+     "item": "pizza_slice",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then the principal smiled. \"Alright, everyone, back to class. I love Mondays.\"",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    },
+    {
+     "who": "principal",
+     "do": "wave",
+     "at": "w5"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "grin",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "principal",
+     "size": "wide",
+     "height": "chest",
+     "az": -25
+    },
+    {
+     "at": "w9",
+     "on": "principal",
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    }
+   ],
+   "not_shown": {
+    "class": "he sends everyone back to class from the cafeteria"
+   }
+  },
+  {
+   "text": "Boing.",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "hair",
+     "add": 1,
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "shock",
+     "at": 0.25
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "medium",
+     "height": "high",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "In this town, every lie grows a hair. Even his.",
+   "set": "cafeteria",
+   "place": {
+    "principal": [
+     -2,
+     0.5,
+     30
+    ],
+    "jax": [
+     3,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w7"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -2,
+      0.5
+     ],
+     "at": "w7"
+    }
+   ],
+   "hair": {
+    "principal": {
+     "hairs": 1
+    },
+    "jax": {
+     "bald": 1,
+     "hairs": 1,
+     "lie_color": "#7a4a0c"
+    }
+   },
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "close",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "principal",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "principal",
+     "size": "medium",
+     "height": "high",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}
