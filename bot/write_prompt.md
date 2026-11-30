@@ -41,7 +41,7 @@ docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a f
 ```json
 {{
   "title": "2-4 word title",
-  "youtube_title": "Title or the rule itself, under 90 characters, ending with #shorts",
+  "youtube_title": "The rule itself, as the script's first sentence says it, under 90 characters, e.g. \"In this town, laughing at a fall costs one second\"",
   "youtube_description": "The first line of the script, a blank line, then 3-5 hashtags (#roblox #robloxstory #shorts ...)",
   "youtube_tags": ["roblox", "roblox story", "..."],
   "tiktok_caption": "One hooky sentence + 4-6 hashtags, under 300 characters"

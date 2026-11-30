@@ -9,6 +9,7 @@ One platform failing doesn't stop the other. Exits 1 only if both fail.
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -48,7 +49,8 @@ def youtube(video, meta, idea):
         "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
         "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"})
     auth = {"Authorization": f"Bearer {tok['access_token']}"}
-    title = (meta.get("youtube_title") or idea.get("title") or idea["first_line"])[:100]
+    rule = re.split(r"(?<=[.!?])\s", idea["first_line"].strip())[0].rstrip(".!?")
+    title = (meta.get("youtube_title") or rule or idea.get("title") or idea["name"]).strip()[:100]
     body = {"snippet": {"title": title,
                         "description": meta.get("youtube_description") or f"{idea['first_line']}\n\n#roblox #shorts",
                         "tags": meta.get("youtube_tags", [])[:15], "categoryId": YT_CATEGORY},

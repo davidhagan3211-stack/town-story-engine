@@ -146,7 +146,8 @@ def main():
 
     if a.idea.strip():
         words = re.sub(r"(?i)^in this (town|world),?\s*", "", a.idea.strip()).split()
-        choice = clean([{"name": a.name.strip() or "_".join(words[:3]), "title": "", "first_line": a.idea.strip(),
+        first = re.split(r"(?<=[.!?])\s", a.idea.strip())[0].rstrip(".!?")   # the rule = the first sentence
+        choice = clean([{"name": a.name.strip() or "_".join(words[:3]), "title": first, "first_line": a.idea.strip(),
                          "seeds": "your own idea", "score": 0}])[0]
         how = "your own idea"
     else:
@@ -181,7 +182,7 @@ def main():
     choice["picked"] = how
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_text(json.dumps(choice, indent=2))
-    tg.send(f"✅ Making \"{choice.get('title', choice['name'])}\" ({how}).\n{choice['first_line']}\n\n"
+    tg.send(f"✅ Making \"{choice.get('title') or choice['first_line']}\" ({how}).\n{choice['first_line']}\n\n"
             f"Script + staging now, then about 40 min of drawing. I'll send the links when it's up (~1.5 h).")
     print(f"name={choice['name']}", file=gh_out)
     print("skip=false", file=gh_out)
