@@ -1,0 +1,122 @@
+# Step 1 smoke test: can a plain GitHub runner (no GPU) render this engine's EEVEE scenes, and how fast?
+# Renders the built-in demo at preview quality (540x960, 8 samples) and final quality (1080x1920, 24 samples),
+# and reports wall-clock seconds per output frame for each.
+name: smoke-test
+
+on:
+  workflow_dispatch:
+    inputs:
+      blender_series:
+        description: "Blender release series (folder on download.blender.org)"
+        default: "4.5"
+      final:
+        description: "Also time a final-quality (1080x1920) render"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    env:
+      LIBGL_ALWAYS_SOFTWARE: "1"     # Mesa llvmpipe: software OpenGL, no GPU needed
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages (FFmpeg, virtual display, software OpenGL, Blender libs)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg xvfb mesa-utils libgl1 libegl1 libglx-mesa0 \
+            libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libxkbcommon-x11-0
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Pick latest Blender ${{ inputs.blender_series }} build
+        id: bl
+        run: |
+          S="${{ inputs.blender_series }}"
+          F=$(curl -fsSL "https://download.blender.org/release/Blender$S/" \
+              | grep -oE "blender-$S\.[0-9]+-linux-x64\.tar\.xz" | sort -uV | tail -1)
+          test -n "$F" || { echo "no Linux build found for Blender $S"; exit 1; }
+          echo "file=$F" >> "$GITHUB_OUTPUT"
+          echo "url=https://download.blender.org/release/Blender$S/$F" >> "$GITHUB_OUTPUT"
+
+      - name: Cache Blender
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: ~/blender
+          key: ${{ steps.bl.outputs.file }}
+
+      - name: Install Blender
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/blender
+          curl -fsSL "${{ steps.bl.outputs.url }}" | tar xJ -C ~/blender --strip-components=1
+
+      - name: Put Blender on PATH
+        run: |
+          sudo ln -sf ~/blender/blender /usr/local/bin/blender
+          blender --version | head -1
+
+      - name: Runner info
+        run: |
+          echo "CPUs: $(nproc)"; free -h | head -2
+          xvfb-run -a glxinfo -B | grep -E "OpenGL renderer|OpenGL core profile version" || true
+
+      - name: setup_check
+        run: xvfb-run -a python setup_check.py
+
+      - name: Preview render (demo, 540x960)
+        run: |
+          s=$(date +%s)
+          xvfb-run -a -s "-screen 0 1280x1024x24" python make_video.py demo
+          e=$(date +%s)
+          n=$(ls bounce/clips/demo/frames/*.png | wc -l)
+          echo "PREVIEW frames=$n seconds=$((e-s))" | tee -a timing.txt
+          mkdir -p out/preview && cp bounce/clips/demo/out.mp4 bounce/clips/demo/sheet_*.jpg out/preview/ 2>/dev/null || true
+
+      - name: Final render (demo, 1080x1920)
+        if: inputs.final
+        run: |
+          rm -rf bounce/clips/demo/segs bounce/clips/demo/frames
+          s=$(date +%s)
+          xvfb-run -a -s "-screen 0 1280x1024x24" python make_video.py demo --final --jobs "$(nproc)"
+          e=$(date +%s)
+          n=$(ls bounce/clips/demo/frames/*.png | wc -l)
+          echo "FINAL frames=$n seconds=$((e-s))" | tee -a timing.txt
+          mkdir -p out/final && cp bounce/clips/demo/out.mp4 bounce/clips/demo/sheet_*.jpg out/final/ 2>/dev/null || true
+
+      - name: Summary
+        if: always()
+        run: |
+          touch timing.txt
+          {
+            echo "### Smoke test: ${{ steps.bl.outputs.file }} on $(nproc) CPUs"
+            echo '| quality | frames | wall seconds | seconds/frame |'
+            echo '|---|---|---|---|'
+            while read q f s; do
+              n=${f#frames=}; t=${s#seconds=}
+              echo "| $q | $n | $t | $(python -c "print(round($t/max($n,1),2))") |"
+            done < timing.txt
+          } >> "$GITHUB_STEP_SUMMARY"
+          cat timing.txt
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smoke-demo
+          path: |
+            out/
+            timing.txt
+          if-no-files-found: warn
