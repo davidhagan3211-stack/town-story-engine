@@ -2,7 +2,58 @@
 
 This folder makes vertical "In this town..." Roblox-style story Shorts (about 30-150 s): blocky characters in real
 Roblox clothing, bouncy animation, a cut every second or two, one-word captions and a narrator. Blender draws the
-pictures; Python does everything else. It all runs on the user's own computer, free, except Claude itself.
+pictures; Python does everything else. **In this copy, Blender runs in the cloud (GitHub Actions), never on this
+computer: read "This setup" below first. It overrides anything else in this file or the skills.**
+
+## This setup: cloud rendering on GitHub Actions
+
+| what | value |
+|---|---|
+| this computer | a Chromebook (Linux), **2.7 GB RAM**. **Never install Blender here** and never run `make_video.py preview`, `final` or `demo` (they start Blender). `setup_check.py --fix` and the `setup` skill would install Blender: don't run them, even though `settings.json` doesn't exist (the defaults are fine; voice = free Microsoft voice). |
+| GitHub repo | **davidhagan3211-stack/town-story-engine** (public fork of CocajolaOffical/town-story-engine; remote `origin`, the original is `upstream`). `gh` is at `~/.local/bin/gh`. |
+| local Python | `.venv/` (requirements.txt, not committed). Use `.venv/bin/python make_video.py ...` for `new`, `cast`, `voice`, `check`: they are light and run fine here (voice ~90 s, check ~15 s for 60 s of video). |
+| make a video | **`/new-short [idea]`** (`.claude/commands/new-short.md`): idea (or 3 pitches) -> script -> plan.json -> voice -> check -> cloud render -> `finished/<name>.mp4`. |
+| render only | `./cloud_render.sh <name> [final\|preview]`: copies the video to `videos/<name>/` (script.txt, plan.json, story.py, audio/vo_raw.*, audio/music.*), commits + pushes, starts the `render` workflow with the local voice length as `target_seconds`, waits, downloads to `finished/<name>.mp4`. |
+| finished videos | `finished/` (not committed). The cloud keeps only the `video-<name>` artifact (out.mp4, 30 days). |
+
+**How the cloud render works** (`.github/workflows/render.yml`, helpers in `.github/ci/`, shared setup in
+`.github/actions/setup/`):
+1. `prepare` (~1.5 min): voice timings from the committed vo_raw, `check` (must be `0 problem(s)`; the input
+   `strict_check=false` is only for benchmarks), then `plan_chunks.py` cuts every segment into ~12-frame pieces,
+   shuffles them and deals them out evenly to the runners.
+2. `render` (**20 runners** in parallel, ubuntu-24.04, 4 CPUs, no GPU: Blender 5.2.5 EEVEE on Mesa software
+   OpenGL under xvfb): each runner's 2 Blender processes pull pieces from a queue (`render_chunks.py`), draw them
+   at **720x1280, 8 samples**, then `finish_frames.py` upscales to **1080x1920** (Lanczos), colour grades (vivid)
+   and burns in the captions. Preview = 540x960, no upscale.
+3. `assemble` (~4 min): checks every frame arrived, `story_render.py --only-post --grade none --no-captions`
+   joins, mixes the sound and encodes, uploads `video-<name>` (out.mp4 only), then **deletes this run's frame
+   artifacts** (`frames-<name>-*`) and the working folder artifact (`clip-<name>`).
+
+**Timings** (benchmark 2026-11-30, a 60 s video = 1440 frames, final): **40.6 min** total: prepare 1.5, slowest
+runner 35 (render + finish), assemble 4. Mean 19 s/frame per runner (72 frames each). Runner speed varies ~2x with
+the CPU GitHub hands out (Xeon 6975P ~12-17 s/frame, EPYC 7763 / Xeon 8370C ~21-28 s/frame) and the slowest runner
+sets the time. Render time grows about in line with video length (90 s ~60 min). 20 runners is the most a free
+account runs at once; 15 runners took 47 min. 12 samples was ~35% slower. Settled: don't re-tune without being asked.
+
+**Gotchas:** Blender 5.2.5 is pinned in the setup action and cached by GitHub, because download.blender.org often
+answers 403 to CI (mirrors are the fallback). The engine needs Blender 5.x (`BLENDER_EEVEE`; 4.x fails).
+`bounce/clips/*/` is git-ignored, so videos are committed under `videos/<name>/`. Pushing workflow files needs the
+gh token's `workflow` scope (`gh auth refresh -h github.com -s workflow`). `smoke.yml` is the one-runner install
+test.
+
+## Story rules for this channel
+
+From the user's notes on Cocajola's tutorial (`~/video-notes/`, see `~/video-notes/INDEX.md`), on top of the
+engine's own rules (`bounce/STORY_PIPELINE.md`, `town-story-scripts` skill):
+- **Cuts every 3-4 s at most.** The engine's `check` caps shots at 3 s, which meets this; cut often.
+- **The story comes full circle:** "In this town, [strange rule]" -> what it causes in the town -> the same rule (or
+  its loophole) resolves it, and the last line echoes the first.
+- **Bring original ideas.** Claude's stock pitches repeat across everyone using the engine (spelling bee -> bug,
+  locked in school, cookie -> float away): check `videos/` and avoid repeats; the user's own ideas come first.
+- **The story is what goes viral**, not the polish: spend the effort on the premise, the hook and the ending.
+- Watch for **characters phasing in/out** and **off-centre signs**; `check` only checks scenes, not the words: look at
+  frames from the finished video before calling it done.
+- About 60 s / ~260 words is the default length (renders in ~41 min). No copyrighted music.
 
 ## Who you are talking to
 

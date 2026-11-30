@@ -11,3 +11,8 @@ cast_lineup.png
 
 # your own recording notes
 FILMING_NOTES.md
+
+# local Python packages for voice + check (no Blender here: rendering happens on GitHub Actions)
+.venv/
+# finished videos downloaded by cloud_render.sh
+finished/
