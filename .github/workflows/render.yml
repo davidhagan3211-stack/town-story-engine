@@ -32,6 +32,10 @@ on:
       target_seconds:
         description: "Voice length target in seconds (speeds the voice up to fit, max 1.25x)"
         default: "89"
+      strict_check:
+        description: "Stop if the staging check finds problems (turn off only for benchmarks)"
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -78,9 +82,14 @@ jobs:
         run: python make_video.py voice "$CLIP" --target "$TARGET"
 
       - name: Staging check (must be 0 problems)
+        env:
+          STRICT: ${{ inputs.strict_check }}
         run: |
           python make_video.py check "$CLIP" | tee check.txt
-          grep -q "^0 problem(s)" check.txt || { echo "::error::staging check found problems: fix plan.json"; exit 1; }
+          if ! grep -q "^0 problem(s)" check.txt; then
+            if [ "$STRICT" = "true" ]; then echo "::error::staging check found problems: fix plan.json"; exit 1; fi
+            echo "::warning::staging check found problems (strict_check is off, rendering anyway)"
+          fi
 
       - name: Quality settings
         id: q
