@@ -1,0 +1,2551 @@
+{
+ "cast": {
+  "red": "red",
+  "nora": "nora",
+  "jax": "jax",
+  "gary": "gary",
+  "ben": "ben",
+  "kai": "kai",
+  "mia": "mia",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "In this town, laughing at a fall costs one second of life.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     -90
+    ],
+    "zoe": [
+     9,
+     -3.5,
+     30
+    ],
+    "kai": [
+     -13,
+     -3,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "fall",
+     "at": "w6"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      2,
+      0.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "-1 SEC",
+     "over": "zoe",
+     "show": "w7",
+     "color": "#ef4444",
+     "z": 6.0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w6",
+     "on": [
+      "ben",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Everybody knows it. Everybody still laughs.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     -4.5,
+     0.5,
+     -20
+    ],
+    "kai": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "nod",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      0,
+      8
+     ]
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Trip on the stairs? Ha. Minus one second.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -6,
+     0.5,
+     -90
+    ],
+    "zoe": [
+     7,
+     -3.8,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -3,
+      0.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "fall",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      1,
+      0.5
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "stairs",
+     "pos": [
+      11,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "signs": [
+    {
+     "text": "-1 SEC",
+     "over": "zoe",
+     "show": "w5",
+     "color": "#ef4444",
+     "z": 6.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w2",
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": [
+      "ben",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:stairs",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Slip in the cafeteria? Ha. Minus one second.",
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     -6,
+     0.5,
+     -90
+    ],
+    "mia": [
+     6,
+     -3,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.5,
+      0.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "fall",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      0.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "-1 SEC",
+     "over": "mia",
+     "show": "w5",
+     "color": "#ef4444",
+     "z": 6.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w2",
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": [
+      "kai",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Me? I'm Red, the clumsiest kid in school.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w5",
+     "pose": "shrug"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I fall forty times a day.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     -90
+    ],
+    "kai": [
+     6,
+     3,
+     160
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "at": "w0",
+     "to": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "fall",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "pain",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "get_up",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "grin",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "And my best friend Nora laughs every single time.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -5,
+     0.5,
+     -90
+    ],
+    "nora": [
+     4,
+     2.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "fall",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "pain",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -2,
+      0.5
+     ]
+    }
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "Then one Monday, a number floated over her head. Ten seconds left.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ],
+    "red": [
+     -4.5,
+     2,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "nora",
+     "do": "look",
+     "at": "w6",
+     "turn": 20
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "signs": [
+    {
+     "text": "10",
+     "over": "nora",
+     "show": "w4",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Ten! She had laughed her whole life away at me.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     2.5,
+     0.5,
+     30
+    ],
+    "red": [
+     -2.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "laughed": "she is shocked at her own clock, not laughing"
+   },
+   "signs": [
+    {
+     "text": "10",
+     "over": "nora",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I begged her to stop. Then I tripped on my own shoelace.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     0
+    ],
+    "nora": [
+     5,
+     -3.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "fall",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "pain",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nora giggled. Nine.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     3,
+     0.5,
+     20
+    ],
+    "red": [
+     -3,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "nora",
+     "show": "w2",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ]
+  },
+  {
+   "text": "I panicked. I had nine seconds to fix this.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     6,
+     3.5,
+     160
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w4",
+     "pose": "think",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "nora",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Our janitor, Gary, leaned on his mop.",
+   "set": "school_hall",
+   "place": {
+    "gary": [
+     2.5,
+     0.5,
+     20
+    ],
+    "red": [
+     -3,
+     1,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hips"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "smug",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gary",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Kid, nobody told you the second rule? Help someone up, and you get a second back.",
+   "set": "school_hall",
+   "place": {
+    "gary": [
+     2.5,
+     0.5,
+     25
+    ],
+    "red": [
+     -2.5,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2.5,
+      0.5
+     ]
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "talk",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "gary",
+     "do": "wave",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w13"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "signs": [
+    {
+     "text": "+1 SEC",
+     "over": "red",
+     "show": "w13",
+     "color": "#22c55e",
+     "z": 6.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "gary",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "gary",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w14",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 5,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I had never helped anybody. I was always the one on the floor.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w2",
+     "pose": "shrug"
+    },
+    {
+     "who": "red",
+     "do": "walk",
+     "at": "w6",
+     "to": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "fall",
+     "at": "w12"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "pain",
+     "at": "w12"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "So I pulled Nora up. Ten.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     -70
+    ],
+    "nora": [
+     2.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "fall",
+     "at": 0.5,
+     "direction": 1
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "pain",
+     "at": 0.5
+    },
+    {
+     "who": "red",
+     "do": "help_up",
+     "at": "w1",
+     "target": "nora"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "10",
+     "over": "nora",
+     "show": "w5",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ]
+  },
+  {
+   "text": "But she kept laughing. Nine. Eight.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     2,
+     0.5,
+     20
+    ],
+    "red": [
+     -3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "nora",
+     "show": "w4",
+     "hide": "w5",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    },
+    {
+     "text": "8",
+     "over": "nora",
+     "show": "w5",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Then, at recess, disaster.",
+   "set": "playground",
+   "place": {
+    "kai": [
+     -6,
+     0.5,
+     -20
+    ],
+    "mia": [
+     0,
+     1,
+     0
+    ],
+    "ben": [
+     6,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "Someone spilled a bucket of marbles across the playground.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -5,
+     0.5,
+     -15
+    ],
+    "kai": [
+     6,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w1",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "pos": [
+      -1,
+      2,
+      0.35
+     ],
+     "size": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#ef4444"
+    },
+    {
+     "pos": [
+      1.5,
+      3,
+      0.35
+     ],
+     "size": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#3b82f6"
+    },
+    {
+     "pos": [
+      3,
+      1.5,
+      0.35
+     ],
+     "size": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#facc15"
+    },
+    {
+     "pos": [
+      -3,
+      3.5,
+      0.35
+     ],
+     "size": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#22c55e"
+    },
+    {
+     "pos": [
+      0,
+      0.5,
+      0.35
+     ],
+     "size": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#a855f7"
+    },
+    {
+     "pos": [
+      4.5,
+      3.2,
+      0.35
+     ],
+     "size": [
+      0.7,
+      0.7,
+      0.7
+     ],
+     "color": "#f97316"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "ben",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Every kid slipped. Fifty kids on the ground. Fifty kids laughing.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -17,
+     0.5,
+     0
+    ],
+    "kai": [
+     -8,
+     0.5,
+     0
+    ],
+    "mia": [
+     1,
+     0.5,
+     0
+    ],
+    "zoe": [
+     10,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "fall_back",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "fall_back",
+     "at": "w2+0.25"
+    },
+    {
+     "who": "mia",
+     "do": "fall_back",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "fall_back",
+     "at": "w3+0.2"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "look": "day",
+   "life": [
+    3,
+    3
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "ben",
+     "size": "wide",
+     "height": "ground",
+     "az": 30
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "kai",
+      "mia",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": [
+      "mia",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Numbers dropped everywhere. Nora's said three.",
+   "set": "playground",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     -9,
+     0.5,
+     -30
+    ],
+    "kai": [
+     9,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "scream",
+     "at": "w5"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    1
+   ],
+   "signs": [
+    {
+     "text": "7",
+     "over": "ben",
+     "show": "w1",
+     "color": "#ef4444",
+     "z": 6.0
+    },
+    {
+     "text": "5",
+     "over": "kai",
+     "show": "w1+0.2",
+     "color": "#ef4444",
+     "z": 6.0
+    },
+    {
+     "text": "3",
+     "over": "nora",
+     "show": "w5",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "nora",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized: laughing costs a second, but helping gives one back.",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     -8,
+     -2.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w3",
+     "pose": "think"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w8"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "helping": "he decides to help (shown next)"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "So I ran.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -14,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      12,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w2"
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "I pulled up Nora. Plus one. I pulled up Jax. Plus one.",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     45
+    ],
+    "nora": [
+     -6.5,
+     0.5,
+     0
+    ],
+    "jax": [
+     6.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "fall_back",
+     "at": 0.4
+    },
+    {
+     "who": "jax",
+     "do": "fall_back",
+     "at": 0.4
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "pain",
+     "at": 0.4
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "pain",
+     "at": 0.4
+    },
+    {
+     "who": "red",
+     "do": "help_up",
+     "at": "w1",
+     "target": "nora"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -45
+    },
+    {
+     "who": "red",
+     "do": "help_up",
+     "at": "w7",
+     "target": "jax"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": "w10"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "+1",
+     "over": "nora",
+     "show": "w4",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.3
+    },
+    {
+     "text": "+1",
+     "over": "jax",
+     "show": "w10",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "nora",
+      "jax"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": [
+      "red",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I pulled up every kid,",
+   "set": "playground",
+   "place": {
+    "red": [
+     -10,
+     1,
+     -60
+    ],
+    "kai": [
+     -4,
+     -2,
+     0
+    ],
+    "mia": [
+     6,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "fall_back",
+     "at": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "fall_back",
+     "at": 0.5
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -4,
+      4
+     ]
+    },
+    {
+     "who": "red",
+     "do": "help_up",
+     "at": "w3",
+     "target": "kai"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "kai",
+     "size": "medium",
+     "height": "high",
+     "az": 20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "faster than they could laugh.",
+   "set": "playground",
+   "place": {
+    "red": [
+     3,
+     1,
+     -60
+    ],
+    "ben": [
+     10,
+     -2,
+     0
+    ],
+    "zoe": [
+     17,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "fall_back",
+     "at": 0.3
+    },
+    {
+     "who": "zoe",
+     "do": "fall_back",
+     "at": 0.5
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      9,
+      4
+     ]
+    },
+    {
+     "who": "red",
+     "do": "help_up",
+     "at": "w1",
+     "target": "ben"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": "w3",
+     "to": [
+      15,
+      5.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "help_up",
+     "at": "w4",
+     "target": "zoe"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "laugh": "the kids are too busy being helped to laugh"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "zoe",
+     "size": "medium",
+     "height": "high",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The numbers stopped. Then they climbed.",
+   "set": "playground",
+   "place": {
+    "nora": [
+     -4,
+     0.5,
+     -10
+    ],
+    "ben": [
+     4,
+     0.5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    1
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "over": "nora",
+     "show": 0,
+     "hide": "w3",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    },
+    {
+     "text": "4",
+     "over": "nora",
+     "show": "w3",
+     "hide": "w5",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.3
+    },
+    {
+     "text": "5",
+     "over": "nora",
+     "show": "w5",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.3
+    },
+    {
+     "text": "5",
+     "over": "ben",
+     "show": 0,
+     "hide": "w4",
+     "color": "#ef4444",
+     "z": 6.0
+    },
+    {
+     "text": "6",
+     "over": "ben",
+     "show": "w4",
+     "color": "#22c55e",
+     "z": 6.0
+    }
+   ]
+  },
+  {
+   "text": "Nobody laughed. Everybody cheered. Gary just smiled.",
+   "set": "playground",
+   "place": {
+    "nora": [
+     -5,
+     0.5,
+     -10
+    ],
+    "kai": [
+     0,
+     1,
+     0
+    ],
+    "ben": [
+     5,
+     0.5,
+     10
+    ],
+    "gary": [
+     10,
+     -2,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up",
+     "face": "joy"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "gary",
+     "do": "nod",
+     "at": "w5"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    1
+   ],
+   "not_shown": {
+    "laughed": "nobody laughs; they cheer"
+   },
+   "sfx": [
+    [
+     "sparkle",
+     "w2",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "kai",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 5,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "nora",
+      "ben",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nora hugged me and cried.",
+   "set": "playground",
+   "place": {
+    "nora": [
+     -2,
+     0.5,
+     -20
+    ],
+    "red": [
+     2,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hug",
+     "at": "w1",
+     "to": "red"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "cry",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w1"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 0.5,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -40,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The next morning, on the stairs, Nora tripped.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     -5,
+     -2.5,
+     -30
+    ],
+    "red": [
+     8,
+     -3.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -2,
+      2
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "nora",
+     "do": "fall",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hold_forward",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "stairs",
+     "pos": [
+      11,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "nora",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w10",
+     "on": "prop:stairs",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "In this town, I never laugh at a fall.",
+   "set": "playground",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     -90
+    ],
+    "red": [
+     8,
+     -3.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "fall",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hold_forward",
+     "face": "worried"
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "laugh": "the narrator refuses to laugh; he stays serious"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "wide",
+     "height": "chest",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w8",
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "I catch it.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -1.5,
+     0.5,
+     0
+    ],
+    "ben": [
+     1.5,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "scoop",
+     "at": "w1",
+     "target": "ben"
+    }
+   ],
+   "look": "day",
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}
