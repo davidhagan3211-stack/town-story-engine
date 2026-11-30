@@ -4,8 +4,8 @@
 
 Some shots cost twice as much per frame as others (more characters, more props), so giving each runner one
 stretch of the video leaves some runners finishing at 25 minutes and others at 55. Instead every segment is cut
-into pieces of about --piece frames and the pieces are dealt round-robin across the timeline: each runner gets a
-slice of every part of the video, so the heavy shots are shared out evenly. On a runner, <workers_per_runner>
+into pieces of about --piece frames and the pieces are dealt out at random (balanced by frame count): each runner gets
+a slice of every part of the video, so the heavy shots are shared out evenly. On a runner, <workers_per_runner>
 Blender processes pull pieces from one queue.
 
 Writes <clip_dir>/ci_plan.json and prints the GitHub Actions matrix (a JSON list of runner indexes).
@@ -15,6 +15,7 @@ import argparse
 import importlib.util
 import json
 import os
+import random
 import sys
 
 MIN_PIECE = 6   # never start a Blender process for fewer frames than this (startup costs a few frames' worth)
@@ -46,7 +47,15 @@ for i, s in enumerate(story.SEGMENTS):
 total = sum(n for _, n in segs)
 
 R = max(1, min(a.runners, len(pieces)))
-runners = [pieces[k::R] for k in range(R)]       # round-robin along the timeline
+# shuffle (fixed seed, so a re-run splits the same way) then always give the next piece to the runner with the
+# fewest frames: every runner gets a random spread of the whole video, and no two runners line up with a pattern
+# that repeats in the video (dealing every 15th piece gave the same heavy shots to the same runners)
+random.Random(7).shuffle(pieces)
+runners, loads = [[] for _ in range(R)], [0] * R
+for p in sorted(pieces, key=lambda p: p[1] - p[2]):    # biggest first (stable, so the shuffle still decides ties)
+    k = loads.index(min(loads))
+    runners[k].append(p)
+    loads[k] += p[2] - p[1] + 1
 plan = {"fps": story.FPS, "total_frames": total, "workers": max(1, a.workers),
         "segments": {str(i): n for i, n in segs}, "runners": runners}
 json.dump(plan, open(os.path.join(a.clip, "ci_plan.json"), "w"), indent=1)

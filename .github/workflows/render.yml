@@ -2,8 +2,9 @@
 #
 #   videos/<name>/script.txt + plan.json (+ optional story.py, audio/vo_raw.*, audio/music.*)  -> committed by you
 #   prepare  : voice + timings, staging check, split frames into equal chunks
-#   render   : N runners in parallel, each renders its chunks with Blender (software OpenGL, no GPU)
-#   assemble : join, upscale to 1080x1920 (final), grade, captions, sound mix -> artifact "video-<name>"
+#   render   : N runners in parallel: Blender draws their pieces (software OpenGL, no GPU), then they upscale
+#              to 1080x1920 (final), colour grade and burn in captions
+#   assemble : check, join, sound mix, encode -> artifact "video-<name>"
 #
 # Start it with ./cloud_render.sh <name> [final|preview]  or  gh workflow run render.yml -f clip=<name>
 name: render
@@ -152,6 +153,11 @@ jobs:
           xvfb-run -a -s "-screen 0 1280x1024x24" \
             python .github/ci/render_chunks.py "bounce/clips/$CLIP" "$RUNNER" --res "$RES" --samples "$SAMPLES" $QFLAG
 
+      - name: Upscale, grade and caption my frames
+        env:
+          UPSCALE: ${{ needs.prepare.outputs.upscale }}
+        run: python .github/ci/finish_frames.py "bounce/clips/$CLIP" ${UPSCALE:+--to "$UPSCALE"}
+
       - uses: actions/upload-artifact@v4
         with:
           name: frames-${{ inputs.clip }}-${{ matrix.runner }}
@@ -179,13 +185,11 @@ jobs:
           path: bounce/clips/${{ inputs.clip }}/segs/
           merge-multiple: true
 
-      - name: Check frames and upscale
-        env:
-          UPSCALE: ${{ needs.prepare.outputs.upscale }}
-        run: python .github/ci/upscale_frames.py "bounce/clips/$CLIP" ${UPSCALE:+--to "$UPSCALE"}
+      - name: Check every frame arrived
+        run: python .github/ci/upscale_frames.py "bounce/clips/$CLIP"
 
-      - name: Join, grade, captions, sound -> out.mp4
-        run: python bounce/tools/story_render.py "bounce/clips/$CLIP" --only-post
+      - name: Join, sound mix, encode -> out.mp4
+        run: python bounce/tools/story_render.py "bounce/clips/$CLIP" --only-post --grade none --no-captions
 
       - name: Summary
         run: |
