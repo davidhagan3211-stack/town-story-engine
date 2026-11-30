@@ -8,8 +8,8 @@ inputs:
     description: "Blender release series (5.x: the engine uses the BLENDER_EEVEE engine name)"
     default: "5.2"
   blender_file:
-    description: "Exact build file (e.g. blender-5.2.5-linux-x64.tar.xz). Set it to skip asking blender.org"
-    default: ""
+    description: "Exact build file. Pinned so runs use the GitHub cache and never need blender.org; blank = newest in the series"
+    default: "blender-5.2.5-linux-x64.tar.xz"
 outputs:
   blender_file:
     description: "The Blender build file that was used"
@@ -67,7 +67,13 @@ runs:
       shell: bash
       run: |
         mkdir -p ~/blender
-        curl -fsSL --retry 5 --retry-all-errors --retry-delay 15 "${{ steps.bl.outputs.url }}" | tar xJ -C ~/blender --strip-components=1
+        U="${{ steps.bl.outputs.url }}"
+        for u in "$U" "${U/download.blender.org/mirrors.ocf.berkeley.edu/blender}" "${U/download.blender.org/ftp.nluug.nl/pub/graphics/blender}"; do
+          echo "downloading $u"
+          curl -fsSL --retry 3 --retry-all-errors --retry-delay 15 "$u" | tar xJ -C ~/blender --strip-components=1 && exit 0
+          rm -rf ~/blender/*
+        done
+        echo "::error::could not download Blender from blender.org or its mirrors"; exit 1
 
     - name: Put Blender on PATH
       if: inputs.blender == 'true'
