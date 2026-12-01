@@ -1,0 +1,1795 @@
+{
+ "cast": {
+  "red": "red",
+  "jax": "jax",
+  "nora": "nora",
+  "teacher": "teacher",
+  "gary": "gary",
+  "principal": "principal",
+  "mia": "mia",
+  "ben": "ben",
+  "zoe": "zoe",
+  "kai": "kai"
+ },
+ "cover": {
+  "text": "YAWNS STEAL THE SUN 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "sleep",
+    "pose": "both_arms_up"
+   },
+   {
+    "who": "jax",
+    "face": "shock",
+    "pose": "hands_on_head"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, every time you yawn, the sun sets ten minutes earlier.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     3,
+     0
+    ],
+    "nora": [
+     -7,
+     0,
+     25
+    ],
+    "jax": [
+     7,
+     0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "red",
+     "do": "backwards",
+     "dist": 4,
+     "dur": 1.1,
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "neutral",
+     "at": "w7"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "red",
+      "nora",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Everybody knows it. Everybody still yawns.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -2,
+     0,
+     10
+    ],
+    "nora": [
+     -8,
+     0,
+     25
+    ],
+    "jax": [
+     5,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "nod",
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 5,
+     "face": "sleep"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "nora",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Sleepy in math? Yawn. Ten minutes gone.",
+   "set": "school_hall",
+   "place": {
+    "mia": [
+     0,
+     0,
+     0
+    ],
+    "ben": [
+     6,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 3,
+     "face": "sleep"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "mia",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Bored at lunch? Yawn. Ten more.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     0,
+     0,
+     0
+    ],
+    "kai": [
+     6,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 3,
+     "face": "sleep"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "look": "hall_night",
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "zoe",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Me? I'm Red, the sleepiest kid in school. I yawn forty times a day.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w1",
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 8,
+     "face": "sleep"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "neutral",
+     "at": "w11"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.86,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Forty yawns is four hundred minutes. Our recess is always in the dark.",
+   "set": "park",
+   "place": {
+    "red": [
+     -4,
+     0,
+     40
+    ],
+    "kai": [
+     5,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 1,
+     "face": "sleep"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 8,
+     "face": "shock"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.68,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Jax pointed at me. \"Stop yawning, Red! I want to play in the sun!\"",
+   "set": "park",
+   "place": {
+    "jax": [
+     4,
+     0,
+     -50
+    ],
+    "red": [
+     -4,
+     0,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      -4,
+      0
+     ],
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hips",
+     "at": 9,
+     "face": "angry"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "jax",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.48,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I tried everything. I pinched my nose. I slapped my cheeks. Nothing worked.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ],
+    "nora": [
+     6,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 4,
+     "face": "pain"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 8,
+     "face": "pain"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w11"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "worried",
+     "at": "w1"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 2.05,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nora, my best friend, always said it wasn't my fault. That never helped.",
+   "set": "park",
+   "place": {
+    "nora": [
+     -5,
+     0,
+     30
+    ],
+    "red": [
+     4,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "shrug",
+     "at": 6
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w10"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.58,
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then on Monday, our teacher gave the longest lesson ever.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     1,
+     -1,
+     0
+    ],
+    "red": [
+     -4,
+     0,
+     40
+    ],
+    "nora": [
+     6,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "give",
+     "to": "red",
+     "item": "homework",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sus",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "red"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Nobody leaves until the sun sets,\" he said.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     0,
+     0
+    ],
+    "nora": [
+     -6,
+     0,
+     30
+    ],
+    "jax": [
+     6,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "point",
+     "xy": [
+      0,
+      8
+     ],
+     "at": "w0"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "teacher",
+      "nora",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "And today was Nora's birthday. She started to cry.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     0,
+     0,
+     0
+    ],
+    "red": [
+     6,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "cry",
+     "at": "w6"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 6
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I begged him to let us go. He just pointed at the window. \"Sunset, Red.\"",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     -6,
+     0,
+     40
+    ],
+    "red": [
+     2,
+     0,
+     -30
+    ],
+    "nora": [
+     8,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 1,
+     "face": "worried"
+    },
+    {
+     "who": "teacher",
+     "do": "point",
+     "xy": [
+      8,
+      3
+     ],
+     "at": "w9"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w13"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "teacher",
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.93,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The sun was high. Hours to go. Everyone groaned.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -3,
+     0,
+     20
+    ],
+    "nora": [
+     3,
+     0,
+     -20
+    ],
+    "jax": [
+     8,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 6,
+     "face": "sad"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hips",
+     "at": 6,
+     "face": "angry"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "nora",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.54,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Jax whispered, \"Don't you dare yawn.\"",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -4,
+     0,
+     45
+    ],
+    "red": [
+     4,
+     0,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "xy": [
+      4,
+      0
+     ],
+     "at": "w2",
+     "face": "angry"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "jax",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized: yawns are contagious.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "think",
+     "at": 3,
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "So I stretched my arms wide and yawned the biggest yawn of my life.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ],
+    "jax": [
+     -7,
+     0,
+     35
+    ],
+    "nora": [
+     7,
+     0,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 2,
+     "face": "sleep"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "jax",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.73,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nora yawned. Jax yawned. Thirty kids yawned, one after another.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     -7,
+     0,
+     25
+    ],
+    "jax": [
+     -2,
+     0,
+     10
+    ],
+    "ben": [
+     3,
+     0,
+     -10
+    ],
+    "mia": [
+     8,
+     0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 1,
+     "face": "sleep"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 3,
+     "face": "sleep"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 6,
+     "face": "sleep"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 8,
+     "face": "sleep"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "nora",
+      "jax",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.8,
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Gary the janitor yawned. Then the principal.",
+   "set": "school_hall",
+   "place": {
+    "gary": [
+     -4,
+     0,
+     20
+    ],
+    "principal": [
+     4,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 3,
+     "face": "sleep"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 6,
+     "face": "sleep"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "gary",
+      "principal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Hundreds of minutes, gone in seconds.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     0,
+     0
+    ],
+    "red": [
+     -6,
+     0,
+     40
+    ],
+    "nora": [
+     6,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 1,
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "look": "hall_night",
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "teacher",
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Ten minutes. Twenty. Thirty.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -5,
+     0,
+     30
+    ],
+    "nora": [
+     0,
+     0,
+     0
+    ],
+    "jax": [
+     5,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "nora",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The sky turned orange, then purple, then black.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -5,
+     0,
+     30
+    ],
+    "nora": [
+     0,
+     0,
+     0
+    ],
+    "jax": [
+     5,
+     0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 3,
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "nora",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Our teacher stared outside. The sun was gone. \"Fine,\" he muttered. \"School's out.\"",
+   "set": "school_front",
+   "place": {
+    "teacher": [
+     0,
+     0,
+     0
+    ],
+    "red": [
+     -6,
+     0,
+     35
+    ],
+    "nora": [
+     6,
+     0,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "teacher",
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 2.3,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Everyone cheered and ran outside.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -8,
+     0,
+     20
+    ],
+    "nora": [
+     0,
+     0,
+     0
+    ],
+    "jax": [
+     8,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 1,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 1,
+     "face": "joy"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 1,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -16,
+      3
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "run",
+     "to": [
+      0,
+      -9
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      16,
+      -3
+     ],
+     "at": "w3"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "nora",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nora hugged me and laughed. Best birthday ever, she said.",
+   "set": "park",
+   "place": {
+    "nora": [
+     -3.5,
+     0,
+     40
+    ],
+    "red": [
+     3.5,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hug",
+     "to": "red",
+     "at": "w1",
+     "until": "w4"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "look": "night",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -35,
+     "world_az": true
+    },
+    {
+     "at": 1.5,
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The next morning, our teacher tried so hard not to yawn.",
+   "set": "school_front",
+   "place": {
+    "teacher": [
+     0,
+     0,
+     0
+    ],
+    "red": [
+     -7,
+     0,
+     40
+    ],
+    "nora": [
+     7,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "pain",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "grin",
+     "at": "w5"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "teacher",
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.41,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "In this town, every time you yawn, the sun sets ten minutes earlier. Even the teacher's.",
+   "set": "school_front",
+   "place": {
+    "teacher": [
+     0,
+     0,
+     0
+    ],
+    "red": [
+     -7,
+     0,
+     40
+    ],
+    "nora": [
+     7,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "pain",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 14,
+     "face": "sleep"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w15"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w15"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "teacher",
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 2.16,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 8,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}
