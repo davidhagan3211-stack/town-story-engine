@@ -31,8 +31,8 @@ the secret with `GH_SECRETS_TOKEN`). Secrets are set from git-ignored `keys.env`
 
 **How the cloud render works** (`.github/workflows/render.yml`, helpers in `.github/ci/`, shared setup in
 `.github/actions/setup/`):
-1. `prepare` (~1.5 min): the voice (the bot's, handed over as the artifact `voice-<name>`; otherwise made here from the
-   ElevenLabs secrets, so a manual render is a new take and costs credits again) + timings, `check` (must be `0 problem(s)`; the input
+1. `prepare` (~1.5 min): the voice (the bot's, handed over as the artifact `voice-<name>`; a manual render's
+   encrypted take; otherwise made here from the ElevenLabs secrets as a last resort) + timings, `check` (must be `0 problem(s)`; the input
    `strict_check=false` is only for benchmarks), then `plan_chunks.py` cuts every segment into ~12-frame pieces,
    shuffles them and deals them out evenly to the runners.
 2. `render` (**20 runners** in parallel, ubuntu-24.04, 4 CPUs, no GPU: Blender 5.2.5 EEVEE on Mesa software
@@ -59,7 +59,10 @@ but its default cover is the first frame = the cover. If the cover step fails th
 Add a cover to an already rendered video: `gh workflow run cover.yml -f clip=<name>` (~5 min).
 
 **Voice files are never committed (user's rule, 2026-12-01):** `videos/*/audio/vo_raw.*` is git-ignored; the bot's
-write job uploads it as the 1-day artifact `voice-<name>`, render's assemble deletes it. The ElevenLabs voice that was
+write job uploads it as the 1-day artifact `voice-<name>`, render's assemble deletes it. Manual renders
+(`cloud_render.sh`) commit the local take **encrypted** as `videos/<name>/audio/voice-mp3.enc` (AES-256, openssl,
+key `VOICE_KEY` in keys.env = the `VOICE_KEY` GitHub secret; never print it) and render.yml unlocks it, so the cloud
+uses the exact take the local check passed with. The ElevenLabs voice that was
 committed (gold_secret) was removed from git history too. Older Brian/Andrew `vo_raw.mp3` files (Microsoft voices) are
 still in the repo.
 

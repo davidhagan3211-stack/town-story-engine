@@ -3,7 +3,8 @@
 #   videos/<name>/script.txt + plan.json (+ optional story.py, audio/music.*)  -> committed by you
 #   prepare  : voice + timings, staging check, split frames into equal chunks. Voice files are never committed:
 #              the daily-short bot hands its voice over as the artifact voice-<name> (deleted after assemble);
-#              otherwise prepare makes it here from the ElevenLabs secrets (Brian if that fails).
+#              a manual render (cloud_render.sh) commits it encrypted (audio/voice-*.enc, unlocked here with
+#              the VOICE_KEY secret); otherwise prepare makes it from the ElevenLabs secrets (Brian if that fails).
 #   render   : N runners in parallel: Blender draws their pieces (software OpenGL, no GPU), then they upscale
 #              to 1080x1920 (final), colour grade and burn in captions
 #   assemble : check, join, sound mix, encode -> artifact "video-<name>" (out.mp4 only; frame artifacts deleted)
@@ -100,6 +101,23 @@ jobs:
         with:
           name: voice-${{ inputs.clip }}
           path: bounce/clips/${{ inputs.clip }}/audio/
+
+      - name: Unlock the encrypted voice of a manual render (videos/<name>/audio/voice-*.enc), if there is one
+        env:
+          VOICE_KEY: ${{ secrets.VOICE_KEY }}
+        run: |
+          A="bounce/clips/$CLIP/audio"
+          shopt -s nullglob
+          for f in "$A"/voice-*.enc; do
+            ext="${f##*/voice-}"; ext="${ext%.enc}"
+            case "$ext" in mp3|wav) ;; *) echo "::warning::ignoring $f"; rm -f "$f"; continue ;; esac
+            if compgen -G "$A/vo_raw.*" >/dev/null; then echo "the bot handed a voice over: not using $f"
+            elif [ -z "$VOICE_KEY" ]; then echo "::warning::no VOICE_KEY secret: making a new voice take instead"
+            elif openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in "$f" -out "$A/vo_raw.$ext" -pass env:VOICE_KEY; then
+              echo "unlocked your voice take from $(basename "$f")"
+            else rm -f "$A/vo_raw.$ext"; echo "::warning::could not unlock $f: making a new voice take instead"; fi
+            rm -f "$f"                        # only the clear vo_raw is used from here on
+          done
 
       - name: Voice and word timings
         env:

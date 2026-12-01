@@ -7,8 +7,10 @@
 # commits and pushes it, starts the "render" workflow, waits (~40 min for a 60 s final), and downloads the
 # finished video to finished/<name>.mp4 (finished/<name>_preview.mp4 for a preview).
 #
-# Voice files are never committed: the cloud makes its own take of the voice from the ElevenLabs secrets (it costs
-# credits again and can sound a little different from the local one). The voice length from
+# Voice files are never committed in the clear. Your local take goes up ENCRYPTED as videos/<name>/audio/voice-mp3.enc
+# (AES-256, key = VOICE_KEY in keys.env, the same key is the VOICE_KEY GitHub secret); the cloud unlocks it, so it
+# renders exactly the take your local `check` passed with. No VOICE_KEY = the cloud makes a new take from the
+# ElevenLabs secrets (costs credits again, and its timing can fail the check). The voice length from
 # bounce/clips/<name>/timings.json is still sent as target_seconds (unless you pass your own).
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -28,6 +30,20 @@ if [ -f "$src/plan.json" ]; then            # sync the working copy into the com
   rmdir "$dst/audio" 2>/dev/null || true
 fi
 [ -f "$dst/plan.json" ] || { echo "no $src/plan.json or $dst/plan.json: stage the video first"; exit 1; }
+
+# the voice that belongs with the plan being rendered, encrypted (the clear file is git-ignored and stays here)
+if [ -f "$src/plan.json" ]; then vsrc="$src"; else vsrc="$dst"; fi
+voice=$(ls "$vsrc"/audio/vo_raw.mp3 "$vsrc"/audio/vo_raw.wav 2>/dev/null | head -1 || true)
+key=$(grep -s '^VOICE_KEY=' keys.env | cut -d= -f2- || true)
+if [ -n "$voice" ] && [ -n "$key" ]; then
+  mkdir -p "$dst/audio"
+  rm -f "$dst"/audio/voice-*.enc
+  VOICE_KEY="$key" openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -in "$voice" \
+    -out "$dst/audio/voice-${voice##*.}.enc" -pass env:VOICE_KEY
+  echo "your local voice take goes up encrypted: $dst/audio/voice-${voice##*.}.enc"
+elif [ -n "$voice" ]; then
+  echo "no VOICE_KEY in keys.env: the cloud will make a new voice take (it may not match your local check)"
+fi
 
 extra=("$@")
 if [ -f "$src/timings.json" ] && [[ " $* " != *"target_seconds="* ]]; then
