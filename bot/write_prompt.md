@@ -23,7 +23,7 @@ and check), with all their rules. Read the files they point to before you start:
 the `make-town-video` skill step 3, `bounce/STORY_PIPELINE.md` (whole file), the `bounce/tools/plan_story.py`
 docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a finished example.
 
-- Length: **60 s, about 260 words** (count them). Keep the idea's first line, loophole and ending unless a part
+- Length: **60 s, about 160 words** (count them; the default voice speaks ~160 words a minute). Keep the idea's first line, loophole and ending unless a part
   can't be animated; then change that part and keep the full circle.
 - Commands:
   ```

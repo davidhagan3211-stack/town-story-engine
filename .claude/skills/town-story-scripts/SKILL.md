@@ -21,7 +21,7 @@ beginners. Show them the script as plain text and ask before building.
 
 | thing | target |
 |---|---|
-| narration pace | about 4.3 words per second, no pauses over 0.8 s |
+| narration pace | about 2.7 words per second (~160 a minute: the default Brian voice), no pauses over 0.8 s |
 | first sentence | 12 words or fewer, contains the rule AND its consequence |
 | shots | a new picture about every second |
 | narrator | first person ("I") works best; third person is fine too |
@@ -29,10 +29,10 @@ beginners. Show them the script as plain text and ask before building.
 
 | video | words | shots |
 |---|---|---|
-| 30 s | 130 | 28 |
-| 60 s | 260 | 55 |
-| 90 s | 390 | 82 |
-| 120 s | 520 | 110 |
+| 30 s | 80 | 28 |
+| 60 s | 160 | 55 |
+| 90 s | 240 | 82 |
+| 120 s | 320 | 110 |
 
 Count the words; don't estimate. Stay within 5%.
 
@@ -152,7 +152,7 @@ Save to `scripts/<slug>.md`:
 
 ```
 # <Title>
-length: 60 s | words: 258
+length: 60 s | words: 158
 rule: <one sentence with its consequence>
 loophole: <second rule> -> <how it wins>
 cast: I (<name> = <character>), <friend>, <loved one>, <villain>

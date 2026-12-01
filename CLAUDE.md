@@ -12,7 +12,7 @@ computer: read "This setup" below first. It overrides anything else in this file
 | this computer | a Chromebook (Linux), **2.7 GB RAM**. **Never install Blender here** and never run `make_video.py preview`, `final` or `demo` (they start Blender). `setup_check.py --fix` and the `setup` skill would install Blender: don't run them, even though `settings.json` doesn't exist (the defaults are fine; voice = free Microsoft voice). |
 | GitHub repo | **davidhagan3211-stack/town-story-engine** (public fork of CocajolaOffical/town-story-engine; remote `origin`, the original is `upstream`). `gh` is at `~/.local/bin/gh`. |
 | local Python | `.venv/` (requirements.txt, not committed). Use `.venv/bin/python make_video.py ...` for `new`, `cast`, `voice`, `check`: they are light and run fine here (voice ~90 s, check ~15 s for 60 s of video). |
-| voice (default for every video) | **edge-tts `en-US-AndrewNeural`, speed 1.1, no pitch change**: the built-in defaults in `settings.py` (no `settings.json`). The user's choice (2026-11-30): the first lie_hair render, kept as `finished/lie_hair_andrew.mp4`. Guy (pitch +8%, speed +20%) was tried and rejected; don't switch voices without being asked. `"edge_pitch"` (Hz) exists in settings if a pitch change is ever wanted. |
+| voice (default for every video) | **edge-tts `en-US-BrianNeural`, speed 0.81, pitch +22Hz** (about 150 Hz, about 160 words/min): the built-in defaults in `settings.py` (no `settings.json`). The user's choice (2026-12-01), matched to a reference narrator they liked (`voice-samples-3/02_Brian_160wpm.mp3`; no cloning). Before that: Andrew, speed 1.1, no pitch (`finished/lie_hair_andrew.mp4`); Guy was tried and rejected. Don't switch voices without being asked. |
 | make a video | **`/new-short [idea]`** (`.claude/commands/new-short.md`): idea (or 3 pitches) -> script -> plan.json -> voice -> check -> cloud render -> `finished/<name>.mp4`. |
 | render only | `./cloud_render.sh <name> [final\|preview]`: copies the video to `videos/<name>/` (script.txt, plan.json, story.py, audio/vo_raw.*, audio/music.*), commits + pushes, starts the `render` workflow with the local voice length as `target_seconds`, waits, downloads to `finished/<name>.mp4`. |
 | test a new effect | `gh workflow run scene-test.yml -f scene=bounce/scenes/<test>.py [-f env="SET=cafeteria"]`: one runner draws a test scene (~5 min), artifact `scene-<test>` = every frame + contact sheets. Use it before a full render whenever engine drawing code changes. |
@@ -66,7 +66,7 @@ engine's own rules (`bounce/STORY_PIPELINE.md`, `town-story-scripts` skill):
 - **The story is what goes viral**, not the polish: spend the effort on the premise, the hook and the ending.
 - Watch for **characters phasing in/out** and **off-centre signs**; `check` only checks scenes, not the words: look at
   frames from the finished video before calling it done.
-- About 60 s / ~260 words is the default length (renders in ~41 min). No copyrighted music.
+- About 60 s / **~160 words** is the default length (the Brian voice speaks ~160 words/min; renders in ~41 min). No copyrighted music.
 
 ## Who you are talking to
 
