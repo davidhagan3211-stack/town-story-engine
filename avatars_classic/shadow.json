@@ -1,0 +1,17 @@
+{
+  "name": "shadow",
+  "role": "my shadow (black silhouette)",
+  "height": 1.0,
+  "body_colors": {
+    "head": "#0B0B12",
+    "torso": "#0B0B12",
+    "left_arm": "#0B0B12",
+    "right_arm": "#0B0B12",
+    "left_leg": "#0B0B12",
+    "right_leg": "#0B0B12"
+  },
+  "face": "assets/generated/faces_classic/neutral.png",
+  "accessories": [],
+  "shirt": 18276582793,
+  "pants": 4158128641
+}

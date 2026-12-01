@@ -1,0 +1,1289 @@
+{
+ "cast": {
+  "red": "red",
+  "shadow": "shadow",
+  "mom": "mom",
+  "kai": "kai",
+  "mia": "mia",
+  "zoe": "zoe"
+ },
+ "beats": [
+  {
+   "text": "In this town, saying \"I'm bored\" makes your shadow walk away.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     0
+    ],
+    "shadow": [
+     3,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "run",
+     "at": 0,
+     "to": [
+      16,
+      -1.5
+     ]
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w8",
+     "yaw": -60
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "I'm Red. Recess dragged, so I sighed.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -2,
+     0.5,
+     0
+    ],
+    "shadow": [
+     4,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    },
+    {
+     "at": "w3",
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "\"I'm bored.\"",
+   "set": "playground",
+   "place": {
+    "red": [
+     -2,
+     0.5,
+     0
+    ],
+    "shadow": [
+     4,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "worried",
+     "at": "w1"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    }
+   ]
+  },
+  {
+   "text": "My shadow stood up and strolled off.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     20
+    ],
+    "shadow": [
+     3,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "walk",
+     "at": "w1",
+     "to": [
+      14,
+      -1.5
+     ]
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "smug",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "I chased it across the park.",
+   "set": "park",
+   "place": {
+    "red": [
+     -12,
+     0.5,
+     -90
+    ],
+    "shadow": [
+     0,
+     -1.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      8,
+      0.5
+     ]
+    },
+    {
+     "who": "shadow",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      18,
+      -1.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Too late.",
+   "set": "park",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -60
+    ],
+    "shadow": [
+     8,
+     -1.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "run",
+     "at": 0,
+     "to": [
+      22,
+      -1.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "shrug"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "At home, it sat in my chair at the table.",
+   "set": "dining_room",
+   "place": {
+    "shadow": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "sit",
+     "at": "w5",
+     "on": "chair3"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    },
+    {
+     "at": "w5",
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "It ate my dinner. It wore my smile.",
+   "set": "dining_room",
+   "place": {
+    "shadow": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "shadow",
+     "do": "eat",
+     "at": "w1",
+     "item": "pizza_slice",
+     "until": "w4"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "grin",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    },
+    {
+     "at": "w4",
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Mom hugged it. \"Best day ever, Red.\"",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -2,
+     0.5,
+     20
+    ],
+    "shadow": [
+     2,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hug",
+     "at": "w1",
+     "to": "shadow"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": false
+    },
+    {
+     "at": "w3",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Nobody even saw me.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     20
+    ],
+    "mom": [
+     4,
+     0.5,
+     -110
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    }
+   ]
+  },
+  {
+   "text": "Then the sun began to set.",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w2",
+     "turn": -50
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    }
+   ]
+  },
+  {
+   "text": "If my shadow stayed away until sunset, it would replace me forever.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -6,
+     3.5,
+     -30
+    ],
+    "shadow": [
+     3,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "sleep",
+     "at": "w0",
+     "on": "bed"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "follow": false
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "I ran back to the playground.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -16,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      8,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "The shadow ignored me.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     -30
+    ],
+    "shadow": [
+     4,
+     -1.5,
+     150
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "smug",
+     "at": "w1"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    }
+   ]
+  },
+  {
+   "text": "But a shadow only follows someone who is busy.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     -20
+    ],
+    "shadow": [
+     4,
+     -1.5,
+     150
+    ],
+    "kai": [
+     -16,
+     -3,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      -12,
+      1
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": "w3",
+     "to": [
+      -9,
+      -3
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "So I yelled, \"Tag! You're it!\"",
+   "set": "playground",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     -30
+    ],
+    "shadow": [
+     4,
+     -1.5,
+     150
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      4,
+      -1.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    }
+   ]
+  },
+  {
+   "text": "Every kid started running.",
+   "set": "playground",
+   "place": {
+    "kai": [
+     -14,
+     0.5,
+     -90
+    ],
+    "mia": [
+     -16,
+     -2,
+     -90
+    ],
+    "zoe": [
+     -18,
+     2,
+     -90
+    ],
+    "red": [
+     -14,
+     6,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      16,
+      0.5
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "at": 0.2,
+     "to": [
+      16,
+      -2
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": 0.4,
+     "to": [
+      16,
+      2.5
+     ]
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I dashed. I dodged. I jumped.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "at": "w0",
+     "to": [
+      -2,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": "w2",
+     "to": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "at": "w4",
+     "dx": 0,
+     "dy": 0,
+     "height": 2
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "The shadow twitched. Its arms copied mine. Its legs copied mine.",
+   "set": "playground",
+   "place": {
+    "shadow": [
+     0,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "jump",
+     "at": "w4",
+     "dx": 0,
+     "dy": 0,
+     "height": 1.5
+    },
+    {
+     "who": "shadow",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "shadow",
+     "do": "hop",
+     "at": "w8"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    },
+    {
+     "at": "w5",
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "It had to run back and match every move.",
+   "set": "playground",
+   "place": {
+    "shadow": [
+     14,
+     -1.5,
+     90
+    ],
+    "red": [
+     -6,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1,
+      -1.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "at": "w6",
+     "dx": 0,
+     "dy": 0,
+     "height": 2
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Slam. It snapped onto my feet.",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "shadow": [
+     14,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "shadow",
+     "do": "run",
+     "at": 0,
+     "to": [
+      5,
+      0.5
+     ]
+    },
+    {
+     "who": "shadow",
+     "do": "hide",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    }
+   ],
+   "look": "dusk",
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Mom hugged the real me. \"Bored yet?\" \"Never.\"",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -2,
+     0.5,
+     0
+    ],
+    "red": [
+     2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hug",
+     "at": "w1",
+     "to": "red"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "follow": false
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "In this town, I never say I'm bored. My shadow never leaves.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     0
+    ],
+    "shadow": [
+     3,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w8"
+    },
+    {
+     "who": "shadow",
+     "do": "wave",
+     "at": "w8"
+    },
+    {
+     "who": "shadow",
+     "do": "face",
+     "face": "grin",
+     "at": "w8"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "follow": false
+    },
+    {
+     "at": "w6",
+     "on": "shadow",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  }
+ ]
+}
