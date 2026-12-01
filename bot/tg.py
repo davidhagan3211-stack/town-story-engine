@@ -29,8 +29,14 @@ def _call(method, **params):
     raise SystemExit(f"Telegram {method}: no answer after 5 tries")
 
 
+# Every message starts with the channel name: the survive bot ("🧭 NEVER SOLVED") also messages at 16:00, from
+# its own Telegram bot, so replies can never mix.
+PREFIX = "🎬 AND THEN WHAT\n"
+
+
 def send(text):
     chat = os.environ["TELEGRAM_CHAT_ID"]
+    text = PREFIX + text
     for i in range(0, len(text), 4000):           # Telegram's limit is 4096 characters
         _call("sendMessage", chat_id=chat, text=text[i:i + 4000], disable_web_page_preview="true")
 
