@@ -1,7 +1,9 @@
 # Render a town story video in the cloud, split across many runners.
 #
-#   videos/<name>/script.txt + plan.json (+ optional story.py, audio/vo_raw.*, audio/music.*)  -> committed by you
-#   prepare  : voice + timings, staging check, split frames into equal chunks
+#   videos/<name>/script.txt + plan.json (+ optional story.py, audio/music.*)  -> committed by you
+#   prepare  : voice + timings, staging check, split frames into equal chunks. Voice files are never committed:
+#              the daily-short bot hands its voice over as the artifact voice-<name> (deleted after assemble);
+#              otherwise prepare makes it here from the ElevenLabs secrets (Brian if that fails).
 #   render   : N runners in parallel: Blender draws their pieces (software OpenGL, no GPU), then they upscale
 #              to 1080x1920 (final), colour grade and burn in captions
 #   assemble : check, join, sound mix, encode -> artifact "video-<name>" (out.mp4 only; frame artifacts deleted)
@@ -92,9 +94,18 @@ jobs:
           cp -r "videos/$CLIP/." "bounce/clips/$CLIP/"
           python make_video.py new "$CLIP"          # adds story.py + audio/ if missing; keeps plan.json
 
+      - name: The voice made earlier in this run (daily-short bot), if there is one
+        uses: actions/download-artifact@v4
+        continue-on-error: true        # not there when render.yml is started on its own: the next step makes it
+        with:
+          name: voice-${{ inputs.clip }}
+          path: bounce/clips/${{ inputs.clip }}/audio/
+
       - name: Voice and word timings
         env:
           TARGET: ${{ inputs.target_seconds }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}     # only used if no voice was handed over
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
         run: python make_video.py voice "$CLIP" --target "$TARGET"
 
       - name: Staging check (must be 0 problems)
@@ -257,15 +268,15 @@ jobs:
           if-no-files-found: warn
           retention-days: 30
 
-      # Only the finished video is kept: the per-runner frame artifacts (~0.5 GB each video) and the
-      # prepare folder are deleted as soon as out.mp4 is safely uploaded. (If assembly fails they stay for a
+      # Only the finished video is kept: the per-runner frame artifacts (~0.5 GB each video), the voice handed
+      # over by the bot and the prepare folder are deleted as soon as out.mp4 is safely uploaded. (If assembly fails they stay for a
       # day, so a failed run can be looked into.)
       - name: Delete frame and working artifacts
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" --paginate \
-             -q ".artifacts[] | select(.name | startswith(\"frames-$CLIP-\") or . == \"clip-$CLIP\") | \"\\(.id) \\(.name)\"" |
+             -q ".artifacts[] | select(.name | startswith(\"frames-$CLIP-\") or . == \"clip-$CLIP\" or . == \"voice-$CLIP\") | \"\\(.id) \\(.name)\"" |
           while read -r id name; do
             gh api -X DELETE "repos/$GITHUB_REPOSITORY/actions/artifacts/$id" && echo "deleted $name"
           done

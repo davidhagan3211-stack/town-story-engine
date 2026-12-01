@@ -14,7 +14,7 @@ computer: read "This setup" below first. It overrides anything else in this file
 | local Python | `.venv/` (requirements.txt, not committed). Use `.venv/bin/python make_video.py ...` for `new`, `cast`, `voice`, `check`: they are light and run fine here (voice ~90 s, check ~15 s for 60 s of video). |
 | voice (default for every video) | **The user's own ElevenLabs voice** (`ELEVENLABS_VOICE_ID` + `ELEVENLABS_API_KEY` in keys.env and GitHub secrets; the key may only make speech: it can't read the voice's name, settings, plan or history). **Sent with no voice_settings** (= the settings saved on the voice in the account), model `elevenlabs_model` in settings.py = **eleven_v3** (the user's pick 2026-12-01: sample B matched the website), and **used exactly as returned**: no speed, pitch, pause cutting or 24 kHz step (`vo_prep.py` passes it through when `audio/voice_used.txt` starts with `elevenlabs`). Its own pace with v3 is ~275 words/min, so **~270 words (~1,450 characters) per 60 s**. Samples: `voice-samples-4/A_raw_multilingual_v2.mp3`, `B_raw_v3.mp3`. **Fallback, automatic** if ElevenLabs fails or runs out of credits: edge-tts `en-US-BrianNeural`, speed 0.81, pitch +22Hz (~160 words/min, so a 270-word script runs ~80 s after the 1.25x max speed-up); the bot's Telegram message warns. Each `voice --redo` costs credits again. Plan: **Creator** (~100k credits/month; ElevenLabs bills ~0.44 credits per character on this account, ~640 per video). Earlier: Brian (2026-12-01), Andrew speed 1.1 before that; Guy rejected. Don't switch voices or add processing without being asked. |
 | make a video | **`/new-short [idea]`** (`.claude/commands/new-short.md`): idea (or 3 pitches) -> script -> plan.json -> voice -> check -> cloud render -> `finished/<name>.mp4`. |
-| render only | `./cloud_render.sh <name> [final\|preview]`: copies the video to `videos/<name>/` (script.txt, plan.json, story.py, audio/vo_raw.*, audio/music.*), commits + pushes, starts the `render` workflow with the local voice length as `target_seconds`, waits, downloads to `finished/<name>.mp4`. |
+| render only | `./cloud_render.sh <name> [final\|preview]`: copies the video to `videos/<name>/` (script.txt, plan.json, story.py, audio/music.*, audio/voice_used.txt; **never the voice file**), commits + pushes, starts the `render` workflow with the local voice length as `target_seconds`, waits, downloads to `finished/<name>.mp4`. |
 | test a new effect | `gh workflow run scene-test.yml -f scene=bounce/scenes/<test>.py [-f env="SET=cafeteria"]`: one runner draws a test scene (~5 min), artifact `scene-<test>` = every frame + contact sheets. Use it before a full render whenever engine drawing code changes. |
 | finished videos | `finished/` (not committed). The cloud keeps only the `video-<name>` artifact (out.mp4, 30 days). |
 
@@ -31,7 +31,8 @@ the secret with `GH_SECRETS_TOKEN`). Secrets are set from git-ignored `keys.env`
 
 **How the cloud render works** (`.github/workflows/render.yml`, helpers in `.github/ci/`, shared setup in
 `.github/actions/setup/`):
-1. `prepare` (~1.5 min): voice timings from the committed vo_raw, `check` (must be `0 problem(s)`; the input
+1. `prepare` (~1.5 min): the voice (the bot's, handed over as the artifact `voice-<name>`; otherwise made here from the
+   ElevenLabs secrets, so a manual render is a new take and costs credits again) + timings, `check` (must be `0 problem(s)`; the input
    `strict_check=false` is only for benchmarks), then `plan_chunks.py` cuts every segment into ~12-frame pieces,
    shuffles them and deals them out evenly to the runners.
 2. `render` (**20 runners** in parallel, ubuntu-24.04, 4 CPUs, no GPU: Blender 5.2.5 EEVEE on Mesa software
@@ -56,6 +57,11 @@ is joined in front as ~1.5 s (36 frames, whoosh + pop; the story's frames are st
 YouTube custom thumbnail (thumbnails.set; needs a phone-verified channel). TikTok's inbox API has no cover option,
 but its default cover is the first frame = the cover. If the cover step fails the video still ships without it.
 Add a cover to an already rendered video: `gh workflow run cover.yml -f clip=<name>` (~5 min).
+
+**Voice files are never committed (user's rule, 2026-12-01):** `videos/*/audio/vo_raw.*` is git-ignored; the bot's
+write job uploads it as the 1-day artifact `voice-<name>`, render's assemble deletes it. The ElevenLabs voice that was
+committed (gold_secret) was removed from git history too. Older Brian/Andrew `vo_raw.mp3` files (Microsoft voices) are
+still in the repo.
 
 **Gotchas:** Blender 5.2.5 is pinned in the setup action and cached by GitHub, because download.blender.org often
 answers 403 to CI (mirrors are the fallback). The engine needs Blender 5.x (`BLENDER_EEVEE`; 4.x fails).

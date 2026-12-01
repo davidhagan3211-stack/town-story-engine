@@ -159,7 +159,8 @@ jobs:
           src="bounce/clips/$NAME"; dst="videos/$NAME"
           mkdir -p "$dst/audio"
           for f in script.txt plan.json story.py meta.json; do [ -f "$src/$f" ] && cp "$src/$f" "$dst/"; done
-          for f in "$src"/audio/vo_raw.* "$src"/audio/music.* "$src"/audio/voice_used.txt; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
+          # never the voice file itself (it goes to the render job as an artifact, below)
+          for f in "$src"/audio/music.* "$src"/audio/voice_used.txt; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A                     # bot_out/ is git-ignored
@@ -167,6 +168,14 @@ jobs:
           git commit -q -m "video: $NAME (daily-short bot)"
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done
           echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Hand the voice to the render job (an artifact, never committed; render deletes it)
+        uses: actions/upload-artifact@v4
+        with:
+          name: voice-${{ needs.pick.outputs.name }}
+          path: bounce/clips/${{ needs.pick.outputs.name }}/audio/vo_raw.*
+          if-no-files-found: error
+          retention-days: 1
 
       - uses: actions/upload-artifact@v4
         if: always()
@@ -181,6 +190,7 @@ jobs:
   render:
     needs: [pick, write]
     uses: ./.github/workflows/render.yml
+    secrets: inherit                 # ElevenLabs, in case the voice hand-over is missing
     permissions:
       contents: read
       actions: write

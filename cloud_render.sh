@@ -3,12 +3,13 @@
 #
 #   ./cloud_render.sh <name> [final|preview] [extra -f key=value for the workflow...]
 #
-# Copies bounce/clips/<name>/{script.txt,plan.json,story.py,audio/vo_raw.*,audio/music.*} to videos/<name>/,
+# Copies bounce/clips/<name>/{script.txt,plan.json,story.py,audio/music.*} to videos/<name>/ (never the voice file),
 # commits and pushes it, starts the "render" workflow, waits (~40 min for a 60 s final), and downloads the
 # finished video to finished/<name>.mp4 (finished/<name>_preview.mp4 for a preview).
 #
-# The cloud remakes the word timings from the same vo_raw voice file. So that they match what `check` saw here,
-# the voice length from bounce/clips/<name>/timings.json is sent as target_seconds (unless you pass your own).
+# Voice files are never committed: the cloud makes its own take of the voice from the ElevenLabs secrets (it costs
+# credits again and can sound a little different from the local one). The voice length from
+# bounce/clips/<name>/timings.json is still sent as target_seconds (unless you pass your own).
 set -euo pipefail
 cd "$(dirname "$0")"
 export PATH="$HOME/.local/bin:$PATH"
@@ -23,7 +24,7 @@ dst="videos/$name"
 if [ -f "$src/plan.json" ]; then            # sync the working copy into the committed folder
   mkdir -p "$dst/audio"
   for f in script.txt plan.json story.py; do [ -f "$src/$f" ] && cp "$src/$f" "$dst/"; done
-  for f in "$src"/audio/vo_raw.* "$src"/audio/music.* "$src"/audio/voice_used.txt; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
+  for f in "$src"/audio/music.* "$src"/audio/voice_used.txt; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
   rmdir "$dst/audio" 2>/dev/null || true
 fi
 [ -f "$dst/plan.json" ] || { echo "no $src/plan.json or $dst/plan.json: stage the video first"; exit 1; }

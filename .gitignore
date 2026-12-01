@@ -21,3 +21,6 @@ finished/
 bot_out/
 # Google app file for bot/youtube_auth.py
 client_secret*.json
+
+# voice files are never committed (made in GitHub Actions from the ElevenLabs secrets)
+videos/*/audio/vo_raw.*
