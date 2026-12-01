@@ -1,0 +1,1975 @@
+{
+ "cast": {
+  "red": "red",
+  "nora": "nora",
+  "lily": "lily",
+  "grandma": "grandma"
+ },
+ "beats": [
+  {
+   "set": "school_front",
+   "place": {
+    "red": [
+     -9,
+     0.5,
+     -90
+    ],
+    "nora": [
+     7,
+     -2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "nora",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD TOOTH",
+     "over": "red",
+     "show": "w11",
+     "color": "#facc15",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "not_shown": {
+    "teeth": "shown as a floating GOLD TOOTH sign"
+   },
+   "text": "In this town, every broken promise turns one of your teeth gold."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "nora": [
+     4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "10 GOLD",
+     "over": "nora",
+     "show": "w1",
+     "color": "#facc15",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "Break ten, and your whole smile glitters.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "Me?",
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "I'm Red.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 GOLD",
+     "over": "red",
+     "show": "w4",
+     "color": "#facc15",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "not_shown": {
+    "teeth": "shown as a floating GOLD sign"
+   },
+   "text": "I already have three gold teeth.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "love",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ],
+   "text": "My little sister Lily has a piano recital tonight."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "lily",
+     "do": "nod",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "\"Promise you'll come?\"",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "she asked.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "\"I promise.\"",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0,
+     "until": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Then my friends called.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "console",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "at": "w1",
+     "dx": 0,
+     "dy": 0,
+     "height": 2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "New game.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Tonight.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "console",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "I played all night.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w3"
+    }
+   ],
+   "signs": [
+    {
+     "text": "4 GOLD",
+     "over": "red",
+     "show": "w4",
+     "color": "#facc15",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Tooth number four turned gold.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "sad",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "Lily played alone.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "lily": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "cry",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "She looked at the empty row.",
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     6,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      0.5
+     ]
+    }
+   ],
+   "signs": [
+    {
+     "text": "WORTHLESS",
+     "over": "red",
+     "show": "w6",
+     "color": "#ef4444",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "text": "Soon the whole town knew my word was worthless.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "nora": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "angry",
+     "at": "w4"
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "at": "w4",
+     "to": [
+      12,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "cry",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "Even my best friend Nora walked away.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "grandma": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 WHITE",
+     "over": "red",
+     "show": "w3",
+     "color": "#ffffff",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "At dinner, one white tooth was left.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "grandma": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Grandma set down her fork.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "grandma": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "grandma",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      8
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "\"A promise kept late still counts, dear.\"",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "grandma": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "The recital's last song was starting.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "grandma"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "red": [
+     -8,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      8,
+      0.5
+     ],
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    }
+   ],
+   "text": "I sprinted out of the house."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -10,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      8,
+      0.5
+     ],
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    }
+   ],
+   "text": "Down the hallway."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -10,
+     0.5,
+     -90
+    ],
+    "nora": [
+     3,
+     -2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      8,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    }
+   ],
+   "text": "Past every staring kid."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -10,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      4,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w1"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1 WHITE",
+     "over": "red",
+     "show": "w2",
+     "color": "#ffffff",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    }
+   ],
+   "text": "My last white tooth began to glow."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -8,
+     0.5,
+     -90
+    ],
+    "lily": [
+     6,
+     -3,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "text": "I burst through the doors."
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "\"Lily, I'm here!\"",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "3 GOLD",
+     "over": "red",
+     "show": 0,
+     "color": "#facc15",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Click.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "2 GOLD",
+     "over": "red",
+     "show": 0,
+     "color": "#facc15",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Click.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 GOLD",
+     "over": "red",
+     "show": 0,
+     "color": "#ffffff",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "text": "Click.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "at": "w1",
+     "dx": 0,
+     "dy": 0,
+     "height": 2
+    }
+   ],
+   "signs": [
+    {
+     "text": "0 GOLD",
+     "over": "red",
+     "show": 0,
+     "color": "#ffffff",
+     "z": 6.0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "teeth": "shown as a floating 0 GOLD sign"
+   },
+   "text": "Four gold teeth turned white.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20
+    ],
+    "lily": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "Lily smiled and played the final note.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     -20
+    ],
+    "nora": [
+     4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "In this town, I keep every promise.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     -20
+    ],
+    "nora": [
+     4,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "grin",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "text": "Even the late ones.",
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": 1.3,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}
