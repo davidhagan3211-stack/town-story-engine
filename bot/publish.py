@@ -1,4 +1,4 @@
-"""Job 4 of the daily-short bot: YouTube (private) + TikTok drafts, log the idea, send the links on Telegram.
+"""Job 4 of the daily-short bot: YouTube (public) + TikTok drafts, log the idea, send the links on Telegram.
 
     python bot/publish.py --video out.mp4 --idea bot_out/idea.json --meta videos/<name>/meta.json
 
@@ -24,7 +24,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 import tg  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-YT_PRIVACY = "private"          # change to "public" once you're happy with the bot
+YT_PRIVACY = "public"           # the user's choice 2026-12-01: every video goes up public on And Then What
 YT_CATEGORY = "24"              # Entertainment
 YT_MADE_FOR_KIDS = False        # YouTube's "made for kids" setting: change if your channel is made for kids
 TIKTOK_API = "https://open.tiktokapis.com/v2"

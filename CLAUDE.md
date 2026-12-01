@@ -23,7 +23,7 @@ computer: read "This setup" below first. It overrides anything else in this file
 Telegram (@Roblox3211bot) and waits 60 min for "1"-"5", "new" or "skip" (no reply = top score). Then Claude Code
 (`claude -p`, `CLAUDE_CODE_OAUTH_TOKEN`) follows `bot/write_prompt.md` (script, plan.json, voice, check), the job
 re-checks and commits `videos/<name>/` + `meta.json`, `render.yml` is called (it has `workflow_call`), and
-`bot/publish.py` uploads to YouTube (private) + TikTok drafts, appends `used_ideas.txt` and sends the links.
+`bot/publish.py` uploads to YouTube **public** on And Then What (`YT_PRIVACY` in publish.py; the user's choice 2026-12-01) + TikTok drafts, appends `used_ideas.txt` and sends the links.
 Logins reused: YouTube from the user's `youtube-bot` repo (its schedule is switched off), TikTok from `~/clipbot`
 (this bot now owns that login: don't run the clip/explainer bots on it; renewed TikTok logins are saved back to
 the secret with `GH_SECRETS_TOKEN`). Secrets are set from git-ignored `keys.env`, never printed. Test:

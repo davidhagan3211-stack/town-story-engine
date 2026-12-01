@@ -1,6 +1,6 @@
 # The twice-daily bot: 5 ideas on Telegram at 08:00 and 16:00 UK time -> your pick (or the top score after
 # 60 min) -> Claude Code writes the script + plan.json + voice + check -> render (render.yml, 20 runners)
-# -> YouTube (private) + TikTok drafts -> used_ideas.txt -> links on Telegram.  ~2 h start to finish.
+# -> YouTube (public) + TikTok drafts -> used_ideas.txt -> links on Telegram.  ~2 h start to finish.
 #
 # Secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, CLAUDE_CODE_OAUTH_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET,
 #          YT_REFRESH_TOKEN, TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN, GH_SECRETS_TOKEN,
@@ -223,7 +223,7 @@ jobs:
           name: bot-idea
           path: bot_out/
 
-      - name: YouTube (private) + TikTok drafts + log + Telegram
+      - name: YouTube (public) + TikTok drafts + log + Telegram
         if: github.event_name == 'schedule' || inputs.upload
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
