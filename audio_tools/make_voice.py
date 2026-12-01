@@ -83,11 +83,12 @@ def elevenlabs(text, voice, speed, out_dir):
     key = settings.key("ELEVENLABS_API_KEY")
     if not key:
         raise RuntimeError("no ELEVENLABS_API_KEY in keys.env")
+    # No voice_settings and no speed: ElevenLabs then uses the settings saved on this voice in the account, so it
+    # sounds like the website. `speed` is ignored on purpose. The file is saved byte for byte as returned.
+    model = settings.load()["voice"].get("elevenlabs_model") or "eleven_multilingual_v2"
     req = urllib.request.Request(
-        "https://api.elevenlabs.io/v1/text-to-speech/%s" % voice,
-        data=json.dumps(dict(text=text, model_id="eleven_multilingual_v2",
-                             voice_settings=dict(stability=0.45, similarity_boost=0.8,
-                                                 speed=max(0.7, min(1.2, speed))))).encode(),
+        "https://api.elevenlabs.io/v1/text-to-speech/%s?output_format=mp3_44100_128" % voice,
+        data=json.dumps(dict(text=text, model_id=model)).encode(),
         headers={"xi-api-key": key, "Content-Type": "application/json", "Accept": "audio/mpeg"})
     path = os.path.join(out_dir, "vo_raw.mp3")
     try:
@@ -116,12 +117,13 @@ def make(clip, provider=None, voice=None, speed=None):
         if p == "elevenlabs" and not v:
             v = settings.key("ELEVENLABS_VOICE_ID")      # your own voice, kept in keys.env / a GitHub secret
         v = (v or DEFAULT_VOICE[p]).split(" ")[0]
-        sp = float((speed if i == 0 else None) or cfg.get(p + "_speed") or cfg.get("speed", 1.1))
+        sp = float((speed if i == 0 else None) or cfg.get("speed", 1.1))   # ElevenLabs ignores it
         try:
             path = PROVIDERS[p](text, v, sp, out_dir)
             extra = " pitch %s" % cfg.get("edge_pitch") if p == "edge" and cfg.get("edge_pitch") else ""
             name = "your ElevenLabs voice" if p == "elevenlabs" and v == settings.key("ELEVENLABS_VOICE_ID") else v
-            print("voice made with %s (%s, speed %.2f%s) -> %s" % (p, name, sp, extra, path))
+            how = "its own saved settings, no changes" if p == "elevenlabs" else "speed %.2f%s" % (sp, extra)
+            print("voice made with %s (%s, %s) -> %s" % (p, name, how, path))
             with open(os.path.join(out_dir, "voice_used.txt"), "w") as f:   # the bot reports a fallback
                 f.write("%s: %s%s\n" % (p, name, " (fallback)" if i else ""))
             return path

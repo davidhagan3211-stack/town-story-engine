@@ -21,7 +21,7 @@ beginners. Show them the script as plain text and ask before building.
 
 | thing | target |
 |---|---|
-| narration pace | about 2.7 words per second (~160 a minute: the default Brian voice), no pauses over 0.8 s |
+| narration pace | about 4 words per second (~240 a minute: the user's ElevenLabs voice at its own speed), no pauses over 0.8 s |
 | first sentence | 12 words or fewer, contains the rule AND its consequence |
 | shots | a new picture about every second |
 | narrator | first person ("I") works best; third person is fine too |
@@ -29,10 +29,10 @@ beginners. Show them the script as plain text and ask before building.
 
 | video | words | shots |
 |---|---|---|
-| 30 s | 80 | 28 |
-| 60 s | 160 | 55 |
-| 90 s | 240 | 82 |
-| 120 s | 320 | 110 |
+| 30 s | 120 | 28 |
+| 60 s | 240 | 55 |
+| 90 s | 360 | 82 |
+| 120 s | 480 | 110 |
 
 Count the words; don't estimate. Stay within 5%.
 

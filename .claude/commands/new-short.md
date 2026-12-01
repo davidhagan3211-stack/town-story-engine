@@ -30,7 +30,7 @@ cloud, about 40 minutes..."). Don't show JSON unless asked.
 
 ## 2. The script (`town-story-scripts` skill)
 
-Length **60 s (~160 words, count them)** unless the user asked for another length. A 60 s final takes ~41 min
+Length **60 s (~240 words, count them)** unless the user asked for another length. A 60 s final takes ~41 min
 to render; it grows about in line with the length.
 
 The story rules (from `~/video-notes/` and the engine, details in the skill):

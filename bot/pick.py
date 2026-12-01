@@ -58,7 +58,7 @@ def make_combos(n, rng, avoid):
 
 
 PROMPT = """You are pitching ideas for a YouTube Shorts / TikTok channel of vertical "In this town..." Roblox-style
-story videos (60 s, ~160 words, first-person narrator, blocky characters). Read
+story videos (60 s, ~240 words, first-person narrator, blocky characters). Read
 .claude/skills/town-story-scripts/SKILL.md (sections 5-6 and the scorecard) first.
 
 Here are {n} random seed combinations (place / trigger / consequence). Most are weak on purpose: use them as

@@ -40,16 +40,22 @@ def write(path, a, sr):
     w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()); w.close()
 
 
-a = read(raw, SR)
-a = N.tidy(a, SR, maxp)
-d0 = len(a) / SR
-speed = min(1.25, max(1.0, d0 / target))
-tight = os.path.join(A, "_tight.wav")
-write(tight, a, SR)
+used = os.path.join(A, "voice_used.txt")
+untouched = os.path.exists(used) and open(used).read().startswith("elevenlabs")
 out48 = os.path.join(A, "vo.wav")
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tight, "-filter:a", "atempo=%.4f" % speed, "-ar", "48000",
-                "-ac", "1", out48], check=True)
-a = read(out48, SR)
+if untouched:   # the user's ElevenLabs voice: exactly as ElevenLabs made it (no pause cuts, speed-up or 24 kHz step)
+    d0, speed = None, 1.0
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-ar", "48000", "-ac", "1", out48], check=True)
+else:
+    a = read(raw, SR)
+    a = N.tidy(a, SR, maxp)
+    d0 = len(a) / SR
+    speed = min(1.25, max(1.0, d0 / target))
+    tight = os.path.join(A, "_tight.wav")
+    write(tight, a, SR)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tight, "-filter:a", "atempo=%.4f" % speed, "-ar", "48000",
+                    "-ac", "1", out48], check=True)
+a = read(out48, SR)   # a 24 kHz copy, only for lining up the words
 dur = len(a) / SR
 toks = open(script, encoding="utf8").read().split()
 align = N.aligner()
@@ -58,5 +64,5 @@ T = N.fill(T, toks, dur)
 json.dump(dict(words=toks, times=[[round(s, 3), round(e, 3)] for s, e in T], duration=round(dur, 3)),
           open(os.path.join(clip, "timings.json"), "w"), indent=0)
 miss = sum(1 for x in align(a, toks) if x is None)
-print("raw %.1fs  tidy %.1fs  speed %.3f  final %.1fs  words %d  unaligned %d" % (
-    len(read(raw, SR)) / SR, d0, speed, dur, len(toks), miss))
+print("raw %.1fs  %s  speed %.3f  final %.1fs  words %d  unaligned %d" % (
+    len(read(raw, SR)) / SR, "untouched (ElevenLabs)" if untouched else "tidy %.1fs" % d0, speed, dur, len(toks), miss))

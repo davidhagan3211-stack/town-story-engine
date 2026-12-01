@@ -23,7 +23,7 @@ dst="videos/$name"
 if [ -f "$src/plan.json" ]; then            # sync the working copy into the committed folder
   mkdir -p "$dst/audio"
   for f in script.txt plan.json story.py; do [ -f "$src/$f" ] && cp "$src/$f" "$dst/"; done
-  for f in "$src"/audio/vo_raw.* "$src"/audio/music.*; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
+  for f in "$src"/audio/vo_raw.* "$src"/audio/music.* "$src"/audio/voice_used.txt; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
   rmdir "$dst/audio" 2>/dev/null || true
 fi
 [ -f "$dst/plan.json" ] || { echo "no $src/plan.json or $dst/plan.json: stage the video first"; exit 1; }
