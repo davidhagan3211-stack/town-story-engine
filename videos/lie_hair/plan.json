@@ -12,6 +12,21 @@
   "zoe": "zoe",
   "ben": "ben"
  },
+ "cover": {
+  "text": "LIES GROW HAIR 😳",
+  "chars": [
+   {
+    "who": "jax",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "principal",
+    "face": "sus",
+    "pose": "arms_crossed"
+   }
+  ]
+ },
  "beats": [
   {
    "text": "In this town, every lie grows a hair on your head. Forever.",

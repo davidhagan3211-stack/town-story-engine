@@ -160,6 +160,10 @@ def cmd_check(a):
                 print("beat %2d picture waiver %r: %s   <- show the user" % (i, word, why))
             for x in warn:
                 print("beat %2d picture warning: %s" % (i, x))
+        import cover                          # the thumbnail cover at the start (user rule 2026-12-01)
+        for x in cover.problems(json.load(open(pp, encoding="utf8"))):
+            bad += 1
+            print("COVER: %s" % x)
     for i, seg in enumerate(st.SEGMENTS):
         name, t0, t1, set_name = seg[:4]
         os.environ["SEG"] = str(i)

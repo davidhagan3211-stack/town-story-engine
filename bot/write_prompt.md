@@ -37,6 +37,12 @@ docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a f
   Never change the voice settings: if ElevenLabs fails, the tool falls back to Brian by itself. If after many honest tries one problem
   can't be fixed, rewrite that line of the script so it can be shown, re-voice, and check again.
 
+- **The cover** (a top-level `"cover"` in plan.json; the cloud draws it as the first ~1.5 s and as the YouTube
+  thumbnail): `"text"` = the rule in 3-7 punchy words, ALL CAPS, ending in one emoji (😳 😱 💀 🤯 😭 😬), like
+  `"LIES GROW HAIR 😳"`; `"chars"` = the 1-3 main characters, each `{{"who": role, "face": ..., "pose": ...}}` with a
+  face from `assets/generated/faces` and a pose from `POSES` in `bounce/moves/act.py` that sells the premise (shock +
+  hands_on_head, smug + arms_crossed, terror + cover ...). `check` reports a missing or bad cover.
+
 Lessons from earlier bot videos (the first one, fall_clock, had all three problems):
 - **The hook is a close shot.** Beat 1 shows the main character big in frame, mid-action, with the rule's sign or
   effect readable in the first second. No wide shot of tiny people for the opening.

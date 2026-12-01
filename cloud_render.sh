@@ -62,6 +62,7 @@ if gh run watch "$id" -R "$repo" --exit-status --interval 60 >/dev/null; then
   mkdir -p finished
   out="finished/$name$([ "$quality" = final ] || echo "_$quality").mp4"
   mv "$tmp/out.mp4" "$out"
+  [ -f "$tmp/cover.jpg" ] && mv "$tmp/cover.jpg" "${out%.mp4}_cover.jpg"   # the thumbnail
   rm -rf "$tmp"
   echo "DONE: $(pwd)/$out"
 else

@@ -48,6 +48,15 @@ the CPU GitHub hands out (Xeon 6975P ~12-17 s/frame, EPYC 7763 / Xeon 8370C ~21-
 sets the time. Render time grows about in line with video length (90 s ~60 min). 20 runners is the most a free
 account runs at once; 15 runners took 47 min. 12 samples was ~35% slower. Settled: don't re-tune without being asked.
 
+**The cover (every video, 2026-12-01):** the assemble job runs `bounce/tools/cover.py make` after `out.mp4`: Blender
+(Cycles, CPU) renders the plan's `"cover"` characters waist-up, PIL draws the 1080x1920 cover (hook shot blurred +
+burst, characters big and centred, the rule in huge yellow/white text with a black outline, top part only), and it
+is joined in front as ~1.5 s (36 frames, whoosh + pop; the story's frames are stream-copied, never re-encoded). Also
+`cover.jpg` in the `video-<name>` artifact -> `finished/<name>_cover.jpg`, and `bot/publish.py` sets it as the
+YouTube custom thumbnail (thumbnails.set; needs a phone-verified channel). TikTok's inbox API has no cover option,
+but its default cover is the first frame = the cover. If the cover step fails the video still ships without it.
+Add a cover to an already rendered video: `gh workflow run cover.yml -f clip=<name>` (~5 min).
+
 **Gotchas:** Blender 5.2.5 is pinned in the setup action and cached by GitHub, because download.blender.org often
 answers 403 to CI (mirrors are the fallback). The engine needs Blender 5.x (`BLENDER_EEVEE`; 4.x fails).
 `bounce/clips/*/` is git-ignored, so videos are committed under `videos/<name>/`. Pushing workflow files needs the

@@ -59,6 +59,11 @@ Then fill every beat (set, place, do), with these rules:
 - **Full circle on screen:** the last beat goes back to the first beat's place/set and shows the callback.
 - Every object, place and action a line names is on screen.
 
+- **Cover:** add a top-level `"cover"`: `{"text": "LIES GROW HAIR 😳", "chars": [{"who": "jax", "face": "shock",
+  "pose": "hands_on_head"}]}`. Text = the rule in 3-7 ALL-CAPS words + one emoji; 1-3 main characters with a face
+  (`assets/generated/faces`) and pose (`POSES` in `bounce/moves/act.py`). The cloud turns it into the first ~1.5 s of
+  the video and `finished/<name>_cover.jpg` (STORY_PIPELINE section 0, "cover").
+
 ## 4. Voice and check (repeat until 0 problems)
 
 ```

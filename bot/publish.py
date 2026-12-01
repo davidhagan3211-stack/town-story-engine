@@ -62,7 +62,24 @@ def youtube(video, meta, idea):
                                                "X-Upload-Content-Length": str(size)})
     upload_url = h.get("Location") or h.get("location")
     _, _, res = http(upload_url, video.read_bytes(), {**auth, "Content-Type": "video/mp4"}, "PUT", timeout=900)
-    return f"https://youtube.com/shorts/{res['id']}"
+    return f"https://youtube.com/shorts/{res['id']}", youtube_thumbnail(res["id"], video.parent / "cover.jpg", auth)
+
+
+def youtube_thumbnail(video_id, jpg, auth):
+    """The cover as the custom thumbnail. Needs a verified channel (phone check); a refusal doesn't fail the upload."""
+    if not jpg.exists():
+        return "no cover.jpg (the cover step failed), so YouTube picks the thumbnail"
+    try:
+        http(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={video_id}&uploadType=media",
+             jpg.read_bytes(), {**auth, "Content-Type": "image/jpeg"}, "POST", timeout=120)
+        return "custom thumbnail set"
+    except RuntimeError as e:
+        print("thumbnail not set:", e)
+        why = str(e)
+        if "403" in why:
+            return ("thumbnail NOT set: YouTube only allows custom thumbnails on verified channels "
+                    "(youtube.com/verify, a phone check), then it works on the next video")
+        return "thumbnail NOT set: " + why[:150]
 
 
 # ---- TikTok (drafts: the video lands in the TikTok app's inbox; you add the caption and post) -----------
@@ -137,6 +154,7 @@ def main():
             results[name] = (False, str(e)[:300])
 
     yt_ok, yt = results["YouTube"]
+    yt, thumb = yt if yt_ok else (yt, "")
     tt_ok, tt = results["TikTok"]
     run = f"{os.environ.get('GITHUB_SERVER_URL', '')}/{os.environ.get('GITHUB_REPOSITORY', '')}/actions/runs/" \
           f"{os.environ.get('GITHUB_RUN_ID', '')}"
@@ -146,10 +164,11 @@ def main():
         f.write(f"{stamp} | {idea['name']} | {idea['first_line']} | {idea.get('seeds', '-')} | {links}\n")
 
     msg = [f"🎉 \"{title}\" is done!\n"]
-    msg.append(f"▶️ YouTube ({YT_PRIVACY}): {yt}" if yt_ok else f"❌ YouTube upload failed: {yt}")
+    msg.append(f"▶️ YouTube ({YT_PRIVACY}): {yt}\n🖼️ {thumb}" if yt_ok else f"❌ YouTube upload failed: {yt}")
     if tt_ok:
         msg.append("📱 TikTok: it's in your TikTok inbox as a draft. Open TikTok, tap the notification, "
-                   "paste this caption and post:\n\n" + meta.get("tiktok_caption", idea["first_line"]))
+                   "paste this caption and post (the cover is the first frame, so TikTok's default cover is "
+                   "already the thumbnail):\n\n" + meta.get("tiktok_caption", idea["first_line"]))
     else:
         msg.append(f"❌ TikTok draft failed: {tt}")
     used = Path(a.meta).parent / "audio" / "voice_used.txt"

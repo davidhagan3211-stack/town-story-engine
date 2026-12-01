@@ -1,0 +1,73 @@
+# Add the thumbnail cover to a video that is already rendered (and test cover.py without a full render, ~5 min).
+#   gh workflow run cover.yml -f clip=<name> [-f text="LIES GROW HAIR 😳"]
+# Takes the newest video-<clip> artifact from any run, adds the ~1.5 s cover in front, uploads video-<clip>-cover
+# (out.mp4 + cover.jpg). Characters/text come from videos/<clip>/plan.json "cover" (defaults if it has none).
+name: cover
+run-name: cover (${{ inputs.clip }})
+
+on:
+  workflow_dispatch:
+    inputs:
+      clip:
+        description: "Video name (videos/<name>/ and a video-<name> artifact must exist)"
+        required: true
+      text:
+        description: "Cover text override (blank = the plan's)"
+        default: ""
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  CLIP: ${{ inputs.clip }}
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  cover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: ./.github/actions/setup
+        with:
+          blender: "true"
+
+      - name: Emoji font
+        run: sudo apt-get install -y -q --no-install-recommends fonts-noto-color-emoji
+
+      - name: Get the finished video
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$CLIP" =~ ^[a-z0-9_-]+$ ]] || { echo "::error::bad clip name"; exit 1; }
+          D="bounce/clips/$CLIP"; mkdir -p "$D"; cp -r "videos/$CLIP/." "$D/"
+          run=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=video-$CLIP&per_page=1" \
+                -q '.artifacts[0].workflow_run.id')
+          [ -n "$run" ] || { echo "::error::no video-$CLIP artifact (older than 30 days?)"; exit 1; }
+          gh run download "$run" -R "$GITHUB_REPOSITORY" -n "video-$CLIP" -D "$D/in"
+          ls -la "$D/in"
+
+      - name: Cover
+        env:
+          TEXT: ${{ inputs.text }}
+        run: |
+          D="bounce/clips/$CLIP"
+          if [ -n "$TEXT" ]; then
+            python - "$D/plan.json" <<'EOF'
+          import json, os, sys
+          p = json.load(open(sys.argv[1])); c = p.setdefault("cover", {}); c["text"] = os.environ["TEXT"]
+          json.dump(p, open(sys.argv[1], "w"), indent=1, ensure_ascii=False)
+          EOF
+          fi
+          python bounce/tools/cover.py make "$D" --video "$D/in/out.mp4" --out "$D/out.mp4"
+          ffprobe -v error -show_entries format=duration:stream=codec_type,nb_frames -of compact=p=0 "$D/out.mp4"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.clip }}-cover
+          path: |
+            bounce/clips/${{ inputs.clip }}/out.mp4
+            bounce/clips/${{ inputs.clip }}/cover.jpg
+          retention-days: 30

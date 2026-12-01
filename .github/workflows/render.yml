@@ -193,6 +193,12 @@ jobs:
           ref: ${{ inputs.ref || '' }}
 
       - uses: ./.github/actions/setup
+        with:
+          blender: "true"          # for the cover's character renders (cache hit, no blender.org request)
+          blender_file: ${{ needs.prepare.outputs.blender_file }}
+
+      - name: Emoji font (for the cover text)
+        run: sudo apt-get install -y -q --no-install-recommends fonts-noto-color-emoji
 
       - uses: actions/download-artifact@v4
         with:
@@ -210,6 +216,17 @@ jobs:
 
       - name: Join, sound mix, encode -> out.mp4
         run: python bounce/tools/story_render.py "bounce/clips/$CLIP" --only-post --grade none --no-captions
+
+      # The thumbnail cover: ~1.5 s in front of the story + cover.jpg (bounce/tools/cover.py). If it fails, the
+      # video still goes out without it (and a warning shows on the run).
+      - name: Cover (thumbnail frame in front + cover.jpg)
+        id: cover
+        continue-on-error: true
+        run: python bounce/tools/cover.py make "bounce/clips/$CLIP"
+
+      - name: Warn if the cover failed
+        if: steps.cover.outcome == 'failure'
+        run: echo "::warning::the cover failed, so this video has no thumbnail frame (see the Cover step)"
 
       - name: Summary
         run: |
@@ -234,7 +251,10 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: video-${{ inputs.clip }}
-          path: bounce/clips/${{ inputs.clip }}/out.mp4
+          path: |
+            bounce/clips/${{ inputs.clip }}/out.mp4
+            bounce/clips/${{ inputs.clip }}/cover.jpg
+          if-no-files-found: warn
           retention-days: 30
 
       # Only the finished video is kept: the per-runner frame artifacts (~0.5 GB each video) and the
