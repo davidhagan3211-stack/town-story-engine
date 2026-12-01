@@ -14,8 +14,10 @@ SETTINGS = os.path.join(ROOT, "settings.json")
 KEYS = os.path.join(ROOT, "keys.env")
 
 DEFAULTS = {
-    "voice": {"provider": "edge", "speed": 0.81,
-              "edge_voice": "en-US-BrianNeural", "edge_pitch": "+22Hz", "kokoro_voice": "am_puck", "elevenlabs_voice": "TX3LPaxmHKxFdv7VOQHJ"},
+    # ElevenLabs first (the user's own voice: ELEVENLABS_VOICE_ID + ELEVENLABS_API_KEY in keys.env / GitHub secrets),
+    # at speed 0.75 = ~165 words/min. If it fails or runs out of credits: Brian (edge, speed 0.81, +22Hz, ~160 wpm).
+    "voice": {"provider": "elevenlabs", "speed": 0.81, "elevenlabs_speed": 0.75,
+              "edge_voice": "en-US-BrianNeural", "edge_pitch": "+22Hz", "kokoro_voice": "am_puck", "elevenlabs_voice": ""},
     "blender": "",
     "render_jobs": 3,
 }

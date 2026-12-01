@@ -10,7 +10,8 @@ Three ways to make the voice (pick one in settings.json -> "voice" -> "provider"
     kokoro      FREE. Runs on your own computer, works offline. Downloads ~340 MB the first time.
     elevenlabs  The best voices. Needs an ElevenLabs key in keys.env (free plan: about 10 minutes a month).
 
-If the picked one fails, the free ones are tried next, so you always get a voice.
+If the picked one fails (no key, no credits left, no internet), the free ones are tried next (edge = Brian), so you
+always get a voice. The one used is written to <clip>/audio/voice_used.txt.
 """
 import argparse
 import asyncio
@@ -103,21 +104,26 @@ PROVIDERS = dict(edge=edge, kokoro=kokoro, elevenlabs=elevenlabs)
 def make(clip, provider=None, voice=None, speed=None):
     cfg = settings.load()["voice"]
     provider = provider or cfg.get("provider", "edge")
-    speed = float(speed or cfg.get("speed", 1.1))
     text = open(os.path.join(clip, "script.txt"), encoding="utf8").read().strip()
     out_dir = os.path.join(clip, "audio")
     os.makedirs(out_dir, exist_ok=True)
-    for old in ("vo_raw.mp3", "vo_raw.wav"):
+    for old in ("vo_raw.mp3", "vo_raw.wav", "voice_used.txt"):
         if os.path.exists(os.path.join(out_dir, old)):
             os.remove(os.path.join(out_dir, old))
     order = [provider] + [p for p in ("edge", "kokoro") if p != provider]
     for i, p in enumerate(order):
         v = (voice or cfg.get(p + "_voice")) if i == 0 else cfg.get(p + "_voice")
+        if p == "elevenlabs" and not v:
+            v = settings.key("ELEVENLABS_VOICE_ID")      # your own voice, kept in keys.env / a GitHub secret
         v = (v or DEFAULT_VOICE[p]).split(" ")[0]
+        sp = float((speed if i == 0 else None) or cfg.get(p + "_speed") or cfg.get("speed", 1.1))
         try:
-            path = PROVIDERS[p](text, v, speed, out_dir)
+            path = PROVIDERS[p](text, v, sp, out_dir)
             extra = " pitch %s" % cfg.get("edge_pitch") if p == "edge" and cfg.get("edge_pitch") else ""
-            print("voice made with %s (%s, speed %.2f%s) -> %s" % (p, v, speed, extra, path))
+            name = "your ElevenLabs voice" if p == "elevenlabs" and v == settings.key("ELEVENLABS_VOICE_ID") else v
+            print("voice made with %s (%s, speed %.2f%s) -> %s" % (p, name, sp, extra, path))
+            with open(os.path.join(out_dir, "voice_used.txt"), "w") as f:   # the bot reports a fallback
+                f.write("%s: %s%s\n" % (p, name, " (fallback)" if i else ""))
             return path
         except Exception as e:  # noqa: BLE001  (try the next free one)
             print("the %s voice did not work: %s" % (p, e))

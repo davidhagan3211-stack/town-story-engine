@@ -3,7 +3,8 @@
 # -> YouTube (private) + TikTok drafts -> used_ideas.txt -> links on Telegram.  ~2 h start to finish.
 #
 # Secrets: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, CLAUDE_CODE_OAUTH_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET,
-#          YT_REFRESH_TOKEN, TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN, GH_SECRETS_TOKEN
+#          YT_REFRESH_TOKEN, TIKTOK_CLIENT_KEY, TIKTOK_CLIENT_SECRET, TIKTOK_REFRESH_TOKEN, GH_SECRETS_TOKEN,
+#          ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID
 # Test by hand: gh workflow run daily-short.yml [-f idea="In this town, ..."] [-f quality=preview] [-f upload=false]
 name: daily-short
 run-name: daily short (${{ github.event_name == 'schedule' && github.event.schedule || 'by hand' }})
@@ -127,6 +128,8 @@ jobs:
       - name: Claude writes the script, stages plan.json, voices and checks it
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}     # your voice; Brian if it fails / no credits
+          ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
         run: |
           [[ "$NAME" =~ ^[a-z0-9_]+$ ]] || { echo "::error::bad video name"; exit 1; }
           python - <<'EOF'
@@ -146,7 +149,8 @@ jobs:
           for f in script.txt plan.json timings.json meta.json; do test -f "$D/$f" || { echo "::error::$D/$f is missing"; exit 1; }; done
           python make_video.py check "$NAME" | tee bot_out/check.txt
           grep -q "^0 problem(s)" bot_out/check.txt || { echo "::error::staging check found problems"; exit 1; }
-          echo "words: $(wc -w < "$D/script.txt")"
+          echo "words: $(wc -w < "$D/script.txt"), characters (ElevenLabs bills these): $(wc -m < "$D/script.txt")"
+          echo "voice: $(cat "$D/audio/voice_used.txt" 2>/dev/null || echo unknown)"
           echo "target=$(python -c "import json,math; print('%.1f' % (math.ceil(json.load(open('$D/timings.json'))['duration']*10)/10))")" >> "$GITHUB_OUTPUT"
 
       - name: Commit videos/<name>/ (and anything new Claude built, like a set)
@@ -155,7 +159,7 @@ jobs:
           src="bounce/clips/$NAME"; dst="videos/$NAME"
           mkdir -p "$dst/audio"
           for f in script.txt plan.json story.py meta.json; do [ -f "$src/$f" ] && cp "$src/$f" "$dst/"; done
-          for f in "$src"/audio/vo_raw.* "$src"/audio/music.*; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
+          for f in "$src"/audio/vo_raw.* "$src"/audio/music.* "$src"/audio/voice_used.txt; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A                     # bot_out/ is git-ignored

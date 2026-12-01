@@ -152,6 +152,9 @@ def main():
                    "paste this caption and post:\n\n" + meta.get("tiktok_caption", idea["first_line"]))
     else:
         msg.append(f"❌ TikTok draft failed: {tt}")
+    used = Path(a.meta).parent / "audio" / "voice_used.txt"
+    if used.exists() and not used.read_text().startswith("elevenlabs"):
+        msg.append("\n🗣️ Heads up: ElevenLabs didn't work this time (out of credits?), so Brian narrated this one.")
     msg.append(f"\nThe video file is also in the run for 30 days: {run}")
     tg.send("\n".join(msg))
     sys.exit(0 if (yt_ok or tt_ok) else 1)

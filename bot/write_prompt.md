@@ -33,7 +33,8 @@ docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a f
   python make_video.py check {name}
   ```
 - Fix **every** `check` problem in plan.json and run `check` again until it prints `0 problem(s)`. Re-run
-  `voice {name} --target 60 --redo` only if you changed the script text. If after many honest tries one problem
+  `voice {name} --target 60 --redo` only if you changed the script text (each voice costs ElevenLabs credits).
+  Never change the voice settings: if ElevenLabs fails, the tool falls back to Brian by itself. If after many honest tries one problem
   can't be fixed, rewrite that line of the script so it can be shown, re-voice, and check again.
 
 Lessons from earlier bot videos (the first one, fall_clock, had all three problems):
