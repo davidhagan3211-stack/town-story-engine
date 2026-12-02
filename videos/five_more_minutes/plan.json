@@ -1,0 +1,1878 @@
+{
+ "cast": {
+  "red": "red",
+  "mia": "mia",
+  "mom": "mom",
+  "teacher": "teacher",
+  "ben": "ben",
+  "zoe": "zoe",
+  "kai": "kai",
+  "ivy": "ivy",
+  "milo": "milo",
+  "gary": "gary"
+ },
+ "cover": {
+  "text": "FIVE MORE MINUTES? SINK! 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "mia",
+    "face": "joy",
+    "pose": "point"
+   }
+  ]
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, saying \"five more minutes\" sinks you into the floor.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -5,
+     0.5,
+     -50
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w0",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 0.8,
+     "at": "w7",
+     "slam": true,
+     "dur": 0.3
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "My alarm screamed. I yawned. \"Five more minutes!\" Thunk. Down to my ankles.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     0.8
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "sleep"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "sad"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 1.5,
+     "at": "w8",
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Mom yelled from downstairs. \"Hurry up!\" \"Five more minutes!\" Thunk. Now my knees were gone.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     1.5
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 2.2,
+     "at": "w9",
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w12",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My little sister Mia pointed and laughed. \"You're getting short, big brother!\"",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -20,
+     2.2
+    ],
+    "mia": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -3,
+      0.5
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w0",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w11",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "red",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "So I stalled at breakfast. \"Five more minutes, Mom!\" Thunk.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2,
+     0.5,
+     -15,
+     2.2
+    ],
+    "mom": [
+     4,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w0",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 2.7,
+     "at": "w9",
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hands_on_head"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Mia ate my cookie while I sank up to my waist in the kitchen floor.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     -10,
+     2.7
+    ],
+    "mia": [
+     3,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "eat",
+     "at": "w0",
+     "item": "cookie",
+     "until": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w0",
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 3.3,
+     "at": "w6",
+     "slam": false,
+     "dur": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "sob"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then the school bus honked. I was stuck to my chest in the sidewalk, and it rolled right past me.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.3
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 3.8,
+     "at": "w10",
+     "slam": false,
+     "dur": 0.3
+    }
+   ],
+   "bus": "w2",
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w13",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I begged the driver. \"Five more minutes!\" Thunk. Big mistake.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.8
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "sob"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 4.3,
+     "at": "w7",
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "terror"
+    }
+   ],
+   "bus": "w0",
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "At school, the whole class begged the teacher for five more minutes on the test.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0
+    ],
+    "kai": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w7",
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w5",
+     "face": "sus"
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "to": 1.5,
+     "at": "w8",
+     "slam": false,
+     "dur": 0.3
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "to": 1.5,
+     "at": "w8",
+     "slam": false,
+     "dur": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "teacher",
+      "ben",
+      "red",
+      "zoe",
+      "kai"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Thunk, thunk, thunk. Only heads stuck out of the hallway floor, like a field of pumpkins.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "kai": [
+     9,
+     0.5,
+     0,
+     4.3
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "sink",
+     "to": 4.3,
+     "at": "w0",
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "teacher",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": [
+      "zoe",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I was in up to my chin, and I was terrified.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "kai": [
+     9,
+     0.5,
+     0,
+     4.3
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w0",
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "ben",
+      "teacher",
+      "red",
+      "zoe",
+      "kai"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That's when my grandpa walked in, calm as ever. Grandpa Gary never sinks. Never.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "kai": [
+     9,
+     0.5,
+     0,
+     4.3
+    ],
+    "gary": [
+     19,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "walk",
+     "to": [
+      13,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "turn",
+     "at": "w6",
+     "yaw": 0
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "at": "w6",
+     "face": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "sink",
+     "at": "w11",
+     "to": 0.0,
+     "dur": 0.3
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Rule number two,\" he whispered. \"Don't ask for time. Give it.\"",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "kai": [
+     9,
+     0.5,
+     0,
+     4.3
+    ],
+    "gary": [
+     13,
+     0.5,
+     -20
+    ],
+    "mia": [
+     18,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "nod",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "worried"
+    },
+    {
+     "who": "gary",
+     "do": "give",
+     "at": "w9",
+     "to": "mia",
+     "item": "cookie"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 45,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I didn't get it. Then Mia dropped her homework and started crying. \"I'm not done!\"",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "kai": [
+     9,
+     0.5,
+     0,
+     4.3
+    ],
+    "gary": [
+     13,
+     0.5,
+     0
+    ],
+    "mia": [
+     -13.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "hold",
+     "at": "w6",
+     "item": "homework",
+     "until": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w11",
+     "face": "cry"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w13",
+     "face": "sob"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Everyone groaned. I took a deep breath.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "kai": [
+     9,
+     0.5,
+     0,
+     4.3
+    ],
+    "gary": [
+     13,
+     0.5,
+     0
+    ],
+    "mia": [
+     -13.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "neutral"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Mia, take five more minutes.\" Whoosh. I rose up an inch.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     4.3
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "kai": [
+     9,
+     0.5,
+     0,
+     4.3
+    ],
+    "gary": [
+     13,
+     0.5,
+     0
+    ],
+    "mia": [
+     -13.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w0",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w5",
+     "to": 3.6,
+     "dur": 0.4
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The teacher saw it. \"Take your time, Ben.\" Whoosh. \"Take five, Zoe!\" Whoosh.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0,
+     4.3
+    ],
+    "kai": [
+     9,
+     0.5,
+     0,
+     4.3
+    ],
+    "gary": [
+     13,
+     0.5,
+     0
+    ],
+    "mia": [
+     -13.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "teacher",
+     "do": "sink",
+     "at": "w8",
+     "to": 3.4,
+     "dur": 0.4
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "at": "w12",
+     "to": 3.4,
+     "dur": 0.4
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w8",
+     "to": 3.0,
+     "dur": 0.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Everyone gave everyone more time, and the whole hallway rose out of the floor like popcorn.",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0,
+     4.3
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0,
+     3.4
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     3.0
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0,
+     3.4
+    ],
+    "kai": [
+     9,
+     0.5,
+     0,
+     4.3
+    ],
+    "gary": [
+     13,
+     0.5,
+     0
+    ],
+    "mia": [
+     -13.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w8",
+     "to": 0.0,
+     "dur": 1.2
+    },
+    {
+     "who": "zoe",
+     "do": "sink",
+     "at": "w8",
+     "to": 0.0,
+     "dur": 1.2
+    },
+    {
+     "who": "teacher",
+     "do": "sink",
+     "at": "w8",
+     "to": 0.0,
+     "dur": 1.2
+    },
+    {
+     "who": "ben",
+     "do": "sink",
+     "at": "w8",
+     "to": 0.0,
+     "dur": 1.2
+    },
+    {
+     "who": "kai",
+     "do": "sink",
+     "at": "w8",
+     "to": 0.0,
+     "dur": 1.2
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "give",
+     "at": "w0",
+     "to": "gary",
+     "item": "homework"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "teacher",
+      "red",
+      "zoe",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": [
+      "zoe",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I popped out onto my feet. Grandpa smiled. \"Told you.\"",
+   "set": "school_hall",
+   "place": {
+    "ben": [
+     -9,
+     0.5,
+     0
+    ],
+    "teacher": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     0.8
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     0
+    ],
+    "kai": [
+     9,
+     0.5,
+     0
+    ],
+    "gary": [
+     13,
+     0.5,
+     0
+    ],
+    "mia": [
+     -13.5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pop",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "at": "w7",
+     "face": "happy"
+    },
+    {
+     "who": "gary",
+     "do": "wave",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "gary",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The next morning, my alarm screamed. I jumped right out of bed.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "jump",
+     "at": "w7",
+     "dx": 2,
+     "dy": 0,
+     "height": 2.0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w7",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "In this town, I never ask for five more minutes. I give them.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -2,
+     0.5,
+     -15
+    ],
+    "mia": [
+     3,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "give",
+     "at": "w11",
+     "to": "mia",
+     "item": "cookie"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w12",
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -45,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}
