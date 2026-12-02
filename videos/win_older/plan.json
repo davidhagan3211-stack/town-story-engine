@@ -1,0 +1,2084 @@
+{
+ "cast": {
+  "red": "red",
+  "teen": "dex",
+  "beard": "pizza_guy",
+  "old": "gary",
+  "dad": "dad",
+  "mom": "mom",
+  "teacher": "teacher",
+  "doctor": "doctor",
+  "nora": "nora",
+  "theo": "theo",
+  "kai": "kai",
+  "mia": "mia",
+  "zoe": "zoe",
+  "ben": "ben"
+ },
+ "cover": {
+  "text": "WINNING MAKES YOU OLDER 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "old",
+    "face": "angry",
+    "pose": "arms_crossed"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, winning anything makes you one year older.",
+   "set": "park",
+   "place": {
+    "red": [
+     -14,
+     4,
+     -90
+    ],
+    "mia": [
+     -17,
+     1.5,
+     -90
+    ],
+    "kai": [
+     -19,
+     6.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      11,
+      4
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2,
+      1.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      6.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hands_on_head"
+    }
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "race ribbon",
+     "pos": [
+      6,
+      3,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.6
+    ],
+    [
+     "boing",
+     "w7",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, I'm ten, and I am great at everything.",
+   "set": "park",
+   "place": {
+    "red": [
+     -1,
+     4,
+     20
+    ],
+    "mia": [
+     -8,
+     3,
+     45
+    ],
+    "kai": [
+     8,
+     4,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w4",
+     "face": "love"
+    },
+    {
+     "who": "kai",
+     "do": "wave",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "mia",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.47,
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "On race day at the park, I crossed the line first. Eleven.",
+   "set": "park",
+   "place": {
+    "red": [
+     -12,
+     4,
+     -90
+    ],
+    "mia": [
+     -17,
+     1.5,
+     -90
+    ],
+    "kai": [
+     -18,
+     6.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      10,
+      4
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "at": 0,
+     "to": [
+      4,
+      1.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2,
+      6.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w10",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "joy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "race ribbon",
+     "pos": [
+      7,
+      3,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w10",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Then I won the spelling prize. Twelve.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     10
+    ],
+    "teacher": [
+     2.5,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "ticket",
+     "at": 0,
+     "until": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I beat my dad at his favorite game. Thirteen.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -2.5,
+     1.5,
+     20
+    ],
+    "dad": [
+     2.5,
+     1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "until": "w8"
+    },
+    {
+     "who": "dad",
+     "do": "hold",
+     "at": 0,
+     "item": "controller",
+     "until": "w8"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up"
+    }
+   ],
+   "props": [
+    {
+     "prop": "console",
+     "name": "tv",
+     "pos": [
+      0,
+      -5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.23,
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I won the pie contest and ate the whole pie. Fourteen.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.43,
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Winning felt so good, I could not stop.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -3,
+     4,
+     30
+    ],
+    "zoe": [
+     4,
+     4.5,
+     0
+    ],
+    "ben": [
+     8,
+     5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "at": 0,
+     "dx": 0,
+     "dy": 0,
+     "height": 2.5
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w2",
+     "face": "love"
+    },
+    {
+     "who": "ben",
+     "do": "wave",
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "zoe",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.08,
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Fifteen. Sixteen. Seventeen. I was a teenager,",
+   "set": "school_hall",
+   "place": {
+    "teen": [
+     -2,
+     0.5,
+     10
+    ],
+    "kai": [
+     -8,
+     -2.5,
+     40
+    ],
+    "mia": [
+     7,
+     2.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "teen",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "teen",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teen",
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.44,
+     "on": "teen",
+     "size": "medium",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "and then my beard grew in.",
+   "set": "school_hall",
+   "place": {
+    "beard": [
+     -2,
+     0.5,
+     10
+    ],
+    "kai": [
+     -8,
+     -2.5,
+     40
+    ],
+    "mia": [
+     7,
+     2.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "beard",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "beard",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "beard",
+      "kai",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My mom walked right past me.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     -12,
+     -2.5,
+     -90
+    ],
+    "beard": [
+     1,
+     1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      10,
+      -2.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "beard",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "beard",
+     "do": "wave",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "wide",
+     "height": "chest",
+     "az": 50,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "beard",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I shouted, Mom, it's me! She screamed and dropped her groceries.",
+   "set": "driveway",
+   "place": {
+    "mom": [
+     3,
+     0.5,
+     -30
+    ],
+    "beard": [
+     -3,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "beard",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "beard",
+     "do": "point",
+     "at": "w0+0.2",
+     "xy": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "beard",
+     "do": "face",
+     "at": "w7",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "beard"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.62,
+     "on": "mom",
+     "size": "medium",
+     "height": "high",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "At the doctor's office, the doctor checked my chart and gasped.",
+   "set": "doctor_office",
+   "place": {
+    "beard": [
+     -3,
+     0.5,
+     20
+    ],
+    "doctor": [
+     3,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "doctor",
+     "do": "look",
+     "at": 0,
+     "turn": 20
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "beard",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "beard",
+      "doctor"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.31,
+     "on": "beard",
+     "size": "medium",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "At this speed, you will be a hundred by Friday.",
+   "set": "doctor_office",
+   "place": {
+    "beard": [
+     -3,
+     0.5,
+     20
+    ],
+    "doctor": [
+     3,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "beard",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "beard",
+      "doctor"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.09,
+     "on": "beard",
+     "size": "medium",
+     "height": "high",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "But he told me a secret. In this town, losing gives your years back.",
+   "set": "doctor_office",
+   "place": {
+    "beard": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "doctor": [
+     2.5,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "doctor",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -3,
+      5
+     ]
+    },
+    {
+     "who": "beard",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "beard",
+     "do": "nod",
+     "at": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "beard",
+      "doctor"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.65,
+     "on": "beard",
+     "size": "medium",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "But who loses on purpose? Not me. I kept winning.",
+   "set": "playground",
+   "place": {
+    "beard": [
+     -8,
+     2,
+     -90
+    ],
+    "zoe": [
+     8,
+     -1,
+     0
+    ],
+    "ben": [
+     -6,
+     -1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "beard",
+     "do": "run",
+     "at": 0,
+     "to": [
+      6,
+      2
+     ]
+    },
+    {
+     "who": "beard",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      11
+     ]
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "beard",
+     "size": "wide",
+     "height": "ground",
+     "az": 45,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "beard",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Twenty. Thirty. Forty. My knees hurt and my back creaked.",
+   "set": "park",
+   "place": {
+    "old": [
+     -4,
+     4,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "old",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2,
+      4
+     ]
+    },
+    {
+     "who": "old",
+     "do": "face",
+     "face": "pain",
+     "at": "w5"
+    },
+    {
+     "who": "old",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3"
+    },
+    {
+     "who": "old",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "old",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "old",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Even my best friend Nora called me sir.",
+   "set": "school_front",
+   "place": {
+    "old": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "nora": [
+     2.5,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "old",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w6",
+     "face": "sad"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "old",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I was the oldest, grumpiest winner in town.",
+   "set": "park",
+   "place": {
+    "old": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "old",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "old",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    }
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "old",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.26,
+     "on": "old",
+     "size": "close",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then my little brother Theo walked up.",
+   "set": "park",
+   "place": {
+    "old": [
+     3,
+     4,
+     -15
+    ],
+    "theo": [
+     -14,
+     3.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -2,
+      3.5
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "old",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "old",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Final contest, Leo. Just you and me.",
+   "set": "park",
+   "place": {
+    "old": [
+     2.5,
+     4,
+     -25
+    ],
+    "theo": [
+     -2.5,
+     4,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "theo",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      3,
+      4
+     ]
+    },
+    {
+     "who": "old",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "old",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.08,
+     "on": "old",
+     "size": "medium",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "He was nine, and he had never beaten me once.",
+   "set": "park",
+   "place": {
+    "old": [
+     2.5,
+     4,
+     -25
+    ],
+    "theo": [
+     -2.5,
+     4,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "old",
+     "do": "face",
+     "at": "w6",
+     "face": "smug"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "old",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.09,
+     "on": "old",
+     "size": "medium",
+     "height": "high",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Theo's eyes filled with tears. He wanted this win more than anything.",
+   "set": "park",
+   "place": {
+    "old": [
+     2.5,
+     4,
+     -25
+    ],
+    "theo": [
+     -2.5,
+     4,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "old",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "old",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.71,
+     "on": "old",
+     "size": "medium",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "If I won, I would be old forever.",
+   "set": "playground",
+   "place": {
+    "old": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "old",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "old",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head"
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "old",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That is when I realized: I never had to win.",
+   "set": "park",
+   "place": {
+    "old": [
+     0,
+     4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "old",
+     "do": "face",
+     "at": 0,
+     "face": "think"
+    },
+    {
+     "who": "old",
+     "do": "pose",
+     "at": "w2",
+     "pose": "think"
+    },
+    {
+     "who": "old",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "old",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.38,
+     "on": "old",
+     "size": "close",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "We lined up at the park. Ready, set, go!",
+   "set": "park",
+   "place": {
+    "old": [
+     -9,
+     4.5,
+     -90
+    ],
+    "theo": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "old",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up"
+    }
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "race ribbon",
+     "pos": [
+      11,
+      2.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "old",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 50
+    },
+    {
+     "at": "w5",
+     "on": [
+      "old",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -40
+    }
+   ]
+  },
+  {
+   "text": "Theo sprinted like the wind. I jogged like a grandpa, on purpose.",
+   "set": "park",
+   "place": {
+    "old": [
+     -9,
+     4.5,
+     -90
+    ],
+    "theo": [
+     -9,
+     0.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      9,
+      0.5
+     ]
+    },
+    {
+     "who": "old",
+     "do": "walk",
+     "at": "w5",
+     "to": [
+      0,
+      4.5
+     ]
+    },
+    {
+     "who": "old",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "race ribbon",
+     "pos": [
+      11,
+      2.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "old",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "He crossed the line first. Boing! Years fell off me.",
+   "set": "park",
+   "place": {
+    "theo": [
+     1,
+     0.5,
+     -90
+    ],
+    "old": [
+     -8,
+     4.5,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      14,
+      0.5
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "old",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3,
+      4.5
+     ]
+    },
+    {
+     "who": "old",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "old",
+     "do": "fall_back",
+     "at": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "race ribbon",
+     "pos": [
+      11,
+      2.5,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w6",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "old",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "My beard vanished. My back stopped creaking. I was small again.",
+   "set": "park",
+   "place": {
+    "red": [
+     -2,
+     4,
+     20
+    ],
+    "theo": [
+     4,
+     4.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "at": 0,
+     "dx": 0,
+     "dy": 0,
+     "height": 2.5
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up"
+    }
+   ],
+   "life": [
+    3,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.6,
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": 12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "In this town, I lose on purpose. I'm ten again.",
+   "set": "park",
+   "place": {
+    "red": [
+     -3,
+     4,
+     25
+    ],
+    "theo": [
+     3,
+     4,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w8"
+    },
+    {
+     "who": "theo",
+     "do": "wave",
+     "at": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "finish_ribbon",
+     "name": "race ribbon",
+     "pos": [
+      9,
+      2,
+      0
+     ],
+     "yaw": 90
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "theo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": 1.57,
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}
