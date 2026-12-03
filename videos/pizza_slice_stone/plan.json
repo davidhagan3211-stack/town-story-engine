@@ -1,0 +1,2503 @@
+{
+ "cast": {
+  "red": "red",
+  "mia": "mia",
+  "mom": "mom",
+  "dad": "dad",
+  "grandma": "grandma"
+ },
+ "cover": {
+  "text": "LAST SLICE SINKS YOU 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "mia",
+    "face": "worried",
+    "pose": "hands_on_face"
+   }
+  ]
+ },
+ "belly": false,
+ "beats": [
+  {
+   "text": "In this town, taking the last slice sinks you like a stone.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     -9,
+     0.5,
+     -90
+    ],
+    "mom": [
+     7,
+     0.5,
+     30
+    ],
+    "mia": [
+     3,
+     0.5,
+     10
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w11"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w3",
+     "yaw": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w7",
+     "to": 0.5,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w7",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Pizza night. One slice left. I grabbed it. Thunk. Down to my ankles.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     0.5
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w12"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w8",
+     "to": 1.0,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "text": "Mom gasped. \"Put it back!\" I tried, but the slice was glued to my fingers.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     1.0
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w14"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "text": "My little sister Mia pointed and giggled. \"You're getting short, big brother!\"",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     1.0
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w12"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "text": "Dad grabbed my arms and pulled. Thunk. Now my knees were gone.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     1.0
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w1",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w11"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w6",
+     "to": 1.8,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    }
+   ]
+  },
+  {
+   "text": "Grandma shook her head. \"Nobody takes the last slice. Nobody!\"",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     1.8
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    }
+   ]
+  },
+  {
+   "text": "Then everyone started yelling. \"You should have taken it!\" \"No, you!\"",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     1.8
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w3",
+     "face": "angry"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w3",
+     "face": "furious"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "angry"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "text": "Dad blamed Mom. Mom blamed Grandma. Grandma blamed me. Thunk.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     1.8
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      9,
+      0.5
+     ]
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -9,
+      0.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "angry"
+    },
+    {
+     "who": "grandma",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w6",
+     "face": "furious"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w9",
+     "to": 2.4,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "text": "I sank up to my waist in the floor. Mia stopped laughing.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     2.4
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w8"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w1",
+     "to": 2.9,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "terror"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w10",
+     "pose": "hands_on_face"
+    }
+   ]
+  },
+  {
+   "text": "She grabbed my shoulders and started crying. \"Don't disappear!\"",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -3.8,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     2.9
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hold_forward"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "sob"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w8"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "text": "The slice felt heavier every second. Up to my chest.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     2.9
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w6",
+     "to": 3.4,
+     "slam": false,
+     "dur": 0.6
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ]
+  },
+  {
+   "text": "Cheese dripped everywhere. I couldn't even breathe.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     3.4
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w6"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w3",
+     "to": 3.9,
+     "slam": false,
+     "dur": 0.5
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    }
+   ]
+  },
+  {
+   "text": "I held the slice up high, shaking. Then Mia jumped up and bit it.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -3.8,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     3.9
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -60,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": "w9",
+     "dx": 0,
+     "dy": 0,
+     "height": 1.5
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "give",
+     "at": "w12",
+     "to": "mia",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "mia",
+     "do": "eat",
+     "at": "w13",
+     "item": "pizza_slice",
+     "until": "w13"
+    }
+   ]
+  },
+  {
+   "text": "Whoosh. I rose an inch. Everyone froze. Nobody breathed.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     3.9
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "sink",
+     "at": 0,
+     "to": 3.6,
+     "dur": 0.4
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "That's when I realized: the stone only holds you while you keep the slice.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "think"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w3",
+     "face": "neutral"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": "w9",
+     "item": "pizza_slice",
+     "until": "w13"
+    }
+   ]
+  },
+  {
+   "text": "So I tore it into pieces. \"Dad, take one!\" Whoosh.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "give",
+     "at": "w7",
+     "to": "dad",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w9",
+     "to": 3.0,
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "\"Mom, take one!\" Whoosh. \"Grandma, you too!\" Whoosh.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     3.0
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "grandma",
+     "size": "close",
+     "height": "chest",
+     "az": -60,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 60,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w7"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w0"
+    },
+    {
+     "who": "red",
+     "do": "give",
+     "at": "w1",
+     "to": "mom",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w3",
+     "to": 2.4,
+     "dur": 0.4
+    },
+    {
+     "who": "red",
+     "do": "give",
+     "at": "w4",
+     "to": "grandma",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w7",
+     "to": 1.7,
+     "dur": 0.4
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w7",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Everyone chewed, and I rose higher and higher, until the stone cracked and I popped out onto my feet.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0,
+     1.7
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w12",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w14"
+    },
+    {
+     "who": "mom",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w14"
+    },
+    {
+     "who": "grandma",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w14"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w4",
+     "to": 0.7,
+     "dur": 1.4
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "pop",
+     "at": "w14"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w14",
+     "face": "joy"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w4",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Mia hugged me so hard I almost sank again.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -3.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "mia",
+     "do": "hug",
+     "at": "w1",
+     "to": "red",
+     "until": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w0",
+     "face": "love"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w7",
+     "to": 0.4,
+     "dur": 0.4
+    }
+   ]
+  },
+  {
+   "text": "Dad laughed. Mom wiped her eyes. Grandma stole my crust.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "grandma",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w2",
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w6",
+     "face": "smug"
+    },
+    {
+     "who": "grandma",
+     "do": "eat",
+     "at": "w7",
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "text": "The next Friday, pizza night came back. One slice left. Nobody moved.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "prop:pizza box",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "text": "So I tore it into five pieces and gave one to everybody.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 40,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w8"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "give",
+     "at": "w8",
+     "to": "mia",
+     "item": "pizza_slice"
+    },
+    {
+     "who": "red",
+     "do": "give",
+     "at": "w11",
+     "to": "dad",
+     "item": "pizza_slice"
+    }
+   ]
+  },
+  {
+   "text": "In this town, nobody takes the last slice. We split it.",
+   "set": "dining_room",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "grandma": [
+     -9,
+     0.5,
+     0
+    ],
+    "mia": [
+     -4.5,
+     0.5,
+     0
+    ],
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "dad": [
+     4.5,
+     0.5,
+     0
+    ],
+    "mom": [
+     9,
+     0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "pizza_box",
+     "name": "pizza box",
+     "on": "dining_table",
+     "x": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ],
+   "do": [
+    {
+     "who": "grandma",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "grandma",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dad",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mia",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "eat",
+     "at": 0,
+     "item": "pizza_slice",
+     "until": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ]
+  }
+ ]
+}
