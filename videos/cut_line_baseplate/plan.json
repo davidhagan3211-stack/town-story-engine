@@ -1,0 +1,2118 @@
+{
+ "cast": {
+  "red": "red",
+  "mia": "mia",
+  "kai": "kai",
+  "zoe": "zoe",
+  "nora": "nora",
+  "ben": "ben",
+  "theo": "theo",
+  "lily": "lily",
+  "lady": "lunchlady"
+ },
+ "cover": {
+  "text": "CUT IN LINE, STAY STUCK 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "terror",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "lady",
+    "face": "evil",
+    "pose": "arms_crossed"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, cutting in line glues your feet down forever.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     9.0,
+     -2.2,
+     0
+    ],
+    "zoe": [
+     11.6,
+     0.3,
+     0
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ],
+    "nora": [
+     -5,
+     0.3,
+     0
+    ],
+    "ben": [
+     -9.5,
+     0.3,
+     0
+    ],
+    "lady": [
+     12.5,
+     -2.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      4.0,
+      0.3
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w5",
+     "to": 0.5,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "ground",
+     "az": -10,
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Friday lunch. The cafeteria line was a mile long.",
+   "set": "cafeteria",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "zoe": [
+     11.6,
+     0.3,
+     0
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ],
+    "nora": [
+     -5,
+     0.3,
+     0
+    ],
+    "ben": [
+     -9.5,
+     0.3,
+     0
+    ],
+    "theo": [
+     -13.3,
+     0.3,
+     0
+    ],
+    "lady": [
+     12.5,
+     -2.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "kai",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "nora",
+      "ben",
+      "theo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I'm Red, and I was starving, so I squeezed in ahead of Kai.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     6.8,
+     -2.0,
+     0
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ],
+    "zoe": [
+     11.6,
+     0.3,
+     0
+    ],
+    "nora": [
+     -5,
+     0.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      4.0,
+      0.3
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w10"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w10"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Thunk. My sneakers sank into the floor.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ],
+    "zoe": [
+     11.6,
+     0.3,
+     0
+    ],
+    "nora": [
+     -5,
+     0.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": 0.05,
+     "to": 0.5,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "ground",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I pulled. I pulled harder. Stuck.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "pain",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The whole line shuffled past me, one kid at a time.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     -0.6,
+     -2.0,
+     -90
+    ],
+    "nora": [
+     -5,
+     -2.0,
+     -90
+    ],
+    "ben": [
+     -9.5,
+     -2.0,
+     -90
+    ],
+    "zoe": [
+     11.6,
+     0.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      8.6,
+      -2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "to": [
+      4.2,
+      -2.0
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "ben",
+     "do": "walk",
+     "to": [
+      -0.5,
+      -2.0
+     ],
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nobody said a word. They all knew what came next.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     8.6,
+     -2.0,
+     -90
+    ],
+    "nora": [
+     4.2,
+     -2.0,
+     -90
+    ],
+    "ben": [
+     -0.5,
+     -2.0,
+     -90
+    ],
+    "zoe": [
+     11.6,
+     0.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The Lunch Lady Boss stacked trays higher and higher, right toward me.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "lady": [
+     9.5,
+     -2.0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Stuck kids become part of the floor,\" she announced. \"At the bell.\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "lady": [
+     9.0,
+     -1.5,
+     -45
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "point",
+     "xy": [
+      4.0,
+      0.3
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I looked up at the clock. Two minutes left, and ticking.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "look",
+     "turn": 0,
+     "nod": -20,
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My little sister Mia saw me and ran over.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "mia": [
+     8.2,
+     -3.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      8.2,
+      -1.0
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "worried",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "She shoved through the line to reach me. Thunk. Now Mia was stuck too.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "mia": [
+     8.2,
+     -1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      8.2,
+      0.3
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "sink",
+     "at": "w10",
+     "to": 0.5,
+     "slam": true,
+     "dur": 0.3
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w10"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My stomach dropped. I had to save her.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0.5
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sob",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Kai, the kid I cut, leaned in. \"Here's a secret,\" he whispered.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "talk",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Let someone go first, and one foot comes free.\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "xy": [
+      4.0,
+      0.3
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I waved Kai ahead. Boing! My left foot came free.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.5
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      0.5,
+      -2.0
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      9.6,
+      -2.0
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w5",
+     "to": 0.25,
+     "dur": 0.35
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "But my right foot stayed glued, and the trays were sliding closer.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.25
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     9.6,
+     -2.0,
+     -90
+    ],
+    "lady": [
+     12.5,
+     -2.8,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized: the line was a hundred kids long.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.25
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ],
+    "nora": [
+     -5,
+     0.3,
+     0
+    ],
+    "ben": [
+     -9.5,
+     0.3,
+     0
+    ],
+    "theo": [
+     -13.3,
+     0.3,
+     0
+    ],
+    "zoe": [
+     11.6,
+     0.3,
+     0
+    ],
+    "lady": [
+     12.5,
+     -2.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "think",
+     "at": "w1"
+    },
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "kai",
+      "nora",
+      "ben",
+      "theo"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "So I spun around and shouted, \"Everybody, go first!\"",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.25
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     -0.6,
+     0.3,
+     -25
+    ],
+    "nora": [
+     -5,
+     0.3,
+     0
+    ],
+    "ben": [
+     -9.5,
+     0.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 55,
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "kai",
+      "nora",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "One by one, they marched past me. Boing. Boing. Boing.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.25
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     -0.6,
+     -2.0,
+     -90
+    ],
+    "nora": [
+     -5,
+     -2.0,
+     -90
+    ],
+    "ben": [
+     -9.5,
+     -2.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      9.2,
+      -2.0
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "to": [
+      5.5,
+      -2.0
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "walk",
+     "to": [
+      1.8,
+      -2.0
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w8",
+     "to": 0.1,
+     "dur": 0.35
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w7",
+     0.6
+    ],
+    [
+     "boing",
+     "w8",
+     0.6
+    ],
+    [
+     "boing",
+     "w9",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Mia waved them ahead too, and her feet popped free.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.1
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0.5
+    ],
+    "kai": [
+     9.2,
+     -2.0,
+     -90
+    ],
+    "nora": [
+     5.5,
+     -2.0,
+     -90
+    ],
+    "ben": [
+     1.8,
+     -2.0,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w2"
+    },
+    {
+     "who": "mia",
+     "do": "pop",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "mia",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My right foot popped loose, one second before the bell.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     4.0,
+     0.3,
+     0,
+     0.1
+    ],
+    "mia": [
+     8.2,
+     0.3,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pop",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The bell rang. We were standing, and the tray stack stopped an inch away.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     2.0,
+     0.3,
+     0
+    ],
+    "mia": [
+     10.0,
+     0.3,
+     0
+    ],
+    "lady": [
+     6.0,
+     0.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "lady",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "The Boss sighed and handed us each a tray.",
+   "set": "cafeteria",
+   "life": [
+    0,
+    0
+   ],
+   "place": {
+    "red": [
+     2.0,
+     0.3,
+     0
+    ],
+    "mia": [
+     10.0,
+     0.3,
+     0
+    ],
+    "lady": [
+     6.0,
+     0.3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "give",
+     "to": "red",
+     "item": "tray",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "hold",
+     "item": "tray",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lady",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "In this town, I never cut in line. I let you go first.",
+   "set": "cafeteria",
+   "life": [
+    2,
+    1
+   ],
+   "place": {
+    "red": [
+     -1.0,
+     0.3,
+     0
+    ],
+    "kai": [
+     3.3,
+     0.3,
+     0
+    ],
+    "zoe": [
+     11.6,
+     0.3,
+     0
+    ],
+    "nora": [
+     -5.2,
+     0.3,
+     0
+    ],
+    "ben": [
+     -9.4,
+     0.3,
+     0
+    ],
+    "lady": [
+     12.5,
+     -2.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "hold",
+     "item": "tray",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w9"
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "to": [
+      7.6,
+      0.3
+     ],
+     "at": "w11"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w11"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "kai"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -12,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 18,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}
