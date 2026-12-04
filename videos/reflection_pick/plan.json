@@ -1,0 +1,2565 @@
+{
+ "cast": {
+  "red": "red",
+  "refl": "red",
+  "mia": "mia",
+  "kai": "kai",
+  "zoe": "zoe",
+  "nora": "nora",
+  "theo": "theo",
+  "ben": "ben",
+  "dex": "dex",
+  "mom": "mom",
+  "dad": "dad",
+  "teacher": "teacher",
+  "lady": "lunchlady"
+ },
+ "cover": {
+  "text": "REFLECTION QUITS COPYING 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "refl",
+    "face": "smug",
+    "pose": "arms_crossed"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, getting picked last makes your reflection quit copying you.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -2.6,
+     1,
+     -15
+    ],
+    "refl": [
+     2.6,
+     1,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug"
+    },
+    {
+     "who": "refl",
+     "do": "pose",
+     "at": 0,
+     "pose": "shrug"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0.4,
+     "face": "smug"
+    },
+    {
+     "who": "refl",
+     "do": "run",
+     "at": 0.4,
+     "to": [
+      19,
+      1.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hands_on_head"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "puddle",
+     "name": "puddle",
+     "pos": [
+      0,
+      1.2,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.4,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 0.8,
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "I'm Red.",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     1,
+     0
+    ],
+    "ben": [
+     -8,
+     0.5,
+     -40
+    ],
+    "dex": [
+     8,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0.3,
+     "pose": "shrug"
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "At recess, two captains picked teams.",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ],
+    "ben": [
+     -8,
+     0.5,
+     -40
+    ],
+    "dex": [
+     8,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "ben",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -3,
+      2
+     ]
+    },
+    {
+     "who": "dex",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      3,
+      2
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "look": "day",
+   "life": [
+    2,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w2",
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Mia. Kai. Zoe. Nora. Everyone. Then me. Last.",
+   "set": "playground",
+   "place": {
+    "mia": [
+     -9,
+     2.5,
+     0
+    ],
+    "zoe": [
+     -5.4,
+     2.5,
+     0
+    ],
+    "red": [
+     0,
+     2.5,
+     0
+    ],
+    "nora": [
+     5.4,
+     2.5,
+     0
+    ],
+    "kai": [
+     9,
+     2.5,
+     0
+    ],
+    "ben": [
+     -19,
+     1,
+     -70
+    ],
+    "dex": [
+     19,
+     1,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "at": "w0",
+     "to": [
+      -14.5,
+      -0.2
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "at": "w1",
+     "to": [
+      14.5,
+      -0.2
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "walk",
+     "at": "w2",
+     "to": [
+      -12,
+      3.5
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "at": "w3",
+     "to": [
+      12,
+      3.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "sad"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w7",
+     "pose": "shrug"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I looked down at the puddle. My reflection waved. I never waved.",
+   "set": "playground",
+   "place": {
+    "red": [
+     3.4,
+     1.5,
+     70
+    ],
+    "refl": [
+     -1.5,
+     1.5,
+     -80
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w1",
+     "pose": "think"
+    },
+    {
+     "who": "refl",
+     "do": "show",
+     "at": "w6"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    },
+    {
+     "who": "refl",
+     "do": "wave",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "puddle",
+     "name": "puddle",
+     "pos": [
+      -1.5,
+      1.5,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "It climbed out, grinning.",
+   "set": "playground",
+   "place": {
+    "red": [
+     6,
+     1,
+     60
+    ],
+    "refl": [
+     -1.5,
+     1.5,
+     -80
+    ],
+    "mia": [
+     -9,
+     0,
+     -20
+    ],
+    "kai": [
+     -13,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "refl",
+     "do": "jump",
+     "at": 0.2,
+     "dx": 3,
+     "dy": 0,
+     "height": 1.2
+    },
+    {
+     "who": "refl",
+     "do": "turn",
+     "at": 1.2,
+     "yaw": 0
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "puddle",
+     "name": "puddle",
+     "pos": [
+      -1.5,
+      1.5,
+      0.1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "Everyone gasped.",
+   "set": "playground",
+   "place": {
+    "red": [
+     6,
+     1,
+     60
+    ],
+    "refl": [
+     1.5,
+     1.5,
+     0
+    ],
+    "mia": [
+     -12,
+     1,
+     -20
+    ],
+    "kai": [
+     -8,
+     -0.5,
+     20
+    ],
+    "zoe": [
+     -4,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": 0.1
+    },
+    {
+     "who": "kai",
+     "do": "shock",
+     "at": 0.15
+    },
+    {
+     "who": "zoe",
+     "do": "shock",
+     "at": 0.2
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0.1,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0.1,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0.1,
+     "face": "shock"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "kai",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": 0.9,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "It had my face. And a bigger smile.",
+   "set": "playground",
+   "place": {
+    "red": [
+     5.5,
+     1,
+     55
+    ],
+    "refl": [
+     0,
+     1.2,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "refl",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "hips"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "sad"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Mia pointed at it. \"Pick him!\"",
+   "set": "playground",
+   "place": {
+    "red": [
+     7,
+     1,
+     60
+    ],
+    "refl": [
+     1,
+     1.2,
+     -20
+    ],
+    "mia": [
+     -5,
+     1,
+     -60
+    ],
+    "ben": [
+     -9.5,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      1,
+      1.2
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": "w4",
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "That was pick one. By lunch, it had all my friends.",
+   "set": "cafeteria",
+   "place": {
+    "refl": [
+     0,
+     1.5,
+     0
+    ],
+    "mia": [
+     -4.2,
+     1.5,
+     -40
+    ],
+    "kai": [
+     4.2,
+     1.5,
+     40
+    ],
+    "nora": [
+     -8.5,
+     0.5,
+     -60
+    ],
+    "zoe": [
+     8.5,
+     0.5,
+     60
+    ],
+    "red": [
+     12.5,
+     0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "refl",
+     "do": "pose",
+     "at": "w10",
+     "pose": "both_arms_up"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "refl",
+     "size": "wide",
+     "height": "high",
+     "az": -35
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "They laughed at its jokes. They sat with it. Nobody saved me a seat.",
+   "set": "park",
+   "place": {
+    "refl": [
+     -6,
+     -1,
+     0
+    ],
+    "mia": [
+     -11,
+     -1.5,
+     0
+    ],
+    "kai": [
+     10,
+     -1,
+     0
+    ],
+    "zoe": [
+     -1,
+     -1.5,
+     0
+    ],
+    "red": [
+     4,
+     3,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "sit",
+     "at": "w6",
+     "on": "floor"
+    },
+    {
+     "who": "zoe",
+     "do": "sit",
+     "at": "w6",
+     "on": "floor"
+    },
+    {
+     "who": "refl",
+     "do": "sit",
+     "at": "w6",
+     "on": "bench2"
+    },
+    {
+     "who": "kai",
+     "do": "sit",
+     "at": "w6",
+     "on": "bench3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "sad"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w9",
+     "pose": "shrug"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": "refl",
+     "size": "wide",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Even the lunch lady waved at it.",
+   "set": "cafeteria",
+   "place": {
+    "lady": [
+     -3,
+     0.5,
+     -30
+    ],
+    "refl": [
+     3,
+     1.5,
+     30
+    ],
+    "red": [
+     9.5,
+     0,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lady",
+     "do": "wave",
+     "at": "w4"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "At home, Mom set one plate. For it. Pick two.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     6.5,
+     1.5,
+     40
+    ],
+    "refl": [
+     -1.5,
+     0.5,
+     0
+    ],
+    "red": [
+     -6.5,
+     2,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hold_forward"
+    },
+    {
+     "who": "refl",
+     "do": "sit",
+     "at": "w6",
+     "on": "chair3"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": "w6",
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w6",
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Our teacher always says a reflection only copies kids who pick others.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     3,
+     0.5,
+     25
+    ],
+    "red": [
+     -2.5,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "teacher",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      -2.5,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "But three first picks, and it stays forever.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     3,
+     0.5,
+     25
+    ],
+    "red": [
+     -2.5,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": "w1",
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "That night, it took my bed. I slept on the floor.",
+   "set": "bedroom",
+   "place": {
+    "refl": [
+     -4.5,
+     -1,
+     0
+    ],
+    "red": [
+     1.5,
+     2.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "refl",
+     "do": "sleep",
+     "at": "w5",
+     "on": "bed"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "red",
+     "do": "lie",
+     "at": "w7",
+     "x": 1.5,
+     "y": 2.5,
+     "z": 0,
+     "yaw": -90
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Nobody even noticed me. Not Mom. Not Dad.",
+   "set": "driveway",
+   "place": {
+    "red": [
+     0,
+     1,
+     0
+    ],
+    "mom": [
+     -6,
+     1,
+     -80
+    ],
+    "dad": [
+     6,
+     1,
+     80
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "at": "w5",
+     "to": [
+      -14,
+      1
+     ]
+    },
+    {
+     "who": "dad",
+     "do": "walk",
+     "at": "w7",
+     "to": [
+      14,
+      1
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Next morning, the captains reached for it again. Pick three.",
+   "set": "playground",
+   "place": {
+    "refl": [
+     0,
+     1.2,
+     0
+    ],
+    "ben": [
+     -6,
+     0.5,
+     -40
+    ],
+    "dex": [
+     6,
+     0.5,
+     40
+    ],
+    "red": [
+     10,
+     1,
+     80
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      1.2
+     ]
+    },
+    {
+     "who": "dex",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      1.2
+     ]
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "It smirked at me. Two picks down. One to go.",
+   "set": "playground",
+   "place": {
+    "refl": [
+     -1,
+     1.2,
+     -35
+    ],
+    "red": [
+     5.5,
+     1,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "refl",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      5.5,
+      1
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I begged Mia. I begged Kai. Nobody listened.",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     1,
+     0
+    ],
+    "mia": [
+     -4.5,
+     1,
+     -70
+    ],
+    "kai": [
+     4.5,
+     1,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -70
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "neutral"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "neutral"
+    },
+    {
+     "who": "mia",
+     "do": "turn",
+     "at": "w2+0.4",
+     "yaw": -130
+    },
+    {
+     "who": "kai",
+     "do": "turn",
+     "at": "w5+0.4",
+     "yaw": 130
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Then I remembered our teacher's rule. And I saw Theo, last in line, all alone.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -4,
+     1,
+     0
+    ],
+    "theo": [
+     10,
+     1,
+     30
+    ],
+    "mia": [
+     -8,
+     -1,
+     -30
+    ],
+    "kai": [
+     -13,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w2",
+     "pose": "think"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "neutral"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w9",
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "I ran over. \"I pick Theo first!\"",
+   "set": "playground",
+   "place": {
+    "red": [
+     -3,
+     2.5,
+     -90
+    ],
+    "theo": [
+     10,
+     -0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      5.5,
+      2.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w4",
+     "yaw": -60
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      10,
+      -0.5
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "The reflection froze. Its arms copied mine. Its legs copied mine.",
+   "set": "playground",
+   "place": {
+    "refl": [
+     -4,
+     1,
+     0
+    ],
+    "red": [
+     3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "refl",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "refl",
+     "do": "hop",
+     "at": "w8"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I dashed. I spun. I jumped. It had to match every move.",
+   "set": "playground",
+   "place": {
+    "red": [
+     2,
+     1,
+     -90
+    ],
+    "refl": [
+     -2,
+     1,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0,
+     "to": [
+      9,
+      1
+     ]
+    },
+    {
+     "who": "refl",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -9,
+      1
+     ]
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "at": "w5-0.4",
+     "yaw": 0
+    },
+    {
+     "who": "refl",
+     "do": "turn",
+     "at": "w5-0.4",
+     "yaw": 0
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "at": "w5",
+     "dx": 0,
+     "dy": 0,
+     "height": 2
+    },
+    {
+     "who": "refl",
+     "do": "jump",
+     "at": "w5",
+     "dx": 0,
+     "dy": 0,
+     "height": 2
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "It twitched and stumbled, but it couldn't stop copying.",
+   "set": "playground",
+   "place": {
+    "red": [
+     3,
+     1,
+     0
+    ],
+    "refl": [
+     -3,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "refl",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0.2,
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Splash. It dropped back into the puddle.",
+   "set": "playground",
+   "place": {
+    "red": [
+     5,
+     1,
+     60
+    ],
+    "refl": [
+     -1.5,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "refl",
+     "do": "vanish",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "puddle",
+     "name": "puddle",
+     "pos": [
+      -1.5,
+      1.5,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0.9,
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w3",
+     "on": "refl",
+     "size": "wide",
+     "height": "high",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "Theo grinned. Everyone cheered. Mia high-fived me.",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ],
+    "theo": [
+     -4,
+     1.5,
+     -40
+    ],
+    "mia": [
+     4,
+     1.5,
+     60
+    ],
+    "kai": [
+     -10,
+     -1,
+     -10
+    ],
+    "zoe": [
+     10,
+     -1,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "high_five",
+     "at": "w5",
+     "to": "red"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 50
+    }
+   ]
+  },
+  {
+   "text": "Then the captains turned to me. \"Your turn, Red.\"",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     1,
+     0
+    ],
+    "ben": [
+     -6,
+     0.5,
+     -50
+    ],
+    "dex": [
+     6,
+     0.5,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      1
+     ]
+    },
+    {
+     "who": "dex",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      1
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "I picked Theo first, then Nora, then everyone.",
+   "set": "playground",
+   "place": {
+    "red": [
+     0,
+     1,
+     0
+    ],
+    "theo": [
+     -6,
+     1,
+     -50
+    ],
+    "nora": [
+     6,
+     1,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -6,
+      1
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "jump",
+     "at": "w2+0.3",
+     "dx": 0,
+     "dy": 0,
+     "height": 1.5
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      6,
+      1
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "wave",
+     "at": "w5+0.3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w2",
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "Even the puddle waved back.",
+   "set": "playground",
+   "place": {
+    "red": [
+     4,
+     1.5,
+     65
+    ],
+    "refl": [
+     -1.5,
+     1.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "refl",
+     "do": "show",
+     "at": "w3"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": "w3",
+     "face": "happy"
+    },
+    {
+     "who": "refl",
+     "do": "wave",
+     "at": "w3"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "props": [
+    {
+     "prop": "puddle",
+     "name": "puddle",
+     "pos": [
+      -1.5,
+      1.5,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w2",
+     "on": "refl",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "In this town, I pick last first, and my reflection follows.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -3,
+     1.2,
+     0
+    ],
+    "refl": [
+     3,
+     1.2,
+     0
+    ],
+    "theo": [
+     -8,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "refl",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w9",
+     "side": "r"
+    },
+    {
+     "who": "refl",
+     "do": "wave",
+     "at": "w9",
+     "side": "l"
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "refl"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w7",
+     "on": [
+      "red",
+      "refl"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 5
+    }
+   ]
+  }
+ ]
+}
