@@ -1,0 +1,2733 @@
+{
+ "cast": {
+  "red": "red",
+  "mom": "mom",
+  "dad": "dad"
+ },
+ "cover": {
+  "text": "IGNORE MOM, DOORS APPEAR 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "mom",
+    "face": "worried",
+    "pose": "hands_on_face"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, ignoring Mom opens a door only you can see.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -20
+    ],
+    "mom": [
+     4.5,
+     1,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "xy": [
+      -3,
+      2
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "dx": -3,
+     "dy": 0,
+     "at": 0.2
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0.2
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6,
+      -1.2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       24,
+       -1.2,
+       0
+      ],
+      [
+       0.7,
+       6,
+       -1.2,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.2,
+     0.6
+    ],
+    [
+     "sparkle",
+     0.0,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.44,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Every night at dinner, Mom asks about my day.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "mom": [
+     4,
+     1,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "xy": [
+      -3,
+      2
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I just scroll my phone.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2,
+     1.5,
+     0
+    ],
+    "mom": [
+     4.5,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Pop! A glowing door appeared beside the table.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -10
+    ],
+    "mom": [
+     4.5,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "dx": -1,
+     "dy": 0,
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0,
+     "show": "w1"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "pop": "doors pop in with a sparkle and a boing"
+   },
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Mom asked again. I scrolled. Pop! Another door.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -10
+    ],
+    "mom": [
+     4.5,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "xy": [
+      -3,
+      2
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -9.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0,
+     "show": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "pop": "doors pop in with a sparkle and a boing"
+   },
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.28,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Nobody else could see them.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     2,
+     0
+    ],
+    "mom": [
+     4.5,
+     1,
+     40
+    ],
+    "dad": [
+     9,
+     1.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": -30,
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -9.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "A door only closes when you answer the call it came from.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     2,
+     0
+    ],
+    "mom": [
+     4.5,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      6.6,
+      -1.2
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "talk",
+     "at": "w9"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -9.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.25,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Pop! Pop! Pop! Doors filled the whole dining room.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     0,
+     2.2,
+     0
+    ],
+    "mom": [
+     5,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3",
+     "face": "scream"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -9.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0,
+     "show": "w0"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -5.6,
+      -1.4,
+      0
+     ],
+     "yaw": 0,
+     "show": "w1"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -2.2,
+      0
+     ],
+     "yaw": 0,
+     "show": "w2"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      2.2,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w1",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w2",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "pop": "doors pop in with a sparkle and a boing",
+    "room": "dining_room set is the room"
+   },
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.05,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Mom asked, \"Are you even listening?\"",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "mom": [
+     3,
+     1,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "xy": [
+      -3,
+      2
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -9.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -5.6,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      2.2,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I didn't look up. Pop! The biggest door yet, right behind her.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -4,
+     2,
+     -15
+    ],
+    "mom": [
+     3.5,
+     1,
+     160
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -9.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -5.6,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      2.2,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      1.2,
+      -3.2,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6,
+     "show": "w4"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ],
+    [
+     "boing",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "pop": "the big door pops in with a sparkle and a boing"
+   },
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.4,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Mom heard a creak. She opened it, and stepped through.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -4,
+     2,
+     -15
+    ],
+    "mom": [
+     3.2,
+     0.5,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      3.6,
+      -2.6
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "mom",
+     "do": "hide",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -9.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -5.6,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      2.2,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      1.2,
+      -3.2,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6,
+     "path": [
+      [
+       0,
+       1.2,
+       -3.2,
+       0
+      ],
+      [
+       "w5",
+       1.2,
+       -3.2,
+       0
+      ],
+      [
+       "w6",
+       1.2,
+       -3.2,
+       -100
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.18,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Slam! The door shut. Mom was gone.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -4,
+     2,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "dx": -1,
+     "dy": 0,
+     "at": "w1"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -9.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -5.6,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      2.2,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      1.2,
+      -3.2,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6,
+     "path": [
+      [
+       0,
+       1.2,
+       -3.2,
+       -100
+      ],
+      [
+       "w1",
+       1.2,
+       -3.2,
+       -100
+      ],
+      [
+       "w1+0.2",
+       1.2,
+       -3.2,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w1+0.2",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.1,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "I screamed for her. Dad just stared. \"Who are you talking to?\"",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -10
+    ],
+    "dad": [
+     5,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "sus",
+     "at": "w4"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -9.5,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -5.6,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      2.2,
+      -1.4,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.54,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "I ran upstairs to my bedroom. Doors covered every wall.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      1,
+      2
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -3.5,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      3.5,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "wall": "doors stand along the bedroom"
+   },
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.38,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "I opened one. A hallway of doors, stretching forever.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      -20
+     ],
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -24,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -30,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -36,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I sprinted down it, opening door after door. Empty. Empty. Empty.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     12,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -1,
+      -8
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -24,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -30,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -36,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "Then my phone buzzed. A hundred missed calls from Mom.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -24,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -30,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -36,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ],
+    [
+     "ding",
+     "w4",
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.29,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized: every door came from a question I ignored.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      -4,
+      3
+     ],
+     "at": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -4.8,
+      3,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.7,
+     "on": "prop:door",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "So I answered them all. \"School was fine, Mom!\" Click. A door closed.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w10"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -24,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -30,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -36,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w10",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.7,
+     "on": "prop:door",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"I'm sorry, Mom!\" Click. \"Yes, I ate!\" Click.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": "w5"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w3"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w7"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -24,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w7+0.3"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -30,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w7+0.5"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -36,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w7+0.7"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.6
+    ],
+    [
+     "thud",
+     "w7",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "ate": "the answer is spoken; she hears it"
+   },
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.28,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Only one door was left, glowing at the end of the hall.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      -30
+     ],
+     "at": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -30,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Mom's last question. \"Are you even listening?\"",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -12,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.09,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "\"Yes, Mom! I'm listening! I love you!\"",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "love",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -12,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.99,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "The door swung open, and Mom stepped out.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ],
+    "mom": [
+     -0.5,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hide",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "show",
+     "at": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "to": [
+      -1.5,
+      -4
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -12,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6,
+     "path": [
+      [
+       0,
+       -1.8,
+       -12,
+       0
+      ],
+      [
+       "w2",
+       -1.8,
+       -12,
+       0
+      ],
+      [
+       "w3",
+       -1.8,
+       -12,
+       -100
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w3",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She hugged me so hard my phone fell.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -1,
+     -3,
+     0
+    ],
+    "mom": [
+     -1,
+     -0.5,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0,
+     "until": "w3"
+    },
+    {
+     "who": "mom",
+     "do": "hug",
+     "to": "red",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "fell": "the phone is shown in hand; hug is the picture"
+   },
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The hallway melted away. We were back at the table.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2,
+     1.5,
+     0
+    ],
+    "mom": [
+     2.5,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.5
+    ]
+   ],
+   "not_shown": {
+    "hallway": "the hallway melts away into the dining room"
+   },
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.14,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Mom smiled. \"So, how was your day?\"",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "mom": [
+     3.5,
+     1,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "talk",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "I turned my phone face down. \"Let me tell you.\"",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2,
+     1.5,
+     0
+    ],
+    "mom": [
+     3.5,
+     1,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "phone",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w6"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "love",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "In this town, ignoring Mom opens a door. Answering her closes it.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2.5,
+     1.5,
+     -15
+    ],
+    "mom": [
+     3,
+     1,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -1.2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       6.6,
+       -1.2,
+       0
+      ],
+      [
+       "w5",
+       6.6,
+       -1.2,
+       0
+      ],
+      [
+       "w7",
+       6.6,
+       -1.2,
+       -100
+      ],
+      [
+       "w10",
+       6.6,
+       -1.2,
+       -100
+      ],
+      [
+       "w10+0.25",
+       6.6,
+       -1.2,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.5
+    ],
+    [
+     "thud",
+     "w10+0.25",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "mom",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.62,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  }
+ ]
+}
