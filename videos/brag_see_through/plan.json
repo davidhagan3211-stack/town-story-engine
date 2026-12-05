@@ -1,0 +1,2098 @@
+{
+ "cast": {
+  "red": "red",
+  "lily": "lily",
+  "teacher": "teacher",
+  "mia": "mia",
+  "ben": "ben",
+  "zoe": "zoe",
+  "jax": "jax",
+  "kai": "kai"
+ },
+ "cover": {
+  "text": "BRAGS MAKE YOU FADE 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "lily",
+    "face": "worried",
+    "pose": "hands_on_face"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, every brag makes you a little see-through.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -10,
+     0.5,
+     -90
+    ],
+    "ben": [
+     7,
+     1.5,
+     -30
+    ],
+    "mia": [
+     8,
+     -3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      2,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w4",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "I'm Red, and I brag about everything.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "mia": [
+     -6,
+     3.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w1",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I'm the fastest kid in school. Fade.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -9,
+     0.5,
+     -90
+    ],
+    "ben": [
+     5,
+     -3.0,
+     160
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      6,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "sus",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -30,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "I won every single game. Fade.",
+   "set": "park",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     0
+    ],
+    "kai": [
+     5,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2,
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "sad",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      1,
+      2,
+      0.1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w3",
+     "on": [
+      "red",
+      "kai"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "I have the coolest shoes in town. Fade.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "mia": [
+     5,
+     1.0,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "look",
+     "at": "w3"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sus",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w7",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "By lunch, you could see the lockers right through my belly.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     5,
+     3.5,
+     160
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "tray",
+     "at": 0,
+     "arm": "down"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      0.5
+     ],
+     "at": "w10"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Nobody noticed. They were too busy rolling their eyes.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     20
+    ],
+    "ben": [
+     3,
+     1.5,
+     -30
+    ],
+    "zoe": [
+     7,
+     1.5,
+     -40
+    ],
+    "mia": [
+     -8,
+     2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "sus",
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "sus",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sus",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "look",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "zoe",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Then in class, the teacher called my name. \"Red? Red?\"",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     3,
+     0.5,
+     -25
+    ],
+    "red": [
+     -3,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "look",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "She looked right at me. \"Absent,\" she wrote.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     2.5,
+     0.5,
+     -30
+    ],
+    "red": [
+     -3,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "nod",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I was standing right there!",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "teacher": [
+     6,
+     -2.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      0,
+      0.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "After school, my little sister Lily walked out the door.",
+   "set": "school_hall",
+   "place": {
+    "lily": [
+     -10,
+     0.5,
+     -90
+    ],
+    "red": [
+     5,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      -1,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "lily",
+      "red"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "\"Lily!\" She looked straight through me. Then she started to cry.",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     3,
+     0.5,
+     -25
+    ],
+    "red": [
+     -3,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "cry",
+     "at": "w10"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w10"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w2",
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w8",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "\"Where's my brother?\" I shouted, but my voice was thin as air.",
+   "set": "school_front",
+   "place": {
+    "lily": [
+     3,
+     0.5,
+     -25
+    ],
+    "red": [
+     -3,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Almost nothing was left of me.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "cover",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "vanish",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "That's when I remembered Grandpa's secret.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "A brag takes you away. But praising someone else gives you back, by exactly as much.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "think",
+     "at": 0,
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "love",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      6,
+      6
+     ],
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": -30
+    },
+    {
+     "at": "w13",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "So I ran into the hallway, jumped on a bench, and yelled.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -10,
+     0.5,
+     -90
+    ],
+    "ben": [
+     9,
+     -3.0,
+     -30
+    ],
+    "zoe": [
+     -7,
+     -3.0,
+     30
+    ],
+    "mia": [
+     11,
+     -6,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": "w11"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "dx": 0,
+     "dy": 0,
+     "height": 2,
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w11"
+    }
+   ],
+   "life": [
+    1,
+    2
+   ],
+   "not_shown": {
+    "bench": "no bench model in the hall; he leaps up on his toes"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 40,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "world_az": true
+    },
+    {
+     "at": "w11",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Mia is the best artist in town!",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "mia": [
+     3,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Ben is the fastest runner!",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "ben": [
+     3,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "grin",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w3",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Zoe is the smartest kid alive!",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "zoe": [
+     3,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "point",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w3",
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Jax made the whole school laugh!\"",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "jax": [
+     3,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "point",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -5
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Boing. Color flooded into my hands.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w0"
+    }
+   ],
+   "not_shown": {
+    "hands": "colour sparkle on his whole body"
+   },
+   "life": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w0",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w1",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    }
+   ]
+  },
+  {
+   "text": "My face. My shoes.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "love",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -5
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Every kid I praised smiled. I felt solid again, with every single word.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "mia": [
+     -6,
+     2.5,
+     15
+    ],
+    "ben": [
+     6,
+     2.5,
+     -15
+    ],
+    "zoe": [
+     -5,
+     -3,
+     20
+    ],
+    "jax": [
+     5.5,
+     -3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mia",
+      "red",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "Lily spotted me and ran.",
+   "set": "school_hall",
+   "place": {
+    "lily": [
+     -10,
+     0.5,
+     -90
+    ],
+    "red": [
+     4,
+     -2.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      0,
+      0.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "not_shown": {
+    "spotted": "means saw, not spots"
+   },
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "She hugged me so hard I almost faded again, from joy.",
+   "set": "school_hall",
+   "place": {
+    "lily": [
+     -3.5,
+     0.5,
+     -90
+    ],
+    "red": [
+     3,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "hug",
+     "to": "red",
+     "at": "w1"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -50
+    },
+    {
+     "at": "w6",
+     "on": [
+      "lily",
+      "red"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The teacher crossed out \"absent\" and wrote my name in big letters.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "homework",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    },
+    {
+     "who": "teacher",
+     "do": "nod",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Lily asked, \"Red, are you the fastest kid in school?\"",
+   "set": "school_hall",
+   "place": {
+    "lily": [
+     -3,
+     0.5,
+     25
+    ],
+    "red": [
+     3,
+     0.5,
+     -25
+    ],
+    "ben": [
+     8,
+     -3,
+     -120
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "point",
+     "xy": [
+      3,
+      0.5
+     ],
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "I smiled. \"No. Ben is.\"",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -1.5,
+     0.5,
+     15
+    ],
+    "ben": [
+     4.5,
+     0.5,
+     -30
+    ],
+    "lily": [
+     -7,
+     -2.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      4.5,
+      0.5
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w3",
+     "on": [
+      "red",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    }
+   ]
+  },
+  {
+   "text": "In this town, I stopped bragging. I brag about you.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     -10,
+     0.5,
+     -90
+    ],
+    "ben": [
+     7,
+     1.5,
+     -30
+    ],
+    "mia": [
+     8,
+     -3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      2,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "point",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 0,
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}
