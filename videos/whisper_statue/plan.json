@@ -1,0 +1,2402 @@
+{
+ "cast": {
+  "leo": "red",
+  "zoe": "zoe",
+  "lady": "lunchlady",
+  "kai": "kai",
+  "ben": "ben",
+  "nora": "nora",
+  "mia": "mia",
+  "theo": "theo",
+  "teacher": "teacher",
+  "principal": "principal"
+ },
+ "cover": {
+  "text": "WHISPER = FROZEN 😱",
+  "chars": [
+   {
+    "who": "leo",
+    "face": "terror",
+    "pose": "hands_on_face"
+   },
+   {
+    "who": "zoe",
+    "face": "shock",
+    "pose": "hands_on_head"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, whisper once and you freeze solid until someone shouts.",
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     -8,
+     -2.5,
+     -25
+    ],
+    "ben": [
+     3.5,
+     1.0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.2,
+      1.0
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w8",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Ben whispered his lunch order. Click. Frozen mid-sentence.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -3,
+     0.5,
+     -25
+    ],
+    "lady": [
+     4,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face",
+     "face": "blank",
+     "keep": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "lady"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "The lunch lady, a stern giant named Mrs. Grumble, rolled him out like a decoration.",
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -4,
+     0.5,
+     -25
+    ],
+    "lady": [
+     1,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": "w4",
+     "pose": "point"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "ben",
+      "lady"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w9",
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "I'm Leo, and I never whisper. Never.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Then my little sister Zoe tugged my sleeve.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2.4,
+     0.5,
+     -25
+    ],
+    "zoe": [
+     5,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      2.4,
+      0.5
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "turn",
+     "at": "w5",
+     "yaw": -40
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -5
+    }
+   ]
+  },
+  {
+   "text": "She whispered, I'm scared of the big test.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2.4,
+     0.5,
+     -25
+    ],
+    "zoe": [
+     2.4,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I whispered back, Don't be. Click.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2.4,
+     0.5,
+     -25
+    ],
+    "zoe": [
+     2.4,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": [
+      "leo",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I froze solid with my mouth open.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     -2.4,
+     0.5,
+     -25
+    ],
+    "zoe": [
+     2.4,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Mrs. Grumble rolled me out the door like a decoration.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     -3,
+     0.5,
+     -25
+    ],
+    "lady": [
+     2,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0,
+     "pose": "point"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "lady"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Then every whisper in school froze another kid.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -4,
+     0.5,
+     0
+    ],
+    "nora": [
+     -0.5,
+     0.5,
+     0
+    ],
+    "mia": [
+     5,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "kai",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Two kids whispering by the lockers. Click. Click.",
+   "set": "school_hall",
+   "place": {
+    "nora": [
+     -4,
+     0.5,
+     -25
+    ],
+    "mia": [
+     1.5,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_face",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_head",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w7",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w7",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "The teacher whispered to the principal. Click.",
+   "set": "school_hall",
+   "place": {
+    "teacher": [
+     -3,
+     0.5,
+     -25
+    ],
+    "principal": [
+     0.5,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": "w6",
+     "pose": "arms_crossed",
+     "face": "blank",
+     "keep": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "principal"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Soon the whole hallway was full of frozen kids.",
+   "set": "school_hall",
+   "place": {
+    "kai": [
+     -16,
+     1.5,
+     0
+    ],
+    "ben": [
+     -10.5,
+     1.5,
+     0
+    ],
+    "nora": [
+     -5,
+     1.5,
+     0
+    ],
+    "mia": [
+     0.5,
+     1.5,
+     0
+    ],
+    "theo": [
+     6,
+     1.5,
+     0
+    ],
+    "leo": [
+     11.5,
+     1.5,
+     0
+    ],
+    "principal": [
+     17,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "principal",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips",
+     "face": "blank",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "wide",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": [
+      "kai",
+      "ben",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Mrs. Grumble lined them up like bowling pins.",
+   "set": "school_hall",
+   "place": {
+    "lady": [
+     -10,
+     0.5,
+     0
+    ],
+    "kai": [
+     -4,
+     0.5,
+     0
+    ],
+    "ben": [
+     1.5,
+     0.5,
+     0
+    ],
+    "nora": [
+     7,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "lady",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -4,
+      0.5
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "blank",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "kai",
+      "ben",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Only Zoe could still move.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ],
+    "kai": [
+     -5,
+     0.5,
+     0
+    ],
+    "ben": [
+     5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": 0,
+     "turn": 40
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w3",
+     "turn": -40
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": [
+      "zoe",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "But Zoe is the shyest girl in school.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "keep": true
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "zoe",
+     "size": "medium",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Her voice is smaller than a mouse.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w4",
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "She tried to shout my name. Leo.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     -25
+    ],
+    "leo": [
+     7,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w5",
+     "pose": "cover"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": [
+      "zoe",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Nothing. She tried again, louder. Leo!",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     -25
+    ],
+    "leo": [
+     7,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w4",
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Still nothing. Her voice just squeaked.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     -25
+    ],
+    "leo": [
+     7,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "zoe",
+      "leo"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I couldn't move, but I could hear everything.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     -25
+    ],
+    "lady": [
+     6,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "teary",
+     "keep": true
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "That's when I remembered the second rule.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     -25
+    ],
+    "zoe": [
+     5,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "height": "high",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "A frozen kid wakes when someone shouts their name.",
+   "set": "school_hall",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     -25
+    ],
+    "zoe": [
+     5,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "worried",
+     "keep": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "And recess is the one place kids are allowed to shout.",
+   "set": "playground",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": 0,
+     "turn": 40
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w5",
+     "turn": -40
+    }
+   ],
+   "look": "day",
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "zoe",
+     "size": "wide",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Zoe ran to the playground.",
+   "set": "playground",
+   "place": {
+    "zoe": [
+     -6,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      1.0
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "look": "day",
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "She took the biggest breath of her life.",
+   "set": "playground",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "rest"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w4",
+     "pose": "both_arms_up"
+    }
+   ],
+   "look": "day",
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "She closed her eyes. Leo!",
+   "set": "playground",
+   "place": {
+    "zoe": [
+     -1,
+     0.5,
+     -25
+    ],
+    "leo": [
+     8.5,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sleep"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w3",
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w3",
+     "pose": "both_arms_up"
+    }
+   ],
+   "look": "day",
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w3",
+     "on": "zoe",
+     "size": "close",
+     "height": "ground",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "I woke up so fast I fell over.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -2,
+     0.5,
+     -25
+    ],
+    "zoe": [
+     9,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w6"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "look": "day",
+   "life": [
+    1,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Then Zoe shouted every name in school.",
+   "set": "playground",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ],
+    "kai": [
+     -14,
+     0.5,
+     0
+    ],
+    "ben": [
+     -7.5,
+     0.5,
+     -20
+    ],
+    "nora": [
+     7,
+     0.5,
+     20
+    ],
+    "mia": [
+     13.5,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "shock",
+     "keep": true
+    }
+   ],
+   "look": "day",
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "zoe",
+      "ben",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "One by one, the frozen kids woke up.",
+   "set": "playground",
+   "place": {
+    "kai": [
+     -8,
+     0.5,
+     0
+    ],
+    "ben": [
+     -4,
+     0.5,
+     -20
+    ],
+    "nora": [
+     4,
+     0.5,
+     20
+    ],
+    "mia": [
+     10,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_face",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "at": 0,
+     "pose": "hands_on_head",
+     "face": "shock",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w2",
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "look": "day",
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": [
+      "ben",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "Mrs. Grumble stared at us, speechless.",
+   "set": "cafeteria",
+   "place": {
+    "lady": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lady",
+     "do": "shock",
+     "at": 0
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w3",
+     "on": "lady",
+     "size": "medium",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Zoe shouted, Mrs. Grumble! and the whole school cheered.",
+   "set": "playground",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ],
+    "kai": [
+     -7,
+     0.5,
+     0
+    ],
+    "ben": [
+     7,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w7"
+    }
+   ],
+   "look": "day",
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": [
+      "kai",
+      "zoe",
+      "ben"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "I hugged her so hard she squeaked.",
+   "set": "playground",
+   "place": {
+    "leo": [
+     -3.5,
+     0.5,
+     -25
+    ],
+    "zoe": [
+     3.5,
+     0.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "leo",
+     "do": "hug",
+     "at": "w1",
+     "to": "zoe"
+    }
+   ],
+   "look": "day",
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": "leo",
+     "size": "medium",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "In this town, I never whisper. I shout.",
+   "set": "cafeteria",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     25
+    ],
+    "zoe": [
+     -5,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "at": "w6",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    }
+   ],
+   "life": [
+    1,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  }
+ ]
+}
