@@ -1,0 +1,2167 @@
+{
+ "cast": {
+  "red": "red",
+  "ben": "ben",
+  "dad": "dad",
+  "fogg": "fogg",
+  "gary": "gary",
+  "jax": "jax",
+  "kai": "kai",
+  "mayor": "mayor",
+  "mia": "mia",
+  "mom": "mom",
+  "nora": "nora",
+  "teacher": "teacher",
+  "theo": "theo",
+  "zoe": "zoe"
+ },
+ "cover": {
+  "text": "HUGS MAKE YOU HEAVY 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "terror",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "mayor",
+    "face": "evil",
+    "pose": "arms_crossed"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, every hug makes you heavier. Forever.",
+   "set": "park",
+   "place": {
+    "red": [
+     -9,
+     0.5,
+     -90
+    ],
+    "mom": [
+     3.2,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -0.2,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "mom",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 0.5,
+     "at": "w8",
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w8",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Hug your teacher? Thud. One inch down.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -1.6,
+     0.5,
+     25,
+     0.5
+    ],
+    "teacher": [
+     1.6,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "teacher",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 1.0,
+     "at": "w4",
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Hug your dad? Thud. Another inch.",
+   "set": "park",
+   "place": {
+    "red": [
+     -1.6,
+     0.5,
+     25,
+     1.0
+    ],
+    "dad": [
+     1.6,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "dad",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 1.5,
+     "at": "w4",
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "But there's a second rule. A hug given back splits the weight in half.",
+   "set": "park",
+   "place": {
+    "red": [
+     -1.6,
+     0.5,
+     25,
+     1.5
+    ],
+    "nora": [
+     1.6,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "nora",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 1.9,
+     "at": "w9",
+     "dur": 0.35
+    },
+    {
+     "who": "nora",
+     "do": "sink",
+     "to": 0.4,
+     "at": "w9",
+     "dur": 0.35
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "happy",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w9",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Me? I'm Red. I hug everyone to cheer them up.",
+   "set": "park",
+   "place": {
+    "red": [
+     -1.6,
+     0.5,
+     25,
+     1.9
+    ],
+    "ben": [
+     1.6,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "ben",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 2.2,
+     "at": "w8",
+     "dur": 0.35
+    }
+   ],
+   "life": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "A crying kid? Hug. A grumpy mailman? Hug.",
+   "set": "park",
+   "place": {
+    "zoe": [
+     -4.5,
+     0.5,
+     25
+    ],
+    "red": [
+     -1.4,
+     0.5,
+     -25,
+     1.9
+    ],
+    "fogg": [
+     6.4,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "zoe",
+     "at": "w1",
+     "until": "w3"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 2.3,
+     "at": "w2",
+     "dur": 0.35
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 90,
+     "at": "w4"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      4.8,
+      0.5
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "fogg",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 2.7,
+     "at": "w7",
+     "dur": 0.35,
+     "slam": true
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "fogg",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Nobody hugged me back. Every hug, I sank deeper.",
+   "set": "park",
+   "place": {
+    "red": [
+     -1.6,
+     0.5,
+     25,
+     2.7
+    ],
+    "theo": [
+     1.6,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "theo",
+     "at": "w0",
+     "until": "w3"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 3.2,
+     "at": "w5",
+     "dur": 0.35
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 3.6,
+     "at": "w8",
+     "dur": 0.35
+    },
+    {
+     "who": "theo",
+     "do": "walk",
+     "to": [
+      14,
+      0.5
+     ],
+     "at": "w1"
+    }
+   ],
+   "life": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Soon I was knee-deep in the park, and I couldn't move.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    1,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Kids pointed and laughed.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "mia": [
+     -5,
+     0.5,
+     60
+    ],
+    "kai": [
+     5,
+     0.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "xy": [
+      0,
+      0.5
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "point",
+     "xy": [
+      0,
+      0.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 15,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "My grandpa Gary sat on his bench, waving at me.",
+   "set": "park",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     20,
+     3.6
+    ],
+    "gary": [
+     10,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "sit",
+     "on": "bench3",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "wave",
+     "at": "w5"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then the mayor stomped over. He has never hugged anyone.",
+   "set": "park",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     20,
+     3.6
+    ],
+    "mayor": [
+     7,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "walk",
+     "to": [
+      7,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "not_shown": {
+    "hugged": "he has never hugged anyone"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "He grinned. \"Hugs make people weak. Stay stuck, Red.\"",
+   "set": "park",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     0,
+     3.6
+    ],
+    "mayor": [
+     2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "He whispered to Grandpa. Gary wandered into the giant hedge maze.",
+   "set": "maze_gate",
+   "place": {
+    "mayor": [
+     2.5,
+     0,
+     -25
+    ],
+    "gary": [
+     -2.5,
+     0,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "point",
+     "xy": [
+      0,
+      -30
+     ],
+     "at": "w4"
+    },
+    {
+     "who": "gary",
+     "do": "walk",
+     "to": [
+      -2,
+      -20
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mayor",
+      "gary"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The hedges swallowed him whole. He yelled for help.",
+   "set": "maze_hall",
+   "place": {
+    "gary": [
+     0,
+     -8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4"
+    },
+    {
+     "who": "gary",
+     "do": "turn",
+     "yaw": -60,
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "wide",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I pulled. Nora pulled. Jax pulled. Even Mom pulled. Nothing. I was too heavy.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "nora": [
+     -4,
+     0.5,
+     60
+    ],
+    "jax": [
+     4,
+     0.5,
+     -60
+    ],
+    "mom": [
+     0.5,
+     4,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w3",
+     "keep": true
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w5",
+     "keep": true
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "worried",
+     "at": "w5"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w8",
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "worried",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": "w11"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized: I was taking every hug alone.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "nora": [
+     -9,
+     0.5,
+     25
+    ],
+    "jax": [
+     -5.8,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hug",
+     "to": "jax",
+     "at": "w5",
+     "until": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sus",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": 25,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "A hug given back splits the weight. So a big group hug weighs nothing.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "nora": [
+     -9,
+     0.5,
+     25
+    ],
+    "jax": [
+     -5.8,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hug",
+     "to": "jax",
+     "at": "w0",
+     "until": "w9"
+    },
+    {
+     "who": "nora",
+     "do": "sink",
+     "to": 0.3,
+     "at": "w2",
+     "dur": 0.35
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 0.3,
+     "at": "w2",
+     "dur": 0.35
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "nora",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "nora",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Group hug!\" I yelled.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "nora": [
+     -9,
+     0.5,
+     25
+    ],
+    "jax": [
+     -5.8,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "hug",
+     "to": "jax",
+     "at": "w1"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The whole town ran in. Thud, thud, thud. Everyone sank an inch.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "nora": [
+     -11,
+     0.5,
+     -90
+    ],
+    "jax": [
+     11,
+     0.5,
+     90
+    ],
+    "mia": [
+     -14,
+     -4.6,
+     -90
+    ],
+    "kai": [
+     14,
+     -4.6,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "run",
+     "to": [
+      -3.4,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "run",
+     "to": [
+      3.4,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      -2.0,
+      -4.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      2.0,
+      -4.6
+     ],
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "hug",
+     "to": "red",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "hug",
+     "to": "red",
+     "at": "w4"
+    },
+    {
+     "who": "nora",
+     "do": "sink",
+     "to": 0.5,
+     "at": "w6",
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "jax",
+     "do": "sink",
+     "to": 0.5,
+     "at": "w7",
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "And I rose, light as a feather. Pop!",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0,
+     3.6
+    ],
+    "nora": [
+     -3.4,
+     0.5,
+     90,
+     0.5
+    ],
+    "jax": [
+     3.4,
+     0.5,
+     -90,
+     0.5
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hug",
+     "to": "red",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "jax",
+     "do": "hug",
+     "to": "red",
+     "at": 0,
+     "until": "w5"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 1.5,
+     "at": "w1",
+     "dur": 0.8
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 0.7,
+     "at": "w3",
+     "dur": 0.6
+    },
+    {
+     "who": "red",
+     "do": "pop",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w1",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I sprinted into the maze, left, right, left.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -3,
+     -24,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      3,
+      6
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 20,
+     "world_az": true,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "world_az": true,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Gary sat at a dead end, crying. I hugged him. Thud. One inch.",
+   "set": "maze_hall",
+   "place": {
+    "gary": [
+     3.3,
+     -20,
+     -25
+    ],
+    "red": [
+     -3.2,
+     -20,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "sit",
+     "on": "floor",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "stand",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      0.1,
+      -20
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "gary",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 0.3,
+     "at": "w9",
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "joy",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "gary",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": [
+      "red",
+      "gary"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then the mayor blocked the only way out, and laughed.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -6,
+     -8,
+     25
+    ],
+    "gary": [
+     6,
+     -8,
+     -25
+    ],
+    "mayor": [
+     0,
+     -18,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mayor",
+     "do": "turn",
+     "yaw": 0,
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "grin",
+     "at": "w6"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3",
+     "keep": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "gary",
+      "mayor"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "So we hugged him too. Thud. He sank up to his hat. And smiled.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -1.6,
+     -10,
+     25
+    ],
+    "gary": [
+     6,
+     -12,
+     -20
+    ],
+    "mayor": [
+     1.6,
+     -10,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "mayor",
+     "at": "w3",
+     "until": "w9"
+    },
+    {
+     "who": "mayor",
+     "do": "sink",
+     "to": 3.5,
+     "at": "w5",
+     "dur": 0.35,
+     "slam": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "joy",
+     "at": "w10"
+    },
+    {
+     "who": "gary",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "mayor"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "medium",
+     "height": "high",
+     "az": 20,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": "mayor",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Back at the park, Grandpa waved from his bench, and everybody hugged everybody.",
+   "set": "park",
+   "place": {
+    "red": [
+     -4.8,
+     0.5,
+     25
+    ],
+    "nora": [
+     -1.6,
+     0.5,
+     -25
+    ],
+    "jax": [
+     4.4,
+     0.5,
+     25
+    ],
+    "mia": [
+     7.6,
+     0.5,
+     -25
+    ],
+    "gary": [
+     14,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "gary",
+     "do": "sit",
+     "on": "bench3",
+     "at": 0
+    },
+    {
+     "who": "gary",
+     "do": "wave",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "nora",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "hug",
+     "to": "mia",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 0.4,
+     "at": "w6",
+     "dur": 0.35,
+     "slam": true
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "gary",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w10",
+     "on": [
+      "jax",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "In this town, every hug makes you heavier. So we all hug.",
+   "set": "park",
+   "place": {
+    "red": [
+     -1.6,
+     0.5,
+     25,
+     0.4
+    ],
+    "nora": [
+     1.6,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hug",
+     "to": "nora",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "love",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "to": 0.9,
+     "at": "w10",
+     "dur": 0.35,
+     "slam": true
+    }
+   ],
+   "life": [
+    0,
+    2
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  }
+ ]
+}
