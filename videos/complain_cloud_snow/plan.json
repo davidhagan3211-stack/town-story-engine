@@ -1,0 +1,2133 @@
+{
+ "cast": {
+  "red": "red",
+  "redelf": "pip",
+  "kai": "kai",
+  "kaielf": "pip",
+  "head": "holly",
+  "lily": "lily",
+  "lilyelf": "holly",
+  "santa": "santa",
+  "pipelf": "pip",
+  "pip": "ben",
+  "elfb": "holly",
+  "zoe": "zoe",
+  "elfc": "pip",
+  "ben": "ben",
+  "elfd": "holly",
+  "ivy": "ivy",
+  "headkid": "zoe"
+ },
+ "cover": {
+  "text": "COMPLAIN = ELF 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "head",
+    "face": "evil",
+    "pose": "arms_crossed"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, complaining at Santa's workshop turns you into an elf.",
+   "set": "north_pole",
+   "place": {
+    "kai": [
+     -13,
+     1.5,
+     -80
+    ],
+    "kaielf": [
+     0,
+     1.5,
+     0
+    ],
+    "head": [
+     9,
+     0,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "run",
+     "to": [
+      0,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "kaielf",
+     "do": "show",
+     "at": "w7"
+    },
+    {
+     "who": "kai",
+     "do": "vanish",
+     "at": "w7"
+    },
+    {
+     "who": "kaielf",
+     "do": "face",
+     "face": "shock",
+     "at": "w7+0.2"
+    },
+    {
+     "who": "head",
+     "do": "face",
+     "face": "smug",
+     "at": "w7"
+    },
+    {
+     "who": "kaielf",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w8"
+    },
+    {
+     "do": "sfx",
+     "name": "boing",
+     "at": "w7",
+     "gain": 0.7
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "wide",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w7+0.1",
+     "on": "kaielf",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w10",
+     "on": [
+      "kaielf",
+      "head"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I'm Red, and I complain about everything.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": 20,
+     "at": "w4"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": -30
+    }
+   ]
+  },
+  {
+   "text": "\"Brr, it's freezing!\" Boing. My ears went pointy.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ],
+    "redelf": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "cover",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "redelf",
+     "do": "show",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "vanish",
+     "at": "w4"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "shock",
+     "at": "w4+0.2"
+    },
+    {
+     "do": "sfx",
+     "name": "boing",
+     "at": "w4",
+     "gain": 0.7
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "redelf",
+     "size": "close",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "\"These shoes are ugly!\" Poof. Even my shoes turned green.",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "redelf",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "redelf",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "redelf",
+     "size": "wide",
+     "height": "ground",
+     "az": -25
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w4",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "The head elf grinned. \"Perfect. We need more toy-makers.\"",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     -5,
+     1.5,
+     35
+    ],
+    "head": [
+     4,
+     1,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "head",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "head",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "head",
+      "redelf"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "The more I whined, the more I hammered toys.",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "redelf",
+     "do": "loop",
+     "kind": "swat",
+     "at": 0,
+     "until": 8
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "redelf",
+     "size": "medium",
+     "height": "chest",
+     "az": 30
+    },
+    {
+     "at": "w4",
+     "on": "redelf",
+     "size": "medium",
+     "height": "high",
+     "az": -40
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -9,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#d83a3a"
+    },
+    {
+     "pos": [
+      -6.1,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#2f9e44"
+    },
+    {
+     "pos": [
+      8,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#d83a3a"
+    },
+    {
+     "pos": [
+      10.9,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#2f9e44"
+    }
+   ]
+  },
+  {
+   "text": "She pointed at a mountain of boxes. \"Finish by Christmas Eve, or you stay forever!\"",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     -4,
+     1.5,
+     30
+    ],
+    "head": [
+     5,
+     1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "head",
+     "do": "point",
+     "xy": [
+      -9,
+      -4
+     ],
+     "at": "w1"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "terror",
+     "at": "w8"
+    },
+    {
+     "who": "redelf",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w13"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "head",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w6",
+     "on": "redelf",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w12",
+     "on": [
+      "head",
+      "redelf"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -12,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#d83a3a"
+    },
+    {
+     "pos": [
+      -9.1,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#2f9e44"
+    },
+    {
+     "pos": [
+      -9,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#d83a3a"
+    },
+    {
+     "pos": [
+      -6.1,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#2f9e44"
+    },
+    {
+     "pos": [
+      -14,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#d83a3a"
+    },
+    {
+     "pos": [
+      -11.1,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#2f9e44"
+    }
+   ]
+  },
+  {
+   "text": "Then my little sister Lily came looking for me.",
+   "set": "north_pole",
+   "place": {
+    "lily": [
+     -14,
+     1.5,
+     -80
+    ],
+    "redelf": [
+     6,
+     -2,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      -4,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "redelf",
+     "do": "loop",
+     "kind": "swat",
+     "at": 0,
+     "until": 6
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "lily",
+      "redelf"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "She stared right at me. \"Red? Where are you?\"",
+   "set": "north_pole",
+   "place": {
+    "lily": [
+     -3,
+     1.5,
+     -30
+    ],
+    "redelf": [
+     3,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "turn": -20,
+     "at": "w5"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "redelf",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "redelf",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Then Lily shivered. \"This place is boring!\" Poof. Pointy ears.",
+   "set": "north_pole",
+   "place": {
+    "lily": [
+     0,
+     1.5,
+     0
+    ],
+    "lilyelf": [
+     0,
+     1.5,
+     0
+    ],
+    "redelf": [
+     6,
+     1.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "cover",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    },
+    {
+     "who": "lilyelf",
+     "do": "show",
+     "at": "w7"
+    },
+    {
+     "who": "lily",
+     "do": "vanish",
+     "at": "w7"
+    },
+    {
+     "who": "lilyelf",
+     "do": "face",
+     "face": "shock",
+     "at": "w7+0.2"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "do": "sfx",
+     "name": "boing",
+     "at": "w7",
+     "gain": 0.7
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w7",
+     "on": "lilyelf",
+     "size": "close",
+     "height": "high",
+     "az": -15
+    }
+   ]
+  },
+  {
+   "text": "Santa tiptoed over and whispered.",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     -3,
+     -1.5,
+     30
+    ],
+    "lilyelf": [
+     -6.5,
+     -1.5,
+     40
+    ],
+    "santa": [
+     12,
+     2.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "lilyelf",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "santa",
+     "do": "walk",
+     "to": [
+      3,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "redelf",
+      "lilyelf"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "santa",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "\"Only one thing reverses it, Red. A thank-you.\"",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     -2,
+     1.5,
+     25
+    ],
+    "santa": [
+     3,
+     1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "santa",
+     "do": "nod",
+     "at": "w6"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    },
+    {
+     "do": "sfx",
+     "name": "ui_confirm",
+     "at": "w7",
+     "gain": 0.5
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "santa",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w5",
+     "on": "redelf",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "The head elf stomped over. \"Back to work!\"",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     -4,
+     -1.5,
+     35
+    ],
+    "head": [
+     2,
+     2.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "head",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "head",
+     "do": "point",
+     "xy": [
+      -12,
+      -4
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "terror",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "head",
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": [
+      "head",
+      "redelf"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "I hammered for hours. The elves never smiled.",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     -3,
+     1.5,
+     20
+    ],
+    "pipelf": [
+     3,
+     1.5,
+     -20
+    ],
+    "elfb": [
+     8,
+     1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "redelf",
+     "do": "loop",
+     "kind": "swat",
+     "at": 0,
+     "until": 4
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "pipelf",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "elfb",
+     "do": "face",
+     "face": "neutral",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "redelf",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": [
+      "pipelf",
+      "elfb"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "redelf",
+      "pipelf",
+      "elfb"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -12,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#d83a3a"
+    },
+    {
+     "pos": [
+      -9.1,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#2f9e44"
+    }
+   ]
+  },
+  {
+   "text": "That's when I realized: nobody ever thanks the elves.",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     0,
+     1.5,
+     0
+    ],
+    "pipelf": [
+     -7,
+     2,
+     40
+    ],
+    "elfb": [
+     7,
+     2,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "redelf",
+     "do": "pose",
+     "pose": "think",
+     "at": "w3"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "love",
+     "at": "w6"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "redelf",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w6",
+     "on": "redelf",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ]
+  },
+  {
+   "text": "So I grabbed a present and held it up.",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "redelf",
+     "do": "hold",
+     "item": "pizza_box",
+     "at": "w3",
+     "until": "w8"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "grin",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "redelf",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "redelf",
+     "size": "medium",
+     "height": "high",
+     "az": -20
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -9,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#d83a3a"
+    },
+    {
+     "pos": [
+      -6.1,
+      -4.2,
+      0
+     ],
+     "size": [
+      2.6,
+      2.6,
+      2.6
+     ],
+     "color": "#2f9e44"
+    }
+   ]
+  },
+  {
+   "text": "\"Thank you for making this one, Pip!\" Ding. Pip was a kid again.",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     -3,
+     1.5,
+     30
+    ],
+    "pipelf": [
+     3,
+     1.5,
+     -30
+    ],
+    "pip": [
+     3,
+     1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "redelf",
+     "do": "hold",
+     "item": "pizza_box",
+     "at": 0,
+     "until": "w9"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "pip",
+     "do": "show",
+     "at": "w7"
+    },
+    {
+     "who": "pipelf",
+     "do": "vanish",
+     "at": "w7"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "face": "joy",
+     "at": "w7+0.2"
+    },
+    {
+     "do": "sfx",
+     "name": "ding",
+     "at": "w7",
+     "gain": 0.7
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "redelf",
+      "pipelf"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "pip",
+     "size": "close",
+     "height": "high",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "\"Thank you!\" Ding. Another kid.",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     -3,
+     1.5,
+     30
+    ],
+    "elfb": [
+     3,
+     1.5,
+     0
+    ],
+    "zoe": [
+     3,
+     1.5,
+     0
+    ],
+    "pip": [
+     8,
+     2,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "zoe",
+     "do": "show",
+     "at": "w2"
+    },
+    {
+     "who": "elfb",
+     "do": "vanish",
+     "at": "w2"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "joy",
+     "at": "w2+0.2"
+    },
+    {
+     "do": "sfx",
+     "name": "ding",
+     "at": "w2",
+     "gain": 0.7
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "redelf",
+      "elfb"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "zoe",
+     "size": "close",
+     "height": "high",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "\"Thank you! Thank you! Thank you!\" I ran down the whole row.",
+   "set": "north_pole",
+   "place": {
+    "redelf": [
+     -14,
+     -1,
+     -45
+    ],
+    "lilyelf": [
+     -6,
+     4.5,
+     0
+    ],
+    "lily": [
+     -6,
+     4.5,
+     0
+    ],
+    "elfc": [
+     2,
+     4.5,
+     0
+    ],
+    "ben": [
+     2,
+     4.5,
+     0
+    ],
+    "elfd": [
+     10,
+     4.5,
+     0
+    ],
+    "ivy": [
+     10,
+     4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "redelf",
+     "do": "run",
+     "to": [
+      14,
+      -1
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "redelf",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "show",
+     "at": "w2"
+    },
+    {
+     "who": "lilyelf",
+     "do": "vanish",
+     "at": "w2"
+    },
+    {
+     "who": "ben",
+     "do": "show",
+     "at": "w4"
+    },
+    {
+     "who": "elfc",
+     "do": "vanish",
+     "at": "w4"
+    },
+    {
+     "who": "ivy",
+     "do": "show",
+     "at": "w6+0.4"
+    },
+    {
+     "who": "elfd",
+     "do": "vanish",
+     "at": "w6+0.4"
+    },
+    {
+     "do": "sfx",
+     "name": "ding",
+     "at": "w2",
+     "gain": 0.6
+    },
+    {
+     "do": "sfx",
+     "name": "ding",
+     "at": "w4",
+     "gain": 0.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "redelf",
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "lily",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -10
+    },
+    {
+     "at": "w6",
+     "on": "redelf",
+     "size": "wide",
+     "height": "ground",
+     "az": -30,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Soon the workshop filled with kids. Lily thanked me back, and my ears shrank.",
+   "set": "north_pole",
+   "place": {
+    "lily": [
+     -3,
+     1.5,
+     30
+    ],
+    "redelf": [
+     3,
+     1.5,
+     -30
+    ],
+    "red": [
+     3,
+     1.5,
+     -30
+    ],
+    "ben": [
+     -9,
+     2,
+     0
+    ],
+    "zoe": [
+     9,
+     2,
+     0
+    ],
+    "pip": [
+     -14,
+     2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "show",
+     "at": "w12"
+    },
+    {
+     "who": "redelf",
+     "do": "vanish",
+     "at": "w12"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w12+0.2"
+    },
+    {
+     "do": "sfx",
+     "name": "ding",
+     "at": "w12",
+     "gain": 0.7
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "redelf"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "ben",
+      "zoe",
+      "pip"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w12",
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Only the head elf was left.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     -3,
+     1.5,
+     30
+    ],
+    "lily": [
+     -7,
+     1.5,
+     30
+    ],
+    "head": [
+     4,
+     1.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "head",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": "w3"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "head",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "lily",
+      "head"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "\"Thank you for keeping us warm,\" I said.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     -3,
+     1.5,
+     30
+    ],
+    "head": [
+     3,
+     1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w1"
+    },
+    {
+     "who": "head",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "head",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ]
+  },
+  {
+   "text": "Her face went soft. Ding. Her ears shrank, and she smiled.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     -6,
+     1.5,
+     30
+    ],
+    "head": [
+     2,
+     1.5,
+     -20
+    ],
+    "headkid": [
+     2,
+     1.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "head",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "headkid",
+     "do": "show",
+     "at": "w4"
+    },
+    {
+     "who": "head",
+     "do": "vanish",
+     "at": "w4"
+    },
+    {
+     "who": "headkid",
+     "do": "face",
+     "face": "joy",
+     "at": "w4+0.2"
+    },
+    {
+     "do": "sfx",
+     "name": "ding",
+     "at": "w4",
+     "gain": 0.7
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "head",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w4",
+     "on": "headkid",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Santa laughed. \"Merry Christmas. Go on.\"",
+   "set": "north_pole",
+   "place": {
+    "santa": [
+     3,
+     1.5,
+     -20
+    ],
+    "red": [
+     -4,
+     1.5,
+     25
+    ],
+    "lily": [
+     -8,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "santa",
+     "do": "wave",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "santa",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "lily",
+      "santa"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "We walked out, side by side.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     -4,
+     1.5,
+     -60
+    ],
+    "lily": [
+     -8,
+     1.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      14,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "walk",
+     "to": [
+      10,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 30,
+     "follow": true
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": -40,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "In this town, I never complain. I say thank you, and I go home.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ],
+    "lily": [
+     -4,
+     1.5,
+     15
+    ],
+    "santa": [
+     6,
+     1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w10"
+    },
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w11"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": 0
+    },
+    {
+     "who": "santa",
+     "do": "wave",
+     "at": "w12"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w10",
+     "on": [
+      "red",
+      "lily",
+      "santa"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "not_shown": {
+    "home": "the line ends back at the workshop where it started"
+   }
+  }
+ ]
+}
