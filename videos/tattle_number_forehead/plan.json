@@ -1,0 +1,2254 @@
+{
+ "cast": {
+  "red": "red",
+  "jax": "jax",
+  "mom": "mom",
+  "dad": "dad",
+  "teacher": "teacher",
+  "zoe": "zoe",
+  "ben": "ben",
+  "kai": "kai",
+  "lady": "lunchlady"
+ },
+ "beats": [
+  {
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     1,
+     0,
+     0
+    ],
+    "ben": [
+     -12,
+     -3.5,
+     -90
+    ],
+    "lady": [
+     7,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "run",
+     "at": 0,
+     "to": [
+      11,
+      -3.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -4,
+      -3.5
+     ]
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "zoe",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.4
+    }
+   ],
+   "life": [
+    2,
+    2
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w2",
+     "on": "zoe",
+     "size": "wide",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w6",
+     "on": "zoe",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    }
+   ],
+   "text": "In this town, every tattle adds a number to your forehead."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     -2.2,
+     0.5,
+     25
+    ],
+    "ben": [
+     2.5,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      2.5,
+      0.5
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w0",
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w4"
+    }
+   ],
+   "signs": [
+    {
+     "text": "+1",
+     "over": "zoe",
+     "show": "w4",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "zoe",
+      "ben"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "text": "Tell on a kid? Boing. Plus one."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     0,
+     0.5,
+     0
+    ],
+    "lady": [
+     5,
+     0.5,
+     -30
+    ],
+    "kai": [
+     -5,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "zoe",
+     "do": "wave",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "6",
+     "over": "zoe",
+     "show": "w8",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w5",
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "text": "Zoe tattles all day long. Her number is six."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "kai": [
+     0,
+     0.5,
+     0
+    ],
+    "zoe": [
+     -5,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "vanish",
+     "at": "w5"
+    }
+   ],
+   "signs": [
+    {
+     "text": "10",
+     "over": "kai",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w5"
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "kai",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "text": "Hit ten, and you vanish. Poof. Forever."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "ben": [
+     -1.5,
+     0.5,
+     20
+    ],
+    "zoe": [
+     -6,
+     0.5,
+     35
+    ],
+    "lady": [
+     5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w6",
+     "pose": "hands_on_face",
+     "face": "sad"
+    }
+   ],
+   "signs": [
+    {
+     "text": "-1",
+     "over": "ben",
+     "show": "w3",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w3",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": [
+      "ben",
+      "lady"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "text": "Only one thing lowers a number. Taking the blame for someone else's mess."
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     -3,
+     0.5,
+     20
+    ],
+    "ben": [
+     3,
+     0.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w0",
+     "pose": "shrug",
+     "face": "smug"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w4",
+     "pose": "shrug",
+     "face": "worried"
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "ben",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "text": "Nobody ever does that. Why take the blame, when you can just tell?"
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "mom": [
+     3,
+     0.5,
+     -25
+    ],
+    "jax": [
+     0,
+     -3.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      -3.5
+     ],
+     "face": "angry"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w10",
+     "face": "angry"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w13",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "1",
+     "over": "red",
+     "show": "w13",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w12",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": [
+      "red",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w12",
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": 15
+    }
+   ],
+   "text": "I'm Red. My brother Jax wrecked my room, so I told Mom. Boing. One."
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "dad": [
+     3,
+     0.5,
+     -25
+    ],
+    "jax": [
+     -8,
+     -1.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w6",
+     "face": "angry"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "2",
+     "over": "red",
+     "show": "w9",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w8",
+     0.7
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w1",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "dad"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": -15
+    }
+   ],
+   "text": "He hid my shoes, so I told Dad. Boing. Two."
+  },
+  {
+   "set": "school_front",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "teacher": [
+     3,
+     0.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "at": "w8",
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "3",
+     "over": "red",
+     "show": "w10",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w9",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "at": "w6",
+     "on": [
+      "red",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": 20
+    }
+   ],
+   "text": "He ruined my project, so I told the teacher. Boing. Three."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "face": "scream"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "red",
+     "show": "w8",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w8",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": -10
+    }
+   ],
+   "text": "I couldn't stop. By dinner, I wore a nine."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -3.2,
+     1.5,
+     25
+    ],
+    "jax": [
+     3,
+     1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "red",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "text": "Jax grinned. \"One more tattle, little brother, and you're gone.\""
+  },
+  {
+   "set": "driveway",
+   "place": {
+    "red": [
+     -2.5,
+     0.5,
+     25
+    ],
+    "jax": [
+     2.5,
+     -1,
+     -25
+    ],
+    "mom": [
+     8,
+     -3,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -2.5,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w18",
+     "pose": "cover",
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "red",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "at": "w8",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w18",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "text": "He poked me. He stole my backpack. He tripped me twice, right in front of Mom. I stayed silent."
+  },
+  {
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hands_on_head",
+     "face": "terror"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "red",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "text": "Every single day, I was one tattle away from vanishing forever."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     -2.5,
+     1.5,
+     10
+    ],
+    "red": [
+     4.5,
+     1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "face": "evil"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "plates",
+     "pos": [
+      -0.5,
+      0,
+      0.1
+     ],
+     "yaw": 0,
+     "show": "w2"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "red",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "sfx": [
+    [
+     "plate",
+     "w2",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": [
+      "jax",
+      "prop:plates"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "text": "Then Jax smashed Mom's plates at the table. Crash!"
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -13,
+     1.5,
+     -90
+    ],
+    "jax": [
+     0,
+     1.5,
+     0
+    ],
+    "red": [
+     5,
+     1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -5,
+      1.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "plates",
+     "pos": [
+      -2.5,
+      0,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "red",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": -25,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "mom",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "text": "Mom ran in. \"Who did this?\""
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     -3,
+     1.5,
+     25
+    ],
+    "red": [
+     3.2,
+     1.5,
+     -25
+    ],
+    "mom": [
+     -9,
+     1.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      3.2,
+      1.5
+     ],
+     "face": "evil"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "red",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    },
+    {
+     "text": "9",
+     "over": "jax",
+     "show": "w7",
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w7",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "jax",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "jax",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w7",
+     "on": "jax",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    }
+   ],
+   "text": "Jax pointed at me. \"Red did it!\" Boing. Jax's number hit nine."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     -1.5,
+     1.5,
+     15
+    ],
+    "red": [
+     4.5,
+     1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "jax",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    },
+    {
+     "text": "9",
+     "over": "red",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w7",
+     "on": [
+      "jax",
+      "red"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -10
+    }
+   ],
+   "text": "Now my brother was one tattle from vanishing too."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "think",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "red",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "text": "That's when I remembered the second rule."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -1,
+     1.5,
+     15
+    ],
+    "mom": [
+     -8.5,
+     1.5,
+     60
+    ],
+    "jax": [
+     5.5,
+     1.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "neutral"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w7",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "9",
+     "over": "red",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w9"
+    },
+    {
+     "text": "8",
+     "over": "red",
+     "show": "w9",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w8",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w8",
+     "on": [
+      "red",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "text": "I took a deep breath. \"It was me.\" Boing. Eight."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -1,
+     1.5,
+     15
+    ],
+    "mom": [
+     -8.5,
+     1.5,
+     60
+    ],
+    "dad": [
+     8.5,
+     1.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": "w7",
+     "face": "sus"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "plates",
+     "pos": [
+      -3.8,
+      0,
+      0.1
+     ],
+     "yaw": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "8",
+     "over": "red",
+     "show": 0,
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w4"
+    },
+    {
+     "text": "7",
+     "over": "red",
+     "show": "w4",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w9"
+    },
+    {
+     "text": "6",
+     "over": "red",
+     "show": "w9",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": [
+      "mom",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w7",
+     "on": [
+      "dad",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "text": "\"I broke the plates.\" Seven. \"I lost Dad's keys.\" Six."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -1,
+     1.5,
+     15
+    ],
+    "mom": [
+     -8.5,
+     1.5,
+     60
+    ],
+    "dad": [
+     8.5,
+     1.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "sad"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "6",
+     "over": "red",
+     "show": 0,
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w4"
+    },
+    {
+     "text": "5",
+     "over": "red",
+     "show": "w4",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w9"
+    },
+    {
+     "text": "4",
+     "over": "red",
+     "show": "w9",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "text": "\"I forgot the trash.\" Five. \"I stained the couch.\" Four."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -1,
+     1.5,
+     15
+    ],
+    "mom": [
+     -8.5,
+     1.5,
+     60
+    ],
+    "dad": [
+     8.5,
+     1.5,
+     -60
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "4",
+     "over": "red",
+     "show": 0,
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w7"
+    },
+    {
+     "text": "3",
+     "over": "red",
+     "show": "w7",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w8"
+    },
+    {
+     "text": "2",
+     "over": "red",
+     "show": "w8",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w9"
+    },
+    {
+     "text": "1",
+     "over": "red",
+     "show": "w9",
+     "color": "#22c55e",
+     "z": 6.0,
+     "size": 1.5,
+     "hide": "w10"
+    },
+    {
+     "text": "0",
+     "over": "red",
+     "show": "w10",
+     "color": "#ffffff",
+     "z": 6.0,
+     "size": 1.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w8",
+     "on": [
+      "red",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "text": "\"Every mess in this house was mine.\" Three. Two. One. Zero."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "red",
+     "show": 0,
+     "color": "#ffffff",
+     "z": 6.0,
+     "size": 1.6,
+     "hide": "w5"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": -15
+    }
+   ],
+   "text": "The glow on my forehead went out."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -3,
+     1.5,
+     30
+    ],
+    "red": [
+     2,
+     1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "hug",
+     "at": "w1",
+     "to": "red",
+     "until": "end"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w3",
+     "face": "love"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "mom",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -35
+    },
+    {
+     "at": "w3",
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "text": "Mom hugged me. \"Thank you for telling the truth,\" she said."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "jax": [
+     0,
+     1.5,
+     0
+    ],
+    "red": [
+     -8,
+     1.5,
+     70
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": "w2",
+     "face": "sad"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "text": "Jax stared. \"Why?\" he whispered."
+  },
+  {
+   "set": "dining_room",
+   "place": {
+    "red": [
+     -2.5,
+     1.5,
+     25
+    ],
+    "jax": [
+     2.5,
+     1.5,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "red",
+     "do": "hug",
+     "at": "w3",
+     "to": "jax",
+     "until": "end"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": [
+      "red",
+      "jax"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 78
+    }
+   ],
+   "text": "\"Because you're my brother.\""
+  },
+  {
+   "set": "cafeteria",
+   "place": {
+    "red": [
+     -1.5,
+     0.5,
+     15
+    ],
+    "zoe": [
+     4.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "wave",
+     "at": "w8",
+     "face": "happy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "0",
+     "over": "red",
+     "show": 0,
+     "color": "#ffffff",
+     "z": 6.0,
+     "size": 1.6
+    },
+    {
+     "text": "6",
+     "over": "zoe",
+     "show": 0,
+     "color": "#ef4444",
+     "z": 6.0,
+     "size": 1.3
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "zoe"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    }
+   ],
+   "text": "In this town, I count what I tell. Zero."
+  }
+ ],
+ "cover": {
+  "text": "EVERY TATTLE ADDS A NUMBER 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "terror",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "jax",
+    "face": "smug",
+    "pose": "arms_crossed"
+   }
+  ]
+ }
+}
