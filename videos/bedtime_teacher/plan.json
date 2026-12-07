@@ -1,0 +1,2594 @@
+{
+ "cast": {
+  "red": "red",
+  "lily": "lily",
+  "mom": "mom",
+  "doctor": "doctor",
+  "teacher": "teacher",
+  "t2": "teacher",
+  "t3": "teacher",
+  "t4": "teacher",
+  "t5": "teacher"
+ },
+ "cover": {
+  "text": "STAY UP, GET A TEACHER 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "terror",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "teacher",
+    "face": "angry",
+    "pose": "arms_crossed"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, staying up past bedtime makes a teacher appear behind you.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -2.5,
+     2,
+     0
+    ],
+    "teacher": [
+     2,
+     -2.5,
+     0,
+     4.5
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "pop",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w8",
+     "on": "teacher",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Midnight. I was still awake, playing my game.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "12:00",
+     "pos": [
+      0,
+      -1,
+      7
+     ],
+     "show": 0,
+     "color": "#ef4444",
+     "size": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Pop! A stern teacher stood right behind me, marking my homework in red pen.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -3,
+     1.5,
+     0
+    ],
+    "teacher": [
+     3,
+     -2.5,
+     0,
+     4.5
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "pop",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "homework",
+     "at": "w1"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "turn": -30,
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w5",
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Red X. Red X.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -2,
+     1.5,
+     0
+    ],
+    "teacher": [
+     3,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "marker",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "loop",
+     "kind": "scrub",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "X",
+     "over": "teacher",
+     "show": 0,
+     "hide": "w2",
+     "color": "#ef4444",
+     "z": 6.2,
+     "size": 1.6
+    },
+    {
+     "text": "X",
+     "over": "red",
+     "show": "w2",
+     "color": "#ef4444",
+     "z": 6.2,
+     "size": 1.6
+    }
+   ]
+  },
+  {
+   "text": "I'm Red, and I hate bedtime. My little sister Lily always sleeps on time.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     2,
+     1.5,
+     -20
+    ],
+    "teacher": [
+     4.5,
+     -2.5,
+     0
+    ],
+    "lily": [
+     -8.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      -8.6,
+      -3.6
+     ],
+     "at": "w6"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": [
+      "lily",
+      "red"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "One more minute later, pop! Another teacher. Another red pen.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     0,
+     1.8,
+     0
+    ],
+    "teacher": [
+     -3,
+     -2,
+     0
+    ],
+    "t2": [
+     3,
+     -2.5,
+     0,
+     4.5
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "marker",
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "pop",
+     "at": "w4"
+    },
+    {
+     "who": "t2",
+     "do": "hold",
+     "item": "marker",
+     "at": "w6"
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "angry",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "t2",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Two minutes, two teachers. Three minutes, three teachers.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -5,
+     3.5,
+     20
+    ],
+    "teacher": [
+     -3.5,
+     -2,
+     0
+    ],
+    "t2": [
+     0,
+     -3.2,
+     0
+    ],
+    "t3": [
+     3.7,
+     -2,
+     0,
+     4.5
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "marker",
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "hold",
+     "item": "marker",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "pop",
+     "at": "w4"
+    },
+    {
+     "who": "t3",
+     "do": "hold",
+     "item": "marker",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "teacher",
+      "t2"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 30
+    },
+    {
+     "at": "w4",
+     "on": "t3",
+     "size": "wide",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "2 MIN",
+     "pos": [
+      -3.5,
+      -1,
+      7
+     ],
+     "show": 0,
+     "hide": "w4",
+     "color": "#facc15",
+     "size": 1.1
+    },
+    {
+     "text": "3 MIN",
+     "pos": [
+      3.5,
+      -1,
+      7
+     ],
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 1.1
+    }
+   ]
+  },
+  {
+   "text": "Then the whole house shook. Every teacher takes one room away from the house.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     6.5,
+     3,
+     -20
+    ],
+    "teacher": [
+     -4.2,
+     -1.5,
+     0
+    ],
+    "t2": [
+     -0.8,
+     -3.3,
+     0
+    ],
+    "t3": [
+     2.6,
+     -1.5,
+     0
+    ],
+    "t4": [
+     5.5,
+     -3.3,
+     0,
+     4.5
+    ]
+   },
+   "do": [
+    {
+     "who": "t4",
+     "do": "pop",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w3",
+     "on": [
+      "teacher",
+      "t2",
+      "t3"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": 30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "1 TEACHER = 1 ROOM",
+     "pos": [
+      0,
+      -2,
+      7.2
+     ],
+     "show": "w5",
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Poof! The kitchen vanished.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "turn": 25,
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NO KITCHEN",
+     "pos": [
+      0,
+      -3,
+      7
+     ],
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 1.2
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "Poof! The hallway vanished.",
+   "set": "school_hall",
+   "place": {
+    "red": [
+     0,
+     1,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "wide",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NO HALLWAY",
+     "pos": [
+      0,
+      -2,
+      7
+     ],
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 1.2
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "My bedroom was packed with teachers, shoulder to shoulder.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     6.8,
+     3,
+     -20
+    ],
+    "teacher": [
+     -3,
+     -2,
+     0
+    ],
+    "t2": [
+     0.6,
+     -2.2,
+     0
+    ],
+    "t3": [
+     4.2,
+     -2,
+     0
+    ],
+    "t4": [
+     -1.2,
+     -5.4,
+     0
+    ],
+    "t5": [
+     2.4,
+     -5.6,
+     0
+    ],
+    "lily": [
+     -8.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t4",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t5",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "teacher",
+      "t2",
+      "t3",
+      "t4",
+      "t5"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w7",
+     "on": "t3",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Lily woke up, squished and scared. \"Red, I can't breathe!\"",
+   "set": "bedroom",
+   "place": {
+    "lily": [
+     -1,
+     1.2,
+     0
+    ],
+    "teacher": [
+     -3.5,
+     0.8,
+     0
+    ],
+    "t2": [
+     1.6,
+     0.8,
+     0
+    ],
+    "t3": [
+     -1,
+     -2.5,
+     0
+    ],
+    "t4": [
+     3.5,
+     -2,
+     0
+    ],
+    "red": [
+     4.5,
+     3,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w6",
+     "on": [
+      "lily",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She ran for the dining room.",
+   "set": "dining_room",
+   "place": {
+    "lily": [
+     -9,
+     1.5,
+     -70
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      0,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "lily",
+     "size": "wide",
+     "height": "chest",
+     "az": -35
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "room": "the dining room itself is the set shown"
+   }
+  },
+  {
+   "text": "Poof! The dining room vanished, with Lily still inside.",
+   "set": "dining_room",
+   "place": {
+    "lily": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "vanish",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w1",
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "NO DINING ROOM",
+     "pos": [
+      0,
+      -3,
+      7
+     ],
+     "show": "w2",
+     "color": "#ef4444",
+     "size": 1.1
+    }
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     0,
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "room": "the dining room itself is the set shown"
+   }
+  },
+  {
+   "text": "My sister was gone, trapped where the house used to be.",
+   "set": "dining_room",
+   "place": {
+    "red": [
+     0,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "cry",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w1"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I ran to the doctor.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -9,
+     1.5,
+     -70
+    ],
+    "doctor": [
+     4,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -1,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "doctor",
+      "red"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Doctor, help! The teachers are taking our house!\"",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -2,
+     1.5,
+     30
+    ],
+    "doctor": [
+     3,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      -8,
+      6
+     ],
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w3",
+     "on": [
+      "doctor",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "house": "said in dialogue; the house is at home, the scene is the doctor's office"
+   }
+  },
+  {
+   "text": "The doctor studied my chart.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     1.5,
+     30
+    ],
+    "doctor": [
+     2.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "think",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "doctor",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Easy. Teachers only appear while you're awake past bedtime.\"",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     1.5,
+     30
+    ],
+    "doctor": [
+     2.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "wave",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "doctor",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"And they vanish the moment you teach one of them something.\"",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     1.5,
+     30
+    ],
+    "doctor": [
+     2.5,
+     0.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "point",
+     "xy": [
+      -3,
+      1.5
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "doctor",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w9",
+     "on": [
+      "doctor",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Teach a teacher? I had no idea what to teach.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     1.5,
+     15
+    ],
+    "doctor": [
+     2.5,
+     0.5,
+     -15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "think",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "doctor",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I remembered the lullaby Mom sings every night.",
+   "set": "bedroom",
+   "place": {
+    "mom": [
+     -3,
+     2.5,
+     50
+    ],
+    "red": [
+     3,
+     0,
+     -10
+    ],
+    "lily": [
+     -8.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "sleep",
+     "on": "bed",
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "love",
+     "at": "w2"
+    },
+    {
+     "who": "mom",
+     "do": "look",
+     "turn": -10,
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "chest",
+     "az": 5
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LA LA LA",
+     "over": "mom",
+     "show": "w4",
+     "color": "#a78bfa",
+     "z": 6.4,
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "text": "I raced home. Teachers everywhere.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     8,
+     3.5,
+     90
+    ],
+    "teacher": [
+     -3,
+     -2,
+     0
+    ],
+    "t2": [
+     0.6,
+     -2.2,
+     0
+    ],
+    "t3": [
+     4.2,
+     -2,
+     0
+    ],
+    "t4": [
+     -1.2,
+     -5.4,
+     0
+    ],
+    "t5": [
+     2.4,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      0,
+      3
+     ],
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t4",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t5",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": [
+      "teacher",
+      "t2",
+      "t3"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I took a deep breath and sang.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     6.8,
+     3,
+     -20
+    ],
+    "teacher": [
+     -3,
+     -2,
+     0
+    ],
+    "t2": [
+     0.6,
+     -2.2,
+     0
+    ],
+    "t3": [
+     4.2,
+     -2,
+     0
+    ],
+    "t4": [
+     -1.2,
+     -5.4,
+     0
+    ],
+    "t5": [
+     2.4,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": "w6"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t4",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t5",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": -25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Goodnight, goodnight, close your eyes.\"",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     6.8,
+     3,
+     -20
+    ],
+    "teacher": [
+     -3,
+     -2,
+     0
+    ],
+    "t2": [
+     0.6,
+     -2.2,
+     0
+    ],
+    "t3": [
+     4.2,
+     -2,
+     0
+    ],
+    "t4": [
+     -1.2,
+     -5.4,
+     0
+    ],
+    "t5": [
+     2.4,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "rest",
+     "at": "w0"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    },
+    {
+     "who": "t4",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    },
+    {
+     "who": "t5",
+     "do": "face",
+     "face": "sus",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": [
+      "teacher",
+      "t2",
+      "t3"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "signs": [
+    {
+     "text": "LA LA LA",
+     "over": "red",
+     "show": 0,
+     "color": "#a78bfa",
+     "z": 6.4,
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "The first teacher yawned. She lowered her red pen.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     6.8,
+     3,
+     -20
+    ],
+    "teacher": [
+     -3,
+     -1,
+     0
+    ],
+    "t2": [
+     0.6,
+     -2.2,
+     0
+    ],
+    "t3": [
+     4.2,
+     -2,
+     0
+    ],
+    "t4": [
+     -1.2,
+     -5.4,
+     0
+    ],
+    "t5": [
+     2.4,
+     -5.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "hold",
+     "item": "marker",
+     "at": 0,
+     "until": "w6"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "sleep",
+     "at": "w3"
+    },
+    {
+     "who": "teacher",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "love",
+     "at": "w4"
+    },
+    {
+     "who": "t2",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t3",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t4",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "t5",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "teacher",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": [
+      "teacher",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then the rest. All of them curled up on my floor, snoring. Poof! Poof! Poof! One by one, they vanished.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     7.5,
+     3.5,
+     -30
+    ],
+    "teacher": [
+     -3,
+     -1,
+     0
+    ],
+    "t2": [
+     1.2,
+     -1,
+     0
+    ],
+    "t3": [
+     5.4,
+     -1,
+     0
+    ],
+    "t4": [
+     -1,
+     -6,
+     0
+    ],
+    "t5": [
+     3.2,
+     -6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "teacher",
+     "do": "sleep",
+     "x": -3,
+     "y": -1,
+     "z": 0,
+     "yaw": 0,
+     "at": "w0"
+    },
+    {
+     "who": "t2",
+     "do": "sleep",
+     "x": 1.2,
+     "y": -1,
+     "z": 0,
+     "yaw": 0,
+     "at": "w2"
+    },
+    {
+     "who": "t3",
+     "do": "sleep",
+     "x": 5.4,
+     "y": -1,
+     "z": 0,
+     "yaw": 0,
+     "at": "w3"
+    },
+    {
+     "who": "t4",
+     "do": "sleep",
+     "x": -1,
+     "y": -6,
+     "z": 0,
+     "yaw": 0,
+     "at": "w4"
+    },
+    {
+     "who": "t5",
+     "do": "sleep",
+     "x": 3.2,
+     "y": -6,
+     "z": 0,
+     "yaw": 0,
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "teacher",
+     "do": "vanish",
+     "at": "w12"
+    },
+    {
+     "who": "t2",
+     "do": "vanish",
+     "at": "w13"
+    },
+    {
+     "who": "t3",
+     "do": "vanish",
+     "at": "w14"
+    },
+    {
+     "who": "t4",
+     "do": "vanish",
+     "at": "w17"
+    },
+    {
+     "who": "t5",
+     "do": "vanish",
+     "at": "w19"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w3",
+     "on": "t3",
+     "size": "wide",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w12",
+     "on": "t4",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w16",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 5
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The dining room came back. Lily stumbled out.",
+   "set": "dining_room",
+   "place": {
+    "lily": [
+     0,
+     1.5,
+     0,
+     4.5
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pop",
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": {
+      "x": 0,
+      "y": 1.5,
+      "yaw": 0
+     },
+     "size": "wide",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": "lily",
+     "size": "wide",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w6",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "room": "the dining room itself is the set shown"
+   }
+  },
+  {
+   "text": "\"Why is everyone singing?\" she mumbled.",
+   "set": "dining_room",
+   "place": {
+    "lily": [
+     2.5,
+     1.5,
+     20
+    ],
+    "red": [
+     -6,
+     1.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "to": [
+      -2.5,
+      1.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w2"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I tucked her in.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -3,
+     1.5,
+     50
+    ],
+    "lily": [
+     -8.6,
+     -3.6,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "sleep",
+     "on": "bed",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "love",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w2",
+     "on": [
+      "lily",
+      "red"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Then I climbed into bed.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -3,
+     1,
+     -90
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "sleep",
+     "on": "bed",
+     "at": "w3"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": 25
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "In this town, stay up late and a teacher appears. So I go to bed.",
+   "set": "bedroom",
+   "place": {
+    "red": [
+     -3,
+     2,
+     0
+    ],
+    "teacher": [
+     2.5,
+     -2.5,
+     0,
+     4.5
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "controller",
+     "at": 0
+    },
+    {
+     "who": "teacher",
+     "do": "pop",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": "w10"
+    },
+    {
+     "who": "teacher",
+     "do": "vanish",
+     "at": "w12"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w8",
+     "on": [
+      "red",
+      "teacher"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w11",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}
