@@ -15,3 +15,4 @@
   `bot/claude_pass.py` saves the cost next to the session file and subtracts it (2026-12-08).
 - [ATW] Draft pass burned turns reading guides twice, scanning engine source and editing engine code (lost at render)
   -> reference pack + 'never change engine code' rule (bot/prompts.py, write_prompt.md); trace with claude_pass --trace.
+- Analytics run says "callback page isn't online (HTTP 200)" -> checked for 'minute-mayhem-oauth-v1', which is only in oauth.js -> check 'minute-mayhem-oauth' -> bot/analytics_connect.py preflight
