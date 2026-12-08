@@ -60,7 +60,12 @@ the CPU GitHub hands out (Xeon 6975P ~12-17 s/frame, EPYC 7763 / Xeon 8370C ~21-
 sets the time. Render time grows about in line with video length (90 s ~60 min). 20 runners is the most a free
 account runs at once; 15 runners took 47 min. 12 samples was ~35% slower. Settled: don't re-tune without being asked.
 
-**The cover (every video, 2026-12-01):** the assemble job runs `bounce/tools/cover.py make` after `out.mp4`: Blender
+**No cover card in the video (user, 2026-12-08; replaces the 2026-12-01 rule below):** every video starts on the
+animated hook at frame 0 with narration and sound. `cover.py make` now only writes `cover.jpg` (YouTube custom
+thumbnail via thumbnails.set, Telegram preview); `--prepend` restores the old card. TikTok's API has no cover
+option: the user picks a cover frame when posting the draft.
+
+(history) **The cover (every video, 2026-12-01):** the assemble job runs `bounce/tools/cover.py make` after `out.mp4`: Blender
 (Cycles, CPU) renders the plan's `"cover"` characters waist-up, PIL draws the 1080x1920 cover (hook shot blurred +
 burst, characters big and centred, the rule in huge yellow/white text with a black outline, top part only), and it
 is joined in front as ~1.5 s (36 frames, whoosh + pop; the story's frames are stream-copied, never re-encoded). Also

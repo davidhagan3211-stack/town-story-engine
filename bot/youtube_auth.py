@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """One-time YouTube sign-in for the daily-short bot. Run it in the normal terminal (not in Claude):
 
-    cd ~/town-shorts && python3 bot/youtube_auth.py
+    cd ~/town-shorts && python3 bot/youtube_auth.py               (the upload login)
+    cd ~/town-shorts && python3 bot/youtube_auth.py --analytics   (a separate read-only login for retention data;
+                                                                    the upload login is left alone)
 
 1. Reads the Google app's Client ID and secret from the Desktop-app file you downloaded (client_secret_*.json in
    ~/town-shorts or your home folder) and copies them into keys.env. Nothing is printed.
@@ -26,8 +28,12 @@ from pathlib import Path
 KEYS = Path(__file__).resolve().parent.parent / "keys.env"
 PORT = 8765
 REDIRECT = f"http://127.0.0.1:{PORT}"
-SCOPES = ("https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly "
-          "https://www.googleapis.com/auth/yt-analytics.readonly")    # retention curves (bot/retention.py)
+SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
+# --analytics: a SEPARATE read-only login for bot/retention.py (user, 2026-12-08). The upload login
+# (YT_REFRESH_TOKEN) is never touched, so uploads can't break and can't go to the wrong channel.
+ANALYTICS_SCOPES = ("https://www.googleapis.com/auth/youtube.readonly "
+                    "https://www.googleapis.com/auth/yt-analytics.readonly")
+REPO = "davidhagan3211-stack/town-story-engine"
 
 
 def read_keys():
@@ -76,16 +82,65 @@ def post(url, data):
         sys.exit(f"Google said no: {body.get('error')} - {body.get('error_description', '')}")
 
 
+def channel_of_last_upload(auth):
+    """The channel id of the newest upload in used_ideas.txt (= And Then What), to check the analytics login."""
+    import re
+    used = KEYS.parent / "used_ideas.txt"
+    ids = re.findall(r"youtube\.com/shorts/([\w-]{11})", used.read_text() if used.exists() else "")
+    if not ids:
+        return None
+    req = urllib.request.Request("https://www.googleapis.com/youtube/v3/videos?part=snippet&id=" + ids[-1],
+                                 headers=auth)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        items = json.load(r).get("items", [])
+    return items[0]["snippet"]["channelId"] if items else None
+
+
+def store_secret(name, value):
+    """Copy a key into the GitHub repo's secrets with gh (value on stdin, never printed or in the command line)."""
+    import shutil
+    import subprocess
+    gh = shutil.which("gh") or str(Path.home() / ".local/bin/gh")
+    try:
+        r = subprocess.run([gh, "secret", "set", name, "-R", REPO], input=value, text=True, capture_output=True,
+                           timeout=60)
+        return r.returncode == 0
+    except (OSError, subprocess.SubprocessError):
+        return False
+
+
+def analytics_check(auth, channel):
+    """One tiny YouTube Analytics request: is the API switched on in this Google project?"""
+    q = urllib.parse.urlencode({"ids": "channel==MINE", "startDate": "2026-11-01", "endDate": "2026-11-02",
+                                "metrics": "views"})
+    try:
+        urllib.request.urlopen(urllib.request.Request(
+            "https://youtubeanalytics.googleapis.com/v2/reports?" + q, headers=auth), timeout=30).read()
+        return None
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        m = __import__("re").search(r"https://console\.developers\.google\.com/apis/api/[^\s\"]+", body)
+        return m[0] if m else f"HTTP {e.code}"
+
+
 def main():
-    cid, csec = client_from_json()
-    save_key("YT_CLIENT_ID", cid)          # replaces anything pasted earlier
-    save_key("YT_CLIENT_SECRET", csec)
+    analytics = "--analytics" in sys.argv
+    if analytics:
+        k = read_keys()
+        cid, csec = k.get("YT_CLIENT_ID"), k.get("YT_CLIENT_SECRET")
+        if not (cid and csec):
+            cid, csec = client_from_json()
+    else:
+        cid, csec = client_from_json()
+        save_key("YT_CLIENT_ID", cid)          # replaces anything pasted earlier
+        save_key("YT_CLIENT_SECRET", csec)
 
     state = secrets.token_urlsafe(16)
     verifier = secrets.token_urlsafe(64)
     challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b"=").decode()
     url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
-        "client_id": cid, "redirect_uri": REDIRECT, "response_type": "code", "scope": SCOPES,
+        "client_id": cid, "redirect_uri": REDIRECT, "response_type": "code",
+        "scope": ANALYTICS_SCOPES if analytics else SCOPES,
         "access_type": "offline", "prompt": "select_account consent", "state": state,
         "code_challenge": challenge, "code_challenge_method": "S256"})
 
@@ -113,8 +168,10 @@ def main():
 
     print("\nOpening Google sign-in in your browser.")
     print("  1. Pick your Google account.")
-    print("  2. When it asks which CHANNEL, pick the Roblox story channel.")
-    print("  3. Allow access. (If Google warns the app isn't verified: Advanced -> Go to ... -> Continue.)\n")
+    print("  2. When it asks which CHANNEL, pick the Roblox story channel (And Then What).")
+    print("  3. Allow access" + (" (read-only: view your YouTube account + view YouTube Analytics reports)" if analytics
+                                 else "") + ". (If Google warns the app isn't verified: Advanced -> Go to ... -> "
+          "Continue.)\n")
     print("If the browser doesn't open, copy this link into it:\n\n" + url + "\n")
     webbrowser.open(url)
     print("Waiting for you to finish signing in...")
@@ -153,8 +210,29 @@ def main():
     if not items:
         sys.exit("Signed in, but this account has no YouTube channel. Nothing saved: run again and pick the channel.")
 
-    save_key("YT_REFRESH_TOKEN", tok["refresh_token"])
     ch = items[0]
+    if analytics:
+        auth = {"Authorization": f"Bearer {tok['access_token']}"}
+        want = channel_of_last_upload(auth)
+        if want and ch["id"] != want:
+            sys.exit(f"That was \"{ch['snippet']['title']}\", not the channel the bot uploads to. Nothing saved: "
+                     f"run again and pick And Then What.")
+        save_key("YT_ANALYTICS_REFRESH_TOKEN", tok["refresh_token"])
+        print(f"\n✅ Analytics login saved to keys.env for \"{ch['snippet']['title']}\" (read-only; uploads unchanged).")
+        if store_secret("YT_ANALYTICS_REFRESH_TOKEN", tok["refresh_token"]):
+            print("✅ Copied to GitHub as the secret YT_ANALYTICS_REFRESH_TOKEN.")
+        else:
+            print("⚠️ Couldn't copy it to GitHub. Run:  gh secret set YT_ANALYTICS_REFRESH_TOKEN -R " + REPO +
+                  "  and paste the YT_ANALYTICS_REFRESH_TOKEN value from keys.env when it asks.")
+        bad = analytics_check(auth, ch["id"])
+        if bad:
+            print("⚠️ One more step: YouTube Analytics isn't switched on for this Google app yet. Open this link, "
+                  "press ENABLE (free), then you're done:\n   " + bad)
+        else:
+            print("✅ YouTube Analytics answered. Retention data is ready.")
+        print("Now go back to Claude and say \"done\".")
+        os._exit(0)
+    save_key("YT_REFRESH_TOKEN", tok["refresh_token"])
     print(f"\n✅ Saved to keys.env. Videos will upload to: \"{ch['snippet']['title']}\" "
           f"(https://youtube.com/channel/{ch['id']})")
     print("Now go back to Claude and say \"done\".")

@@ -136,33 +136,35 @@ jobs:
           ELEVENLABS_VOICE_ID: ${{ secrets.ELEVENLABS_VOICE_ID }}
         run: |
           [[ "$NAME" =~ ^[a-z0-9_]+$ ]] || { echo "::error::bad video name"; exit 1; }
-          python - <<'EOF'
-          import os, pathlib
-          idea = pathlib.Path("bot_out/idea.json").read_text()
-          t = pathlib.Path("bot/write_prompt.md").read_text()
-          c = pathlib.Path("bot/critic.md").read_text()
-          n = os.environ["NAME"]
-          for ph in ("draft", "final"):
-              pathlib.Path(f"bot_out/prompt_{ph}.md").write_text(t.format(idea=idea, name=n, phase=ph))
-          pathlib.Path("bot_out/critic.md").write_text(c.format(name=n))
-          EOF
           D="bounce/clips/$NAME"
-          # 1. draft: script + staged plan.json, no voice (creative standard 2, user 2026-12-08)
-          claude -p "$(cat bot_out/prompt_draft.md)" --dangerously-skip-permissions --max-turns 200 \
-            --output-format text 2>&1 | tee bot_out/claude_draft.log
-          # 2. an independent critic (fresh session) scores it and lists fixes before any credits are spent
+          # Creative standard 2, optimised (user, 2026-12-08): ONE writer session (draft, then the critic's review,
+          # then final) + an inline critic. bot/claude_pass.py logs every pass's real usage to bot_out/usage.jsonl.
+          python3 bot/prompts.py draft bot_out/idea.json "$NAME"
+          python3 bot/claude_pass.py draft bot_out/prompt_draft.md --turns 200 --save-session bot_out/session \
+            --result bot_out/claude_draft.log || true
           if [ -f "$D/plan.json" ]; then
-            claude -p "$(cat bot_out/critic.md)" --dangerously-skip-permissions --max-turns 40 \
-              --output-format text 2>&1 | tee bot_out/critic_draft.log || true
-            cp "$D/review.json" bot_out/review_draft.json 2>/dev/null || echo "::warning::the critic wrote no review"
+            python3 bot/prompts.py critic "$NAME"
+            python3 bot/claude_pass.py critic bot_out/prompt_critic.md --turns 6 --tools Read \
+              --result bot_out/critic_draft.txt || true
+            python3 bot/prompts.py review bot_out/critic_draft.txt bot_out/review_draft.json || echo "::warning::no critic review"
           fi
-          # 3. final: apply every fix, voice, check
-          claude -p "$(cat bot_out/prompt_final.md)" --dangerously-skip-permissions --max-turns 300 \
-            --output-format text 2>&1 | tee bot_out/claude.log
-          # 4. the critic scores the final version (recorded with the video; never blocks the upload)
-          claude -p "$(cat bot_out/critic.md)" --dangerously-skip-permissions --max-turns 40 \
-            --output-format text 2>&1 | tee bot_out/critic_final.log || true
-          python bot/review_note.py "$D" bot_out/review_draft.json || true
+          python3 bot/prompts.py final bot_out/idea.json "$NAME" bot_out/review_draft.json
+          rc=2
+          if [ -s bot_out/session ]; then
+            python3 bot/claude_pass.py final bot_out/prompt_final.md --turns 300 --resume bot_out/session \
+              --result bot_out/claude.log && rc=0 || rc=$?
+          fi
+          if [ "$rc" = 2 ]; then                 # the draft session couldn't be resumed: a fresh session, whole guide
+            python3 bot/claude_pass.py final_fresh bot_out/prompt_final_full.md --turns 300 --result bot_out/claude.log || true
+          fi
+          # the final score: one turn, no tools (recorded with the video; never blocks the upload)
+          if python3 bot/prompts.py critic "$NAME"; then
+            python3 bot/claude_pass.py score bot_out/prompt_critic.md --turns 1 --tools "" \
+              --result bot_out/critic_final.txt || true
+            python3 bot/prompts.py review bot_out/critic_final.txt "$D/review.json" || true
+          fi
+          cp bot_out/usage.jsonl "$D/usage.jsonl" 2>/dev/null || true
+          python3 bot/review_note.py "$D" bot_out/review_draft.json || true
           tail -3 bot_out/claude.log | grep -q "DONE $NAME" || echo "::warning::Claude didn't say DONE (checking anyway)"
 
       - name: Check it myself (must be 0 problems)
@@ -181,7 +183,7 @@ jobs:
         run: |
           src="bounce/clips/$NAME"; dst="videos/$NAME"
           mkdir -p "$dst/audio"
-          for f in script.txt plan.json story.py meta.json review.json review_draft.json; do [ -f "$src/$f" ] && cp "$src/$f" "$dst/"; done
+          for f in script.txt plan.json story.py meta.json review.json review_draft.json usage.jsonl timings.json; do [ -f "$src/$f" ] && cp "$src/$f" "$dst/"; done
           # never the voice file itself (it goes to the render job as an artifact, below)
           for f in "$src"/audio/music.* "$src"/audio/voice_used.txt; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
           git config user.name "github-actions[bot]"

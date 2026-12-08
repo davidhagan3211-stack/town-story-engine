@@ -18,17 +18,16 @@ Folder name: **`{name}`** (use exactly this).
 
 ## This run: phase **{phase}**
 
-The video is made in three Claude runs so a harsh, independent critic sees it before any credits are spent:
-1. **draft** (you, now if the phase is draft): the script + a fully staged `plan.json`. **No voice.** End with
-   `DRAFT {name}`.
-2. **critic** (a separate session that did not write it, `bot/critic.md`): scores it out of 100 and writes
-   `bounce/clips/{name}/review.json` with concrete fixes.
-3. **final** (you again): read `review.json` and apply **every** fix (rewrite lines, restage beats, change the
-   ending if it was called predictable). If the total was under 80, the draft was not good enough: rework it
-   properly, not cosmetically. Then voice, check, cover, meta. End with `DONE {name}`.
+The video is made in two steps so a harsh, independent critic sees it before any credits are spent:
+1. **draft** (now, if the phase is draft): the script + a fully staged `plan.json` + the cover. **No voice.** End
+   with `DRAFT {name}`. A separate critic session (`bot/critic.md`) then scores it out of 100 with concrete fixes.
+2. **final**: the critic's review comes back to you as the next message in this same session (or, if this session
+   could not be resumed, it is appended below). Apply **every** fix, then voice, check, meta. End with `DONE {name}`.
 
 In the final phase the folder already holds the draft; change it in place (`make_video.py new` keeps plan.json:
 write the new script.txt yourself if you rewrite lines, and keep plan.json's beat texts identical to it).
+Work efficiently (the bot runs on a shared Claude usage limit): read each guide once, don't re-read files you have
+already read, and batch your edits to plan.json.
 
 ## Do this
 
@@ -75,6 +74,11 @@ Retention structure (flexible, not a formula every story must follow; scale it t
   furniture used, props in hands, extras reacting with `life`), not the same wide of the same hallway.
 - **Pacing, comedy, suspense.** A new picture every 1-2 s, at least two real laughs, one moment of genuine
   suspense, no line that only explains. Short punchy sentences.
+- **No title card: frame 0 is your hook.** The video starts directly on beat 0 (the cover is only the YouTube
+  thumbnail), so the first frame must already be extraordinary, with a sound effect at 0 and the first words at once.
+- **Completion and rewatches.** The payoff lands in the last second (no wind-down after the punchline). Make the
+  ending loop: the last line/picture leads back into the first (the ending sets up the opening, or plants a detail
+  only noticed on a second watch), so the video replays seamlessly.
 
 ## Steps and commands
 
@@ -99,8 +103,8 @@ Retention structure (flexible, not a formula every story must follow; scale it t
   If after many honest tries one problem can't be fixed, rewrite that line of the script so it can be shown,
   re-voice, and check again.
 
-- **The cover** (a top-level `"cover"` in plan.json; the cloud draws it as the first ~1.5 s and as the YouTube
-  thumbnail): `"text"` = the rule in 3-7 punchy words, ALL CAPS, ending in one emoji (😳 😱 💀 🤯 😭 😬), like
+- **The cover** (a top-level `"cover"` in plan.json; the cloud draws it as the YouTube thumbnail only: the video itself
+  starts on your hook at frame 0, so beat 1 must grab the viewer by itself, with narration and a sound effect at once): `"text"` = the rule in 3-7 punchy words, ALL CAPS, ending in one emoji (😳 😱 💀 🤯 😭 😬), like
   `"LIES GROW HAIR 😳"`; `"chars"` = the 1-3 main characters, each `{{"who": role, "face": ..., "pose": ...}}` with a
   face from `assets/generated/faces` and a pose from `POSES` in `bounce/moves/act.py` that sells the premise (shock +
   hands_on_head, smug + arms_crossed, terror + cover ...). `check` reports a missing or bad cover.

@@ -1,4 +1,8 @@
-"""The cover: a bright ~1.5 s thumbnail frame at the start of every video, and cover.jpg for YouTube.
+"""The cover: cover.jpg, the YouTube custom thumbnail (and Telegram's preview picture).
+
+Since 2026-12-08 (user: "Remove the 1.5-second static cover completely. Start immediately with an extraordinary
+animated scene ... Preserve the thumbnail asset separately") `make` only writes cover.jpg and leaves the video
+alone; `--prepend` brings back the old ~1.5 s card in front (described below).
 
     python bounce/tools/cover.py check <clip_dir>                    the plan's "cover" is valid (make_video check)
     python bounce/tools/cover.py make <clip_dir> [--video out.mp4]   renders the characters (Blender, Cycles, CPU),
@@ -360,6 +364,8 @@ def main():
     ap.add_argument("--chars", help="layout: comma list of character PNGs")
     ap.add_argument("--bg", help="layout: background frame")
     ap.add_argument("--samples", type=int, default=48)
+    ap.add_argument("--prepend", action="store_true", help="also join the ~1.5 s cover in front of the video (the "
+                    "old way; off since 2026-12-08: videos start on the hook from frame 0)")
     a = ap.parse_args()
     plan = json.load(open(os.path.join(a.clip, "plan.json"), encoding="utf8"))
     if a.mode == "check":
@@ -391,6 +397,9 @@ def main():
             big.save(jpg, quality=q)
             if os.path.getsize(jpg) < 1_900_000:
                 break
+        if not a.prepend:                         # user, 2026-12-08: no static card; the hook starts at frame 0
+            print("thumbnail -> %s (video unchanged: it starts on the hook)" % jpg)
+            return
         fa = os.path.join(a.clip, "audio", "final_audio.wav")
         prepend(video, os.path.join(work, "f"), out, work, audio=fa if os.path.exists(fa) else None)
         print("cover added: %.1f s in front -> %s, thumbnail -> %s" % (SECONDS, out, jpg))

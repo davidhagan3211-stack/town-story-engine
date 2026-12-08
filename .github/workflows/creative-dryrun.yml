@@ -1,6 +1,8 @@
-# Free test of the writing passes (creative standard 2): draft (script + plan, no voice) -> the independent critic.
-# No ElevenLabs credits, no render, no upload, no Telegram. Artifact "dryrun-<name>": script.txt, plan.json,
-# review.json, the logs. Run against a branch: gh workflow run creative-dryrun.yml --ref <branch> -f idea="..."
+# Free test of the writing passes: draft -> critic -> final -> score, WITHOUT voice (no ElevenLabs credits), render,
+# upload or Telegram. mode "new" = the optimised flow (one writer session + inline critic, 2026-12-08); "old" = the
+# earlier four fresh sessions (prompts from commit 80cff2b); "both" runs them side by side on the same idea to
+# compare real Claude usage (bot_out/usage.jsonl per job). Artifacts "dryrun-<name>-<mode>".
+#   gh workflow run creative-dryrun.yml --ref <branch> -f idea="In this town, ..." -f name=x_y -f mode=both
 name: creative-dryrun
 on:
   workflow_dispatch:
@@ -11,46 +13,90 @@ on:
       name:
         description: "Folder name (snake_case)"
         required: true
+      mode:
+        description: "new | old | both"
+        default: new
 permissions:
   contents: read
 jobs:
   dryrun:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: ${{ fromJSON(inputs.mode == 'both' && '["old","new"]' || format('["{0}"]', inputs.mode)) }}
     env:
       NAME: ${{ inputs.name }}
       IDEA: ${{ inputs.idea }}
+      MODE: ${{ matrix.mode }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
       - uses: ./.github/actions/setup
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code
-      - name: Draft, then the critic
+      - name: Writing passes (no voice)
         run: |
           [[ "$NAME" =~ ^[a-z0-9_]+$ ]] || { echo "::error::bad name"; exit 1; }
           mkdir -p bot_out
-          python3 - <<'EOF'
-          import json, os, pathlib
-          idea = json.dumps({"name": os.environ["NAME"], "title": "", "first_line": os.environ["IDEA"],
-                             "seeds": "dry run"}, indent=1)
-          t = pathlib.Path("bot/write_prompt.md").read_text()
-          pathlib.Path("bot_out/prompt_draft.md").write_text(t.format(idea=idea, name=os.environ["NAME"], phase="draft"))
-          pathlib.Path("bot_out/critic.md").write_text(pathlib.Path("bot/critic.md").read_text().format(name=os.environ["NAME"]))
-          EOF
           D="bounce/clips/$NAME"
-          claude -p "$(cat bot_out/prompt_draft.md)" --dangerously-skip-permissions --max-turns 200 \
-            --output-format text 2>&1 | tee bot_out/claude_draft.log
-          test -f "$D/plan.json" || { echo "::error::no plan.json"; exit 1; }
-          python3 bounce/tools/variety_check.py "$D/plan.json" | tee bot_out/variety.txt
-          test ! -e "$D/audio/vo_raw.mp3" || { echo "::error::the draft made a voice (credits!)"; exit 1; }
-          claude -p "$(cat bot_out/critic.md)" --dangerously-skip-permissions --max-turns 40 \
-            --output-format text 2>&1 | tee bot_out/critic.log
-          python3 -c "import json;r=json.load(open('$D/review.json'));print('critic total',r['total']);print(r['verdict'])"
-          cp "$D/script.txt" "$D/plan.json" "$D/review.json" bot_out/
+          python3 -c "import json,os; print(json.dumps({'name': os.environ['NAME'], 'title': '', 'first_line': os.environ['IDEA'], 'seeds': 'dry run'}, indent=1))" > bot_out/idea.json
+          DRY=$'\n\n**DRY RUN (a usage test):** in the final phase do everything EXCEPT `make_video.py voice` and `check` (they cost credits); instead run `python bounce/tools/variety_check.py '"$D"$'/plan.json` until it prints 0, write meta.json, then end with DONE.'
+          if [ "$MODE" = old ]; then
+            git show 80cff2b:bot/write_prompt.md > bot_out/old_write.md
+            git show 80cff2b:bot/critic.md > bot_out/old_critic.md
+            python3 - <<'EOF'
+          import os, pathlib
+          idea = pathlib.Path("bot_out/idea.json").read_text(); n = os.environ["NAME"]
+          t = pathlib.Path("bot_out/old_write.md").read_text()
+          for ph in ("draft", "final"):
+              pathlib.Path(f"bot_out/p_{ph}.md").write_text(t.format(idea=idea, name=n, phase=ph))
+          pathlib.Path("bot_out/p_critic.md").write_text(pathlib.Path("bot_out/old_critic.md").read_text().format(name=n))
+          EOF
+            printf '%s' "$DRY" >> bot_out/p_final.md
+            python3 bot/claude_pass.py draft bot_out/p_draft.md --turns 200 --result bot_out/draft.log || true
+            python3 bot/claude_pass.py critic bot_out/p_critic.md --turns 40 --result bot_out/critic.log || true
+            cp "$D/review.json" bot_out/review_draft.json 2>/dev/null || true
+            python3 bot/claude_pass.py final bot_out/p_final.md --turns 300 --result bot_out/final.log || true
+            python3 bot/claude_pass.py score bot_out/p_critic.md --turns 40 --result bot_out/score.log || true
+          else
+            python3 bot/prompts.py draft bot_out/idea.json "$NAME"
+            python3 bot/claude_pass.py draft bot_out/prompt_draft.md --turns 200 --save-session bot_out/session \
+              --result bot_out/draft.log || true
+            python3 bot/prompts.py critic "$NAME"
+            python3 bot/claude_pass.py critic bot_out/prompt_critic.md --turns 6 --tools Read --result bot_out/critic.log || true
+            python3 bot/prompts.py review bot_out/critic.log bot_out/review_draft.json || true
+            python3 bot/prompts.py final bot_out/idea.json "$NAME" bot_out/review_draft.json
+            printf '%s' "$DRY" >> bot_out/prompt_final.md
+            python3 bot/claude_pass.py final bot_out/prompt_final.md --turns 300 --resume bot_out/session \
+              --result bot_out/final.log || true
+            python3 bot/prompts.py critic "$NAME"
+            python3 bot/claude_pass.py score bot_out/prompt_critic.md --turns 1 --tools "" --result bot_out/score.log || true
+            python3 bot/prompts.py review bot_out/score.log "$D/review.json" || true
+          fi
+          test ! -e "$D/audio/vo_raw.mp3" || echo "::error::a voice was made (credits!)"
+          python3 bounce/tools/variety_check.py "$D/plan.json" | tee bot_out/variety.txt || true
+          cp "$D/script.txt" "$D/plan.json" bot_out/ 2>/dev/null || true
+          cp "$D/review.json" bot_out/review_final.json 2>/dev/null || true
+          python3 - <<'EOF'
+          import json, pathlib
+          recs = [json.loads(x) for x in pathlib.Path("bot_out/usage.jsonl").read_text().splitlines() if x.strip()]
+          keys = ["turns", "seconds", "input", "cache_write", "cache_read", "output", "cost_equiv_usd"]
+          print("| pass | " + " | ".join(keys) + " |")
+          for r in recs + [dict(pass_="TOTAL", **{k: round(sum(x.get(k) or 0 for x in recs), 2) for k in keys})]:
+              print(f"| {r.get('pass', 'TOTAL')} | " + " | ".join(str(r.get(k)) for k in keys) + " |")
+          for f, lab in (("bot_out/review_draft.json", "draft"), ("bot_out/review_final.json", "final")):
+              try:
+                  print(lab, "score:", json.loads(pathlib.Path(f).read_text())["total"])
+              except Exception:
+                  print(lab, "score: none")
+          EOF
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: dryrun-${{ inputs.name }}
+          name: dryrun-${{ inputs.name }}-${{ matrix.mode }}
           path: bot_out/
-          retention-days: 7
+          retention-days: 14

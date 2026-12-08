@@ -246,16 +246,16 @@ jobs:
       - name: Join, sound mix, encode -> out.mp4
         run: python bounce/tools/story_render.py "bounce/clips/$CLIP" --only-post --grade none --no-captions
 
-      # The thumbnail cover: ~1.5 s in front of the story + cover.jpg (bounce/tools/cover.py). If it fails, the
-      # video still goes out without it (and a warning shows on the run).
-      - name: Cover (thumbnail frame in front + cover.jpg)
+      # The thumbnail: cover.jpg only (bounce/tools/cover.py), the YouTube custom thumbnail. Since 2026-12-08 it is
+      # NOT joined in front: the video starts on the hook at frame 0. If it fails, the video goes out without it.
+      - name: Thumbnail (cover.jpg)
         id: cover
         continue-on-error: true
         run: python bounce/tools/cover.py make "bounce/clips/$CLIP"
 
       - name: Warn if the cover failed
         if: steps.cover.outcome == 'failure'
-        run: echo "::warning::the cover failed, so this video has no thumbnail frame (see the Cover step)"
+        run: echo "::warning::the thumbnail failed, so YouTube picks its own (see the Thumbnail step)"
 
       - name: Summary
         run: |

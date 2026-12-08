@@ -171,14 +171,18 @@ def main():
     msg.append(f"▶️ YouTube ({YT_PRIVACY}): {yt}\n🖼️ {thumb}" if yt_ok else f"❌ YouTube upload failed: {yt}")
     if tt_ok:
         msg.append("📱 TikTok: it's in your TikTok inbox as a draft. Open TikTok, tap the notification, "
-                   "paste this caption and post (the cover is the first frame, so TikTok's default cover is "
-                   "already the thumbnail):\n\n" + meta.get("tiktok_caption", idea["first_line"]))
+                   "paste this caption and post (tip: on the post screen, tap the cover and pick the most dramatic "
+                   "frame; the video now starts straight on the hook):\n\n" + meta.get("tiktok_caption", idea["first_line"]))
     else:
         msg.append(f"❌ TikTok draft failed: {tt}")
     rv = meta.get("review") or {}
     if rv.get("final") is not None:              # creative standard 2: the independent critic's score
         msg.append(f"\n🧐 Critic: {rv['final']}/100" + (f" (draft {rv['draft']})" if rv.get("draft") is not None
                                                       else "") + (f": {rv['verdict']}" if rv.get("verdict") else ""))
+    cu = meta.get("claude") or {}
+    if cu.get("turns"):                          # how much of the Claude plan this video's writing used
+        msg.append(f"🧠 Claude: {len(cu.get('passes', []))} passes, {cu['turns']} turns, {cu['minutes']} min, "
+                   f"{cu['tokens'] / 1e6:.1f} M tokens (≈${cu['cost_equiv_usd']} at API prices; your plan, no bill)")
     used = Path(a.meta).parent / "audio" / "voice_used.txt"
     if used.exists() and not used.read_text().startswith("elevenlabs"):
         msg.append("\n🗣️ Heads up: ElevenLabs didn't work this time (out of credits?), so Brian narrated this one.")
