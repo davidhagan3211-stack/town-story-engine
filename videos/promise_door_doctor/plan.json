@@ -1,0 +1,2371 @@
+{
+ "cast": {
+  "red": "red",
+  "lily": "lily",
+  "doctor": "doctor"
+ },
+ "cover": {
+  "text": "I PROMISE... DOORS OPEN 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "lily",
+    "face": "terror",
+    "pose": "hands_on_face"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, saying \"I promise\" opens a door only you can see.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -20
+    ],
+    "lily": [
+     3,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0.2
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "scream",
+     "at": 0.2
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0.2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6,
+      -2,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       24,
+       -2,
+       0
+      ],
+      [
+       0.7,
+       6,
+       -2,
+       0
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     0.2,
+     0.6
+    ],
+    [
+     "sparkle",
+     0.0,
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0.0,
+     "on": [
+      "red",
+      "lily",
+      "prop:door"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.4,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "At the doctor's office, my little sister Lily was shaking like a leaf.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "lily": [
+     3,
+     1.5,
+     15
+    ],
+    "doctor": [
+     8.5,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 0.3
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.6,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "\"I promise it won't hurt,\" I said. Pop! A glowing door appeared.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "lily": [
+     3,
+     1.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "dx": -1,
+     "dy": 0,
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0,
+     "show": "w7"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "pop": "doors pop in with a sparkle and a boing"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.6,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Nobody else could see it.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "lily": [
+     3,
+     1.5,
+     15
+    ],
+    "doctor": [
+     8,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      6.6,
+      -2.5
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.6,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "\"I promise I'll hold your hand.\" Pop! Another door.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "lily": [
+     3,
+     1.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "yaw": 0,
+     "show": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "pop": "doors pop in with a sparkle"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.6,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "\"I promise I'll buy you cookies!\" Pop! Pop! Doors filled the whole room.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "lily": [
+     3,
+     1.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w9"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w9"
+    },
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "cookie",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -3.3,
+      -2.5,
+      0
+     ],
+     "yaw": 0,
+     "show": "w7"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      3.3,
+      -2.5,
+      0
+     ],
+     "yaw": 0,
+     "show": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w8",
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "pop": "doors pop in with a sparkle",
+    "room": "doors fill the doctor's office"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.6,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "Then the doors started pulling. One swung open and sucked me through. Slam!",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -1,
+     2,
+     -30
+    ],
+    "lily": [
+     4,
+     1.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -3.3,
+      0.8
+     ],
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "vanish",
+     "at": "w10"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "shock",
+     "at": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      0,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -3.3,
+      -2.5,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -3.3,
+       -2.5,
+       0
+      ],
+      [
+       "w5",
+       -3.3,
+       -2.5,
+       0
+      ],
+      [
+       "w6",
+       -3.3,
+       -2.5,
+       -100
+      ],
+      [
+       "w10",
+       -3.3,
+       -2.5,
+       -100
+      ],
+      [
+       "w10+0.2",
+       -3.3,
+       -2.5,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      3.3,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w10",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.6,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "I landed in a long hall of doors.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     12,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "drop",
+     "height": 9,
+     "at": 0.0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "dizzy",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -24,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -30,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -36,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": 1.4,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "not_shown": {
+    "landed": "he drops into the hall and lands with a thud"
+   }
+  },
+  {
+   "text": "Lily was here too, sliding across the floor toward the biggest door at the end.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     14,
+     180
+    ],
+    "lily": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "backwards",
+     "dist": 14,
+     "dur": 5,
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -22,
+      0
+     ],
+     "yaw": 0,
+     "scale": 3.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 2.8,
+     "on": "lily",
+     "size": "wide",
+     "height": "ground",
+     "az": 30
+    }
+   ]
+  },
+  {
+   "text": "I sprinted after her. I opened door after door. Empty. Empty. Empty.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     22,
+     180
+    ],
+    "lily": [
+     0,
+     -12,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -1,
+      0
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "backwards",
+     "dist": 6,
+     "dur": 6,
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -24,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -30,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -36,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -22,
+      0
+     ],
+     "yaw": 0,
+     "scale": 3.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -25
+    },
+    {
+     "at": "w6",
+     "on": "prop:door",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Lily screamed. Her shoes squeaked closer and closer to the dark.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     8,
+     180
+    ],
+    "lily": [
+     0,
+     -14,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "backwards",
+     "dist": 5,
+     "dur": 6,
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      0,
+      -2
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -22,
+      0
+     ],
+     "yaw": 0,
+     "scale": 3.0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 5
+    },
+    {
+     "at": 2.2,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "Then I saw the first door I ever made, and the truth hit me.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ],
+    "lily": [
+     0,
+     -14,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      -1.8,
+      -12
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -12,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    },
+    {
+     "at": 2.2,
+     "on": [
+      "red",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "A door only shuts for good when you keep the promise it came from.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     0,
+     0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      -1.8,
+      -12
+     ],
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -12,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 2.5,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    }
+   ]
+  },
+  {
+   "text": "So I dove and grabbed her hand.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -9,
+     0,
+     -90
+    ],
+    "lily": [
+     2,
+     0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -1.8,
+      0
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "turn",
+     "yaw": -15,
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -22,
+      0
+     ],
+     "yaw": 0,
+     "scale": 3.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"I promise I'll hold your hand!\" I held on tight. Click. One door shut.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -2,
+     0,
+     -15
+    ],
+    "lily": [
+     2,
+     0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hold_forward",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "grin",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -6,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w9"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w9",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w9",
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "\"Cookies, right now!\" I held out a cookie. Lily nibbled it. Click. Another door shut.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -2,
+     0,
+     -15
+    ],
+    "lily": [
+     2,
+     0,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "hold",
+     "item": "cookie",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "talk",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": "w5"
+    },
+    {
+     "who": "lily",
+     "do": "eat",
+     "item": "cookie",
+     "at": "w6",
+     "until": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -12,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w9"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w9",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The doors slammed one after another, all down the hall.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -2.5,
+     6,
+     180
+    ],
+    "lily": [
+     2.5,
+     4,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -2.5,
+      -10
+     ],
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      2.5,
+      -10
+     ],
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -18,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w2"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -24,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w3"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -8.5,
+      -30,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w4"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      4.5,
+      -36,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w5"
+    },
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -48,
+      0
+     ],
+     "yaw": 0,
+     "scale": 1.6
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.6
+    ],
+    [
+     "thud",
+     "w3",
+     0.6
+    ],
+    [
+     "thud",
+     "w4",
+     0.6
+    ],
+    [
+     "thud",
+     "w5",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": 1.6,
+     "on": "prop:door",
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    }
+   ]
+  },
+  {
+   "text": "Only one door was left, wide open, with the doctor's office inside.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -2.5,
+     2,
+     0
+    ],
+    "lily": [
+     2.5,
+     2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "point",
+     "xy": [
+      -1.8,
+      -10
+     ],
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -10,
+      0
+     ],
+     "yaw": 0,
+     "scale": 2.0
+    }
+   ],
+   "not_shown": {
+    "doctor": "the room beyond the door",
+    "office": "the room beyond the door"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 2.4,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "\"It won't hurt!\" I yelled. We dove through together.",
+   "set": "maze_hall",
+   "place": {
+    "red": [
+     -2.5,
+     6,
+     180
+    ],
+    "lily": [
+     2.5,
+     6,
+     180
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "run",
+     "to": [
+      -2.5,
+      -9
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "lily",
+     "do": "run",
+     "to": [
+      2.5,
+      -9
+     ],
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "vanish",
+     "at": "w8"
+    },
+    {
+     "who": "lily",
+     "do": "vanish",
+     "at": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      -1.8,
+      -18,
+      0
+     ],
+     "yaw": 0,
+     "scale": 2.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true
+    }
+   ]
+  },
+  {
+   "text": "The doctor smiled. \"All done!\" Lily blinked.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -2,
+     2,
+     -15
+    ],
+    "lily": [
+     3,
+     1.5,
+     15
+    ],
+    "doctor": [
+     8.5,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "neutral",
+     "at": "w5"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.6,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "\"That didn't hurt at all!\" Click. The last door shut forever.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "lily": [
+     3,
+     1.5,
+     15
+    ],
+    "doctor": [
+     8.5,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "wave",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "love",
+     "at": "w4"
+    },
+    {
+     "who": "doctor",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0,
+     "hide": "w6"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "lily",
+      "red"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "The hall melted away. We were back at the doctor's office, Lily grinning with her sticker.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "lily": [
+     3,
+     1.5,
+     15
+    ],
+    "doctor": [
+     8.5,
+     0,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "not_shown": {
+    "hall": "the hall melts away: we are back in the office",
+    "sticker": "a small sticker on her shirt"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 1.6,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    }
+   ]
+  },
+  {
+   "text": "In this town, I only promise what I can keep. The doors stay shut.",
+   "set": "doctor_office",
+   "place": {
+    "red": [
+     -3,
+     2,
+     -15
+    ],
+    "lily": [
+     3,
+     1.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "prop": "door_leaf",
+     "name": "door",
+     "pos": [
+      6.6,
+      -2.5,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "lily",
+      "prop:door"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 2.5,
+     "on": [
+      "red",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 20
+    }
+   ]
+  }
+ ]
+}
