@@ -16,6 +16,10 @@ on:
       mode:
         description: "new | old | both"
         default: new
+      draft_only:
+        description: "Stop after the draft pass (to study where its tokens go; a trace is always saved)"
+        type: boolean
+        default: false
 permissions:
   contents: read
 jobs:
@@ -30,6 +34,7 @@ jobs:
       NAME: ${{ inputs.name }}
       IDEA: ${{ inputs.idea }}
       MODE: ${{ matrix.mode }}
+      DRAFT_ONLY: ${{ inputs.draft_only }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
     steps:
       - uses: actions/checkout@v5
@@ -65,7 +70,10 @@ jobs:
           else
             python3 bot/prompts.py draft bot_out/idea.json "$NAME"
             python3 bot/claude_pass.py draft bot_out/prompt_draft.md --turns 200 --save-session bot_out/session \
-              --result bot_out/draft.log || true
+              --result bot_out/draft.log --trace bot_out/trace_draft.jsonl || true
+            python3 bot/trace_report.py bot_out/trace_draft.jsonl | tee bot_out/trace_draft.txt || true
+          fi
+          if [ "$MODE" != old ] && [ "$DRAFT_ONLY" != true ]; then
             python3 bot/prompts.py critic "$NAME"
             python3 bot/claude_pass.py critic bot_out/prompt_critic.md --turns 6 --tools Read --result bot_out/critic.log || true
             python3 bot/prompts.py review bot_out/critic.log bot_out/review_draft.json || true

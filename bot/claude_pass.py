@@ -43,8 +43,10 @@ def main():
     ap.add_argument("--model")
     ap.add_argument("--tools")
     ap.add_argument("--result")
+    ap.add_argument("--trace")      # every message (stream-json): tool calls, files read, context per turn
     a = ap.parse_args()
-    cmd = ["claude", "-p", Path(a.prompt_file).read_text(), "--output-format", "json", "--max-turns", a.turns]
+    cmd = ["claude", "-p", Path(a.prompt_file).read_text(), "--max-turns", a.turns]
+    cmd += ["--output-format", "stream-json", "--verbose"] if a.trace else ["--output-format", "json"]
     if a.tools is not None:
         # headless: tools outside --allowedTools are refused (nobody can approve them)
         cmd += ["--allowedTools", a.tools] if a.tools else ["--disallowedTools", "Bash,Edit,Write,Read,Glob,Grep,"
@@ -64,9 +66,16 @@ def main():
     t0 = time.time()
     r = subprocess.run(cmd, capture_output=True, text=True)
     secs = time.time() - t0
-    try:
-        d = json.loads(r.stdout.strip().splitlines()[-1]) if r.stdout.strip() else {}
-    except ValueError:
+    d = {}
+    if a.trace:
+        Path(a.trace).write_text(r.stdout)
+    for line in reversed(r.stdout.strip().splitlines()):    # json: one line; stream-json: the "result" event is last
+        try:
+            d = json.loads(line)
+        except ValueError:
+            continue
+        if d.get("type", "result") == "result":
+            break
         d = {}
     text = d.get("result") or r.stdout or ""
     if not d:
