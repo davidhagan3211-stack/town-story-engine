@@ -163,6 +163,13 @@ def main():
                     reply = int(t); break
                 if t in {"skip", "new"}:
                     reply = t; break
+                if t.startswith("/video"):                # /videos works here too, then keep waiting
+                    try:
+                        import videos
+                        videos.command(text)
+                    except Exception as e:  # noqa: BLE001 - never disturb the pick
+                        print(f"/videos failed: {e}")
+                    continue
                 tg.send('Reply with a number 1-5, "new" or "skip".')
             tg._call("getUpdates", offset=offset, timeout=0)       # mark the reply as read
             if reply == "skip":

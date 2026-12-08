@@ -2,6 +2,7 @@
 
     python bot/tg.py send "text"        send a message to TELEGRAM_CHAT_ID
     python bot/tg.py chats              list chats that messaged the bot (to find the chat ID)
+    send_video(path_or_file_id, caption) a playable, saveable MP4 (returns Telegram's file_id for re-sending)
 
 Needs TELEGRAM_BOT_TOKEN (and TELEGRAM_CHAT_ID for send/replies).
 """
@@ -39,6 +40,52 @@ def send(text):
     text = PREFIX + text
     for i in range(0, len(text), 4000):           # Telegram's limit is 4096 characters
         _call("sendMessage", chat_id=chat, text=text[i:i + 4000], disable_web_page_preview="true")
+
+
+def send_video(video, caption, width=None, height=None, duration=None, thumb=None):
+    """Send an MP4 as a playable video (iPhone: tap and hold or Share -> Save Video). `video` is a file path or a
+    file_id from an earlier send (instant, no upload). Returns the file_id. Bots may upload at most 50 MB."""
+    import mimetypes
+    import uuid
+    from pathlib import Path
+    fields = {"chat_id": os.environ["TELEGRAM_CHAT_ID"], "caption": (PREFIX + caption)[:1024],
+              "supports_streaming": "true"}
+    for k, v in (("width", width), ("height", height), ("duration", duration)):
+        if v:
+            fields[k] = str(int(v))
+    files = {}
+    if Path(str(video)).is_file():
+        files["video"] = Path(video)
+    else:
+        fields["video"] = str(video)
+    if thumb and Path(thumb).is_file():
+        files["thumbnail"] = Path(thumb)
+    boundary = uuid.uuid4().hex
+    body = b""
+    for k, v in fields.items():
+        body += f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+    for k, path in files.items():
+        ctype = mimetypes.guess_type(path.name)[0] or "application/octet-stream"
+        body += (f'--{boundary}\r\nContent-Disposition: form-data; name="{k}"; filename="{path.name}"\r\n'
+                 f"Content-Type: {ctype}\r\n\r\n").encode() + path.read_bytes() + b"\r\n"
+    body += f"--{boundary}--\r\n".encode()
+    token = os.environ["TELEGRAM_BOT_TOKEN"]
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendVideo", data=body,
+                                 headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+    last = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                res = json.load(r)["result"]
+                return (res.get("video") or res.get("document") or {}).get("file_id")
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}: {e.read()[:200]!r}"
+            if e.code in (400, 401, 403, 404, 413):
+                break
+        except (urllib.error.URLError, TimeoutError) as e:
+            last = str(e)
+        time.sleep(10 * (attempt + 1))
+    raise RuntimeError(f"Telegram sendVideo failed: {last}")
 
 
 def skip_old_updates():

@@ -1,0 +1,49 @@
+# Answers /videos on Telegram between the 08:00/16:00 picks (the daily bot only reads Telegram while it waits for
+# your pick). Every 10 minutes it reads the bot for up to ~9 minutes, and steps aside at once whenever a
+# daily-short run is starting or running, because Telegram lets only one program read a bot at a time.
+# Free: public repo, standard runner. Only /videos is acted on; other messages are ignored.
+name: telegram-commands
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      send:
+        description: "Test: send video number N of the /videos list now (blank = just listen)"
+        default: ""
+concurrency:
+  group: telegram-commands
+  cancel-in-progress: false
+permissions:
+  contents: write              # saves Telegram's file id in videos/<name>/published.json (instant re-sends)
+  actions: read                # reads the video artifacts and whether daily-short is running
+jobs:
+  listen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - name: Test send (by hand)
+        if: inputs.send != ''
+        env:
+          N: ${{ inputs.send }}
+        run: |
+          [[ "$N" =~ ^[0-9]+$ ]] || { echo "::error::send must be a number"; exit 1; }
+          python3 bot/videos.py command "/videos $N"
+      - name: Read /videos for ~9 minutes
+        if: inputs.send == ''
+        run: python3 bot/listen.py --minutes 9
+      - name: Save new Telegram file ids
+        if: always()
+        run: |
+          git add videos/*/published.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "telegram: video file ids"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done

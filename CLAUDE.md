@@ -29,6 +29,17 @@ Logins reused: YouTube from the user's `youtube-bot` repo (its schedule is switc
 the secret with `GH_SECRETS_TOKEN`). Secrets are set from git-ignored `keys.env`, never printed. Test:
 `gh workflow run daily-short.yml [-f idea="..."] [-f quality=preview] [-f upload=false]`.
 
+**Telegram video delivery (user, 2026-12-08; delivery only, production unchanged):** after every successful public
+upload `bot/publish.py` calls `bot/videos.py deliver`: an iPhone-safe copy (H.264 High 4.1, yuv420p, 30 fps, AAC,
++faststart, two-pass to < 30 MB; 720x1280 only if a long video would need < 2.3 Mb/s) is sent as a playable video
+with the YouTube link, title, runtime and cost ($0 cash + ElevenLabs credits estimated at 0.44/character, 0 when the
+Microsoft voice stood in). YouTube always gets the original file. The copy is kept as the 90-day artifact
+`tg-<name>`; `videos/<name>/published.json` records the link, runtime, cost and Telegram file_id (instant re-sends).
+**/videos** lists the last 15, `/videos N` sends one (file_id, else `tg-`, else the 30-day `video-` artifact
+re-encoded). It is answered by `telegram-commands.yml` (every 10 min, `bot/listen.py`, steps aside whenever a
+daily-short run is starting or running so it never takes a pick reply) and by `pick.py` while it waits. Test:
+`gh workflow run telegram-commands.yml -f send=1`.
+
 **How the cloud render works** (`.github/workflows/render.yml`, helpers in `.github/ci/`, shared setup in
 `.github/actions/setup/`):
 1. `prepare` (~1.5 min): the voice (the bot's, handed over as the artifact `voice-<name>`; a manual render's

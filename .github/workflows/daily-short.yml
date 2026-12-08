@@ -53,6 +53,9 @@ jobs:
   pick:
     runs-on: ubuntu-24.04
     timeout-minutes: 280        # up to 4 lists ("new") x 60 min
+    permissions:
+      contents: read
+      actions: read             # /videos while waiting: earlier videos' files are artifacts
     outputs:
       skip: ${{ steps.gate.outputs.go == 'false' && 'true' || steps.pick.outputs.skip }}
       name: ${{ steps.pick.outputs.name }}
@@ -89,6 +92,7 @@ jobs:
           IDEA_NAME: ${{ inputs.name }}
           WAIT: ${{ inputs.wait_minutes || '60' }}
           SLOT: ${{ steps.gate.outputs.slot }}
+          GH_TOKEN: ${{ github.token }}
         run: python3 bot/pick.py --out bot_out/idea.json --wait-minutes "$WAIT" --slot "$SLOT" --idea "$IDEA" --name "$IDEA_NAME"
 
       - uses: actions/upload-artifact@v4
@@ -203,7 +207,7 @@ jobs:
   publish:
     needs: [pick, write, render]
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 45          # + the iPhone copy for Telegram (two-pass encode, a few minutes)
     permissions:
       contents: write
     env:
@@ -223,7 +227,14 @@ jobs:
           name: bot-idea
           path: bot_out/
 
-      - name: YouTube (public) + TikTok drafts + log + Telegram
+      - name: FFmpeg (the Telegram copy of the video)
+        if: github.event_name == 'schedule' || inputs.upload
+        run: |
+          command -v ffmpeg >/dev/null && exit 0
+          for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && exit 0; sleep 15; done
+          echo "::warning::no ffmpeg: the video can't be sent to Telegram this time (the upload is unaffected)"
+
+      - name: YouTube (public) + TikTok drafts + log + Telegram (the MP4 + link)
         if: github.event_name == 'schedule' || inputs.upload
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -234,6 +245,16 @@ jobs:
           TIKTOK_REFRESH_TOKEN: ${{ secrets.TIKTOK_REFRESH_TOKEN }}
           GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
         run: python3 bot/publish.py --video bot_out/out.mp4 --idea bot_out/idea.json --meta "videos/$NAME/meta.json"
+
+      - name: Keep the Telegram copy 90 days (for /videos)
+        if: (github.event_name == 'schedule' || inputs.upload) && hashFiles('bot_out/tg/*.mp4') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: tg-${{ needs.pick.outputs.name }}
+          path: |
+            bot_out/tg/*.mp4
+            bot_out/tg/cover.jpg
+          retention-days: 90
 
       - name: Test run without uploading
         if: github.event_name != 'schedule' && !inputs.upload
@@ -255,6 +276,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add used_ideas.txt
+          [ -f "videos/$NAME/published.json" ] && git add "videos/$NAME/published.json"
           git diff --cached --quiet && exit 0
           git commit -q -m "used ideas: $NAME"
           for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done

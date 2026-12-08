@@ -155,6 +155,10 @@ def main():
 
     yt_ok, yt = results["YouTube"]
     yt, thumb = yt if yt_ok else (yt, "")
+    sent = None
+    if yt_ok:                       # the MP4 itself on Telegram (iPhone-safe copy under 30 MB); never fails the upload
+        import videos
+        sent = videos.deliver(idea["name"], video, yt, title, ROOT / "bot_out" / "tg")
     tt_ok, tt = results["TikTok"]
     run = f"{os.environ.get('GITHUB_SERVER_URL', '')}/{os.environ.get('GITHUB_REPOSITORY', '')}/actions/runs/" \
           f"{os.environ.get('GITHUB_RUN_ID', '')}"
@@ -174,7 +178,12 @@ def main():
     used = Path(a.meta).parent / "audio" / "voice_used.txt"
     if used.exists() and not used.read_text().startswith("elevenlabs"):
         msg.append("\n🗣️ Heads up: ElevenLabs didn't work this time (out of credits?), so Brian narrated this one.")
-    msg.append(f"\nThe video file is also in the run for 30 days: {run}")
+    if sent and sent.get("sent"):
+        msg.append(f"\n📥 The MP4 is above ({sent['mb']} MB, {videos.runtime(sent['duration'])}, iPhone-ready). "
+                   f"Cost: {sent['cost']}. /videos lists earlier ones.")
+    elif sent:
+        msg.append(f"\n⚠️ Couldn't send the MP4 here ({sent.get('error', '')[:120]}); /videos tries again later.")
+    msg.append(f"\nThe full-quality file is also in the run for 30 days: {run}")
     tg.send("\n".join(msg))
     sys.exit(0 if (yt_ok or tt_ok) else 1)
 
