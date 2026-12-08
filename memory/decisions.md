@@ -1,5 +1,6 @@
 # Decisions (newest first; one line each; the user's words in quotes where it matters)
 
+- 2026-12-08 [ATW] Draft pass: guides + inventories inlined by bot/prompts.py pack(), no engine edits, tools dropped: draft 22 turns/1.42M -> 5 turns/0.33M; whole writing 1.18M -> 0.76M, critic 58 (same range). On the branch; main awaits the user's OK.
 - 2026-12-08 [ATW] v3 merged to main after tests (render lie_hair: hook at frame 0; dry run: -18% tokens, same critic score).
 - 2026-12-08 [all] Project memory system: slim root CLAUDE.md + folder CLAUDE.md + `memory/` + `recall.py`; Obsidian not adopted (see README.md).
 - 2026-12-08 [ATW] No 1.5 s cover card: frame 0 is the animated hook with narration and sound; cover.jpg kept as thumbnail only.
