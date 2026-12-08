@@ -37,8 +37,8 @@ def token():
     or YT_ANALYTICS_REFRESH_TOKEN from youtube_auth.py --analytics), else the upload login (public numbers only)."""
     if all(os.environ.get(k) for k in ("ATW_ANALYTICS_REFRESH_TOKEN", "ATW_ANALYTICS_CLIENT_ID",
                                        "ATW_ANALYTICS_CLIENT_SECRET")):    # the iPhone login (analytics_connect.py)
-        cid, csec, rt = (os.environ["ATW_ANALYTICS_CLIENT_ID"], os.environ["ATW_ANALYTICS_CLIENT_SECRET"],
-                         os.environ["ATW_ANALYTICS_REFRESH_TOKEN"])
+        cid, csec, rt = (os.environ[k].strip() for k in ("ATW_ANALYTICS_CLIENT_ID", "ATW_ANALYTICS_CLIENT_SECRET",
+                                                          "ATW_ANALYTICS_REFRESH_TOKEN"))
     else:
         cid, csec = os.environ["YT_CLIENT_ID"], os.environ["YT_CLIENT_SECRET"]
         rt = os.environ.get("YT_ANALYTICS_REFRESH_TOKEN") or os.environ["YT_REFRESH_TOKEN"]

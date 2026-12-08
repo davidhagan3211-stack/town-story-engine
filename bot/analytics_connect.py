@@ -209,10 +209,13 @@ def preflight(cid):
     if problems:
         return problems
     s, body = http(REDIRECT)
-    if s != 200 or INFO.decode() not in body.decode("utf-8", "replace"):
+    if s != 200 or b"minute-mayhem-oauth" not in body:
         problems.append(f"the callback page isn't online (HTTP {s})")
+    if not cid.endswith(".apps.googleusercontent.com") or " " in cid:
+        problems.append("ATW_ANALYTICS_CLIENT_ID doesn't look like a Client ID (it should end in "
+                        "\".apps.googleusercontent.com\"; maybe the secret was pasted there, or extra text was copied)")
     s, body = http(Session(cid).url())
-    text = body.decode("utf-8", "replace")
+    text = body.decode("utf-8", "replace") if s >= 400 else ""
     for key, why in (("redirect_uri_mismatch", f"the Google client doesn't list the callback {REDIRECT}"),
                      ("invalid_client", "Google doesn't recognise ATW_ANALYTICS_CLIENT_ID"),
                      ("deleted_client", "that Google client was deleted"),
@@ -223,7 +226,8 @@ def preflight(cid):
 
 
 def main():
-    cid, csec = os.environ.get("ATW_ANALYTICS_CLIENT_ID", ""), os.environ.get("ATW_ANALYTICS_CLIENT_SECRET", "")
+    cid = os.environ.get("ATW_ANALYTICS_CLIENT_ID", "").strip()
+    csec = os.environ.get("ATW_ANALYTICS_CLIENT_SECRET", "").strip()
     problems = preflight(cid)
     if problems:
         tg("📈 YouTube Analytics: not ready to connect yet\n- " + "\n- ".join(problems) +
