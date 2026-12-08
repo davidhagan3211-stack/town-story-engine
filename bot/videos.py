@@ -34,7 +34,21 @@ CREDITS_PER_CHAR = 0.44      # what ElevenLabs bills this account per character 
 
 
 # ---------------------------------------------------------------- the iPhone copy
+def need_ffmpeg():
+    """GitHub's ubuntu-24.04 runners no longer ship FFmpeg: install it the first time a video is touched."""
+    if shutil.which("ffprobe") and shutil.which("ffmpeg"):
+        return
+    print("installing FFmpeg ...")
+    for _ in range(3):
+        r = subprocess.run("sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "
+                           "ffmpeg >/dev/null", shell=True)
+        if r.returncode == 0 and shutil.which("ffprobe"):
+            return
+    raise RuntimeError("FFmpeg could not be installed")
+
+
 def probe(path):
+    need_ffmpeg()
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height:format=duration",
                         "-of", "json", str(path)], capture_output=True, text=True, check=True)
     d = json.loads(r.stdout)
@@ -46,6 +60,7 @@ def probe(path):
 def phone_copy(src, out, target_mb=TARGET_MB):
     """Re-encode once, always (the render joins the cover and the story by stream copy; a fresh single encode is
     the safest file for the iPhone), sized to fit under target_mb."""
+    need_ffmpeg()
     info = probe(src)
     dur = max(info["duration"], 1.0)
     audio_k = 128
@@ -73,6 +88,7 @@ def phone_copy(src, out, target_mb=TARGET_MB):
 
 def thumb(video, out, cover=None):
     """Telegram's preview picture: <= 320 px, JPEG (the cover when there is one, else frame 0)."""
+    need_ffmpeg()
     src = ["-i", str(cover)] if cover and Path(cover).exists() else ["-i", str(video), "-frames:v", "1"]
     r = subprocess.run(["ffmpeg", "-v", "error", "-y"] + src + ["-vf", "scale=180:320", "-q:v", "5", str(out)])
     return out if r.returncode == 0 else None
