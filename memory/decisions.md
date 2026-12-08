@@ -9,3 +9,4 @@
 - 2026-12-08 [ATW] Creative standard 2, "retention first": 0-2 s scroll-stopper, varied camera (variety_check), 2-4 word captions, stronger endings.
 - 2026-12-08 [ATW] Telegram delivery after every public upload: iPhone MP4 < 30 MB + link + title + runtime + cost; `/videos`.
 - 2026-12-01 [ATW] Voice files never committed; YouTube uploads public.
+2026-12-08 [ATW] YouTube Analytics is connected from the iPhone (analytics-connect.yml + bot/analytics_connect.py, reusing MM's Web client + survive-shorts docs/oauth/ + ntfy.sh): read-only login saved as ATW_ANALYTICS_REFRESH_TOKEN after the channel id matches the upload login; guide ANALYTICS_IPHONE.md.

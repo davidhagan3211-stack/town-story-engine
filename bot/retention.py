@@ -33,12 +33,17 @@ ANALYTICS = "https://www.googleapis.com/auth/yt-analytics.readonly"
 
 
 def token():
-    """The read-only analytics login (YT_ANALYTICS_REFRESH_TOKEN, youtube_auth.py --analytics) when it exists,
-    else the upload login (which can only read public numbers)."""
-    rt = os.environ.get("YT_ANALYTICS_REFRESH_TOKEN") or os.environ["YT_REFRESH_TOKEN"]
+    """The read-only analytics login when it exists (ATW_ANALYTICS_* from the iPhone sign-in, analytics_connect.py;
+    or YT_ANALYTICS_REFRESH_TOKEN from youtube_auth.py --analytics), else the upload login (public numbers only)."""
+    if all(os.environ.get(k) for k in ("ATW_ANALYTICS_REFRESH_TOKEN", "ATW_ANALYTICS_CLIENT_ID",
+                                       "ATW_ANALYTICS_CLIENT_SECRET")):    # the iPhone login (analytics_connect.py)
+        cid, csec, rt = (os.environ["ATW_ANALYTICS_CLIENT_ID"], os.environ["ATW_ANALYTICS_CLIENT_SECRET"],
+                         os.environ["ATW_ANALYTICS_REFRESH_TOKEN"])
+    else:
+        cid, csec = os.environ["YT_CLIENT_ID"], os.environ["YT_CLIENT_SECRET"]
+        rt = os.environ.get("YT_ANALYTICS_REFRESH_TOKEN") or os.environ["YT_REFRESH_TOKEN"]
     _, _, t = http("https://oauth2.googleapis.com/token", {
-        "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
-        "refresh_token": rt, "grant_type": "refresh_token"})
+        "client_id": cid, "client_secret": csec, "refresh_token": rt, "grant_type": "refresh_token"})
     _, _, info = http("https://oauth2.googleapis.com/tokeninfo?access_token=" + t["access_token"])
     return t["access_token"], set((info.get("scope") or "").split())
 
@@ -307,7 +312,7 @@ def main():
     diag = diagnosis(good, base) if have else ""
     lessons = claude_lessons(good, have, diag) if "--no-claude" not in sys.argv else "- (skipped)"
     note = "" if have else ("\n> Retention curves need the YouTube Analytics permission (yt-analytics.readonly): "
-                            "run `python3 bot/youtube_auth.py --analytics` once. Until then, ranked by views.\n")
+                            "connect it from the iPhone (ANALYTICS_IPHONE.md). Until then, ranked by views.\n")
     base_txt = ("\nChannel average (judged videos): " + ", ".join(f"{k} {v}" for k, v in base.items()) + "\n"
                 if have and judged else "")
     md = (f"# What our real YouTube numbers say ({date.today().isoformat()})\n\nMade by bot/retention.py; read by "

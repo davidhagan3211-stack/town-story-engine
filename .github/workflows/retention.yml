@@ -25,6 +25,9 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       YT_ANALYTICS_REFRESH_TOKEN: ${{ secrets.YT_ANALYTICS_REFRESH_TOKEN }}   # read-only (youtube_auth.py --analytics)
+      ATW_ANALYTICS_CLIENT_ID: ${{ secrets.ATW_ANALYTICS_CLIENT_ID }}           # read-only iPhone login
+      ATW_ANALYTICS_CLIENT_SECRET: ${{ secrets.ATW_ANALYTICS_CLIENT_SECRET }}   # (analytics_connect.py)
+      ATW_ANALYTICS_REFRESH_TOKEN: ${{ secrets.ATW_ANALYTICS_REFRESH_TOKEN }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
