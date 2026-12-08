@@ -20,12 +20,12 @@ from pathlib import Path
 USAGE = Path("bot_out/usage.jsonl")
 
 
-def record(name, d, secs):
+def record(name, d, secs, prior=0.0):
     u = d.get("usage") or {}
     rec = {"pass": name, "turns": d.get("num_turns"), "seconds": round(secs),
            "input": u.get("input_tokens", 0), "cache_write": u.get("cache_creation_input_tokens", 0),
            "cache_read": u.get("cache_read_input_tokens", 0), "output": u.get("output_tokens", 0),
-           "cost_equiv_usd": round(float(d.get("total_cost_usd") or 0), 4),
+           "cost_equiv_usd": round(max(0.0, float(d.get("total_cost_usd") or 0) - prior), 4),
            "models": sorted((d.get("modelUsage") or {}).keys()), "error": bool(d.get("is_error"))}
     USAGE.parent.mkdir(exist_ok=True)
     with USAGE.open("a") as f:
@@ -53,10 +53,14 @@ def main():
         cmd += ["--dangerously-skip-permissions"]
     if a.model:
         cmd += ["--model", a.model]
+    prior = 0.0
     if a.resume:
         sid = Path(a.resume).read_text().strip() if Path(a.resume).exists() else ""
         if sid:
             cmd += ["--resume", sid]
+            # a resumed session reports its cumulative cost: count only this pass (measured 2026-12-08)
+            pc = Path(a.resume + ".cost")
+            prior = float(pc.read_text()) if pc.exists() else 0.0
     t0 = time.time()
     r = subprocess.run(cmd, capture_output=True, text=True)
     secs = time.time() - t0
@@ -71,7 +75,8 @@ def main():
         Path(a.result).write_text(text)
     if a.save_session and d.get("session_id"):
         Path(a.save_session).write_text(d["session_id"])
-    rec = record(a.name, d, secs)
+        Path(a.save_session + ".cost").write_text(str(d.get("total_cost_usd") or 0))
+    rec = record(a.name, d, secs, prior)
     print("\n".join(text.strip().splitlines()[-6:]))
     print("usage:", json.dumps(rec))
     if not d.get("num_turns"):                  # never started (e.g. the session to resume was not found)

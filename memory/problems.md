@@ -11,3 +11,5 @@
 - [ATW] Retention report ranks by views only -> the upload login lacks the yt-analytics scope -> analytics login (decisions).
 - [ATW] Retention "weak spots" were noise from the natural tail -> rank by excess loss over the median, one per beat.
 - [ATW] download.blender.org answers 403 to CI -> Blender 5.2.5 pinned + cached in the setup action, mirrors as fallback.
+- [ATW] A resumed Claude session's total_cost_usd is cumulative -> the final pass looked 2.6x dearer than it was ->
+  `bot/claude_pass.py` saves the cost next to the session file and subtracts it (2026-12-08).
