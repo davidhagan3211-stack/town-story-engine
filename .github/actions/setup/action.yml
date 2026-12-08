@@ -23,6 +23,14 @@ runs:
         cache: pip
         cache-dependency-path: requirements.txt
 
+    # The .deb files are cached by GitHub (2026-12-08: Ubuntu's mirror was so slow that installing FFmpeg ate a
+    # whole 60-minute render job). Same packages from the same archive: the cache only skips the downloads.
+    - name: Cached system packages
+      uses: actions/cache@v4
+      with:
+        path: ~/apt-debs
+        key: apt-debs-${{ runner.os }}-noble-blender-${{ inputs.blender }}-v1
+
     - name: System packages
       shell: bash
       run: |
@@ -31,8 +39,15 @@ runs:
           PKGS="$PKGS xvfb libgl1 libegl1 libglx-mesa0 libxi6 libxxf86vm1 libxfixes3 libxrender1 \
                 libxkbcommon0 libsm6 libxkbcommon-x11-0"
         fi
-        sudo apt-get update -q
-        sudo apt-get install -y -q --no-install-recommends $PKGS
+        mkdir -p ~/apt-debs
+        if ls ~/apt-debs/*.deb >/dev/null 2>&1; then
+          sudo cp ~/apt-debs/*.deb /var/cache/apt/archives/
+          echo "$(ls ~/apt-debs/*.deb | wc -l) cached packages"
+        fi
+        APT="sudo apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o DPkg::Lock::Timeout=120"
+        $APT update -q
+        $APT install -y -q --no-install-recommends $PKGS
+        cp /var/cache/apt/archives/*.deb ~/apt-debs/ 2>/dev/null || true
 
     - name: Python packages
       shell: bash
