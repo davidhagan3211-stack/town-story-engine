@@ -1,0 +1,13 @@
+# Known problems and fixes (symptom -> cause -> fix -> where)
+
+- [all] Bot production fails with usage_limit_reached -> the shared Claude 5-hour limit (user sessions, tests, three
+  channels) -> run heavy tests away from 08:00/09:00/14:00/16:00; MM pauses and resumes (`claude_run.py`); ATW fails the slot.
+- [all] Workflow file unparseable ("No jobs were run") -> unquoted `: ` in a one-line `run:` -> use `run: |`; run actionlint.
+- [all] workflow_dispatch on a branch fails -> the workflow file must also exist on main.
+- [ATW] ubuntu-24.04 runners have no FFmpeg; apt mirrors can hang 15-50 min -> apt .deb cache (actions/cache) +
+  Acquire retries/timeouts in `.github/actions/setup`; Telegram delivery installs FFmpeg lazily AFTER the upload
+  (`bot/videos.py need_ffmpeg`), so a slow mirror never blocks publishing.
+- [ATW] Static FFmpeg download from GitHub releases was refused by the session's safety check -> use Ubuntu's apt package.
+- [ATW] Retention report ranks by views only -> the upload login lacks the yt-analytics scope -> analytics login (decisions).
+- [ATW] Retention "weak spots" were noise from the natural tail -> rank by excess loss over the median, one per beat.
+- [ATW] download.blender.org answers 403 to CI -> Blender 5.2.5 pinned + cached in the setup action, mirrors as fallback.
