@@ -114,6 +114,7 @@ jobs:
       target: ${{ steps.verify.outputs.target }}
     env:
       NAME: ${{ needs.pick.outputs.name }}
+      DROP: WebFetch,WebSearch,Task,TodoWrite,NotebookEdit   # tools the writer never needs (smaller context per turn)
     steps:
       - uses: actions/checkout@v5
         with:
@@ -140,7 +141,7 @@ jobs:
           # Creative standard 2, optimised (user, 2026-12-08): ONE writer session (draft, then the critic's review,
           # then final) + an inline critic. bot/claude_pass.py logs every pass's real usage to bot_out/usage.jsonl.
           python3 bot/prompts.py draft bot_out/idea.json "$NAME"
-          python3 bot/claude_pass.py draft bot_out/prompt_draft.md --turns 200 --save-session bot_out/session \
+          python3 bot/claude_pass.py draft bot_out/prompt_draft.md --turns 200 --save-session bot_out/session --drop "$DROP" \
             --result bot_out/claude_draft.log || true
           if [ -f "$D/plan.json" ]; then
             python3 bot/prompts.py critic "$NAME"
@@ -151,11 +152,11 @@ jobs:
           python3 bot/prompts.py final bot_out/idea.json "$NAME" bot_out/review_draft.json
           rc=2
           if [ -s bot_out/session ]; then
-            python3 bot/claude_pass.py final bot_out/prompt_final.md --turns 300 --resume bot_out/session \
+            python3 bot/claude_pass.py final bot_out/prompt_final.md --turns 300 --resume bot_out/session --drop "$DROP" \
               --result bot_out/claude.log && rc=0 || rc=$?
           fi
           if [ "$rc" = 2 ]; then                 # the draft session couldn't be resumed: a fresh session, whole guide
-            python3 bot/claude_pass.py final_fresh bot_out/prompt_final_full.md --turns 300 --result bot_out/claude.log || true
+            python3 bot/claude_pass.py final_fresh bot_out/prompt_final_full.md --turns 300 --drop "$DROP" --result bot_out/claude.log || true
           fi
           # the final score: one turn, no tools (recorded with the video; never blocks the upload)
           if python3 bot/prompts.py critic "$NAME"; then

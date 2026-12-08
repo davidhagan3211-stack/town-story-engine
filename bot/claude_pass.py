@@ -43,6 +43,7 @@ def main():
     ap.add_argument("--model")
     ap.add_argument("--tools")
     ap.add_argument("--result")
+    ap.add_argument("--drop", help="tools to remove from the session, e.g. WebFetch,WebSearch,Task")
     ap.add_argument("--trace")      # every message (stream-json): tool calls, files read, context per turn
     a = ap.parse_args()
     cmd = ["claude", "-p", Path(a.prompt_file).read_text(), "--max-turns", a.turns]
@@ -52,7 +53,7 @@ def main():
         cmd += ["--allowedTools", a.tools] if a.tools else ["--disallowedTools", "Bash,Edit,Write,Read,Glob,Grep,"
                                                              "WebFetch,WebSearch,Task,NotebookEdit"]
     else:
-        cmd += ["--dangerously-skip-permissions"]
+        cmd += ["--dangerously-skip-permissions"] + (["--disallowedTools", a.drop] if a.drop else [])
     if a.model:
         cmd += ["--model", a.model]
     prior = 0.0

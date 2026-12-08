@@ -26,17 +26,25 @@ The video is made in two steps so a harsh, independent critic sees it before any
 
 In the final phase the folder already holds the draft; change it in place (`make_video.py new` keeps plan.json:
 write the new script.txt yourself if you rewrite lines, and keep plan.json's beat texts identical to it).
-Work efficiently (the bot runs on a shared Claude usage limit): read each guide once, don't re-read files you have
-already read, and batch your edits to plan.json.
+Work efficiently (the bot runs on a shared Claude usage limit; every turn re-sends everything so far):
+- Everything you need to read is in the **reference pack** at the end of this message. Don't open those files, list
+  the repo, or grep/read engine source (`bounce/`, `make_video.py`) to discover features.
+- **Never change engine code** (anything under `bounce/` except your own `bounce/clips/{name}/`, `make_video.py`,
+  `assets/`): the render job draws from a fresh checkout, so an engine edit never reaches the video. If the premise
+  needs something the engine can't draw, stage it with documented features (props, scale tools, camera, reactions).
+- Write `script.txt` and the whole `plan.json` in ONE step (one file write or one small generator script), then run
+  `python bounce/tools/variety_check.py bounce/clips/{name}/plan.json` (and `check` in the final phase) and fix every
+  problem it lists in one batch. Aim for well under 10 turns.
 
 ## Do this
 
 Follow `.claude/commands/new-short.md` **steps 2, 3 and 4** (the script, staging `plan.json`, then voice and check),
 with all their rules **except where the creative standard below overrides them** (the "full circle" ending is now
-one option, not a must). Read the files they point to before you start: the `town-story-scripts` skill, the
-`make-town-video` skill step 3, `bounce/STORY_PIPELINE.md` (whole file), the `bounce/tools/plan_story.py`
-docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a finished example, and read
-`bot/lessons.md` (what the real YouTube retention of earlier videos taught us) if it exists. Lessons refine the creative standard below; where one contradicts it (e.g. "don't spend effort on the camera"), the standard wins.
+one option, not a must). The files they point to are in the reference pack below, verbatim: the
+`town-story-scripts` skill, the `make-town-video` skill step 3, `bounce/STORY_PIPELINE.md` (whole file), the
+`bounce/tools/plan_story.py` docstring, `examples/demo/plan.json`, part of `videos/lie_hair/` as a finished example,
+the cast, sets, faces, sound effects, the picture words `check` enforces, and `bot/lessons.md` (what the real
+YouTube retention of earlier videos taught us). Lessons refine the creative standard below; where one contradicts it (e.g. "don't spend effort on the camera"), the standard wins.
 
 ## Creative standard 2 (user, 2026-12-08): retention first
 

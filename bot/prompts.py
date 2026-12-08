@@ -29,8 +29,68 @@ def lessons(limit=4000):
     return (t[a:] if a >= 0 else t)[:limit]
 
 
+def _section(text, start, stop):
+    a = text.find(start)
+    if a < 0:
+        return ""
+    b = text.find(stop, a + len(start))
+    return text[a:b if b > 0 else None].strip()
+
+
+def pack():
+    """The writer's reference pack, built by code (optimised 2026-12-08, measured: the draft spent ~10 of 22 turns
+    reading guides, scanning engine source and listing assets, and every later turn carried all of it again).
+    The guides are included verbatim; the inventories are generated, so they are always current."""
+    import ast
+    import subprocess
+    R = ROOT
+    rd = lambda p: (R / p).read_text() if (R / p).exists() else ""
+    parts = []
+    add = lambda title, body: body and parts.append(f"### {title}\n\n{body.strip()}\n")
+    add("`.claude/commands/new-short.md`", rd(".claude/commands/new-short.md"))
+    add("`town-story-scripts` skill", rd(".claude/skills/town-story-scripts/SKILL.md"))
+    add("`make-town-video` skill, step 3", _section(rd(".claude/skills/make-town-video/SKILL.md"), "## 3.", "\n## 4."))
+    add("`bounce/STORY_PIPELINE.md` (whole file)", rd("bounce/STORY_PIPELINE.md"))
+    add("`bounce/tools/plan_story.py` docstring (the plan.json format)",
+        ast.get_docstring(ast.parse(rd("bounce/tools/plan_story.py"))) or "")
+    add("`examples/demo/plan.json`", "```json\n" + rd("examples/demo/plan.json").strip() + "\n```")
+    try:
+        ex = json.loads(rd("videos/lie_hair/plan.json"))
+        head = {k: v for k, v in ex.items() if k != "beats"}
+        add("A finished video, `videos/lie_hair/plan.json`: top level + its first 3 beats",
+            "```json\n" + json.dumps(head, ensure_ascii=False) + "\n" +
+            "\n".join(json.dumps(b, ensure_ascii=False) for b in ex["beats"][:3]) + "\n```")
+    except (ValueError, KeyError):
+        pass
+    try:
+        cast = subprocess.run([sys.executable, "make_video.py", "cast"], cwd=R, capture_output=True, text=True,
+                              timeout=120).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        cast = ""
+    add("Cast (`make_video.py cast`)", cast)
+    names = lambda d, ext: ", ".join(sorted({p.stem for p in (R / d).glob("*" + ext)}))
+    add("Inventories", "\n".join(x for x in [
+        "Saved sets (`bounce/render/setlib`): " + names("bounce/render/setlib", ".json"),
+        "Faces (`assets/generated/faces`): " + names("assets/generated/faces", ".png"),
+        "Sound effects (`assets/sfx`): " + names("assets/sfx", ""),
+        "Earlier videos (avoid repeating them): " + ", ".join(sorted(p.name for p in (R / "videos").iterdir() if p.is_dir())),
+    ]))
+    try:
+        pw = json.loads(rd("bounce/core/picture_words.json"))
+        rows = [f"- {'/'.join(e['words'])}: {' | '.join(e['need'])}" for e in pw["entries"]]
+        add("Picture words (`check` fails a beat whose line names one of these without ANY of its evidence on screen)",
+            str(pw.get("_doc", ""))[:700] + "\n\n" + "\n".join(rows))
+    except (ValueError, KeyError):
+        pass
+    add("Lessons from real YouTube retention (`bot/lessons.md`)", lessons())
+    return ("## Reference pack (built for this run: everything the steps above tell you to read)\n\n"
+            "Every guide and list you need is here, current and complete. Do not open these files again, do not "
+            "list or grep the repo or read engine source to find features: use what is documented here.\n\n"
+            + "\n".join(parts))
+
+
 def writer(idea, name, phase):
-    return (HERE / "write_prompt.md").read_text().format(idea=idea, name=name, phase=phase)
+    return (HERE / "write_prompt.md").read_text().format(idea=idea, name=name, phase=phase) + "\n\n" + pack()
 
 
 def critic(name):

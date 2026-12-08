@@ -32,6 +32,7 @@ jobs:
         mode: ${{ fromJSON(inputs.mode == 'both' && '["old","new"]' || format('["{0}"]', inputs.mode)) }}
     env:
       NAME: ${{ inputs.name }}
+      DROP: WebFetch,WebSearch,Task,TodoWrite,NotebookEdit   # tools the writer never needs (smaller context per turn)
       IDEA: ${{ inputs.idea }}
       MODE: ${{ matrix.mode }}
       DRAFT_ONLY: ${{ inputs.draft_only }}
@@ -69,7 +70,7 @@ jobs:
             python3 bot/claude_pass.py score bot_out/p_critic.md --turns 40 --result bot_out/score.log || true
           else
             python3 bot/prompts.py draft bot_out/idea.json "$NAME"
-            python3 bot/claude_pass.py draft bot_out/prompt_draft.md --turns 200 --save-session bot_out/session \
+            python3 bot/claude_pass.py draft bot_out/prompt_draft.md --turns 200 --save-session bot_out/session --drop "$DROP" \
               --result bot_out/draft.log --trace bot_out/trace_draft.jsonl || true
             python3 bot/trace_report.py bot_out/trace_draft.jsonl | tee bot_out/trace_draft.txt || true
           fi
@@ -79,7 +80,7 @@ jobs:
             python3 bot/prompts.py review bot_out/critic.log bot_out/review_draft.json || true
             python3 bot/prompts.py final bot_out/idea.json "$NAME" bot_out/review_draft.json
             printf '%s' "$DRY" >> bot_out/prompt_final.md
-            python3 bot/claude_pass.py final bot_out/prompt_final.md --turns 300 --resume bot_out/session \
+            python3 bot/claude_pass.py final bot_out/prompt_final.md --turns 300 --resume bot_out/session --drop "$DROP" \
               --result bot_out/final.log || true
             python3 bot/prompts.py critic "$NAME"
             python3 bot/claude_pass.py score bot_out/prompt_critic.md --turns 1 --tools "" --result bot_out/score.log || true
