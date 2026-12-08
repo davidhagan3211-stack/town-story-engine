@@ -13,8 +13,8 @@ Flash effects (S.effect(t, "flash", color="#ffffff", half=3, peak=1.0)): one ful
 fade with a half-life of `half` 30-fps frames (slap f278: 170 -> 157 -> 147 -> 131 ...).
 """
 import glob
-import math
 import os
+import re
 import subprocess
 
 import cv2
@@ -44,6 +44,10 @@ STYLES = {
 WORD_FONTS = [(os.path.join(ROOT, "assets", "fonts", "Fredoka-var.ttf"), (700, 100))] + TITLE_FONTS
 STYLES["word"] = dict(fonts=WORD_FONTS, cap=34.0 / 540, base=0.61, pitch=56 / 960, stroke=5.0 / 540, track=0.0,
                       wrap=0.9, color=(255, 255, 255), pop=True)
+# "group" (user, 2026-12-08: "two-to-four-word captions, important words highlighted"): the spoken phrase in 2-4
+# words, same Fredoka look, popping in as a block; the word being spoken is yellow and a touch bigger, so the
+# premise reads instantly with the sound off and the eye still follows the voice.
+STYLES["group"] = dict(STYLES["word"], cap=32.0 / 540, wrap=0.86, hi=(255, 214, 10))
 _font_cache = {}
 
 
@@ -144,7 +148,11 @@ def _draw_caps(img, live, t, fps):
     """live: [(t0, t1, text, style)] -> draws title(s) first, then subs under the last title line."""
     last_title_base = None
     order = {"title": 0, "big": 1, "voice": 2, "scream": 2, "sub": 3}
-    for t0, t1, text, style in sorted(live, key=lambda c: order.get(c[3], 9)):
+    for cap in sorted(live, key=lambda c: order.get(c[3], 9)):
+        t0, t1, text, style = cap[:4]
+        if style == "group":
+            _draw_group(img, cap, t)
+            continue
         style = style if style in STYLES else "title"
         st = STYLES[style]
         scale = 1.0
@@ -160,6 +168,86 @@ def _draw_caps(img, live, t, fps):
         if style == "title":
             last_title_base = lb
         _render(img, items, st["color"])
+
+
+def build_captions(words, times, duration, mode="group"):
+    """Spoken words -> caption list [t0, t1, text, style(, word list)]. mode "word" = the old one word at a time;
+    "group" = phrases of 2-4 words: each clause (up to punctuation or a pause over 0.35 s) is cut into balanced
+    chunks of at most 4 words / ~22 characters; a one-word clause ("pop!") stays alone for impact. Each word keeps
+    its own start for the highlight."""
+    ws = []
+    for k, w in enumerate(words):
+        t0 = times[k][0]
+        t1 = times[k + 1][0] if k + 1 < len(words) else duration
+        text = w.strip('".,!?;:¿¡').lower()
+        if text:
+            ws.append(dict(w=text, t0=t0, t1=t1, end=times[k][1] if len(times[k]) > 1 else t1,
+                           stop=bool(re.search(r"[.!?;:,]['\"]?$", w.strip()))))
+    if mode == "word":
+        return [[x["t0"], x["t1"], x["w"], "word"] for x in ws]
+    clauses, cur = [], []                         # a clause ends at punctuation or a pause over 0.35 s
+    for i, x in enumerate(ws):
+        cur.append(x)
+        nxt = ws[i + 1] if i + 1 < len(ws) else None
+        if nxt is None or x["stop"] or nxt["t0"] - x["end"] > 0.35:
+            clauses.append(cur)
+            cur = []
+    merged = []
+    for c in clauses:                             # balanced chunks of 2-4 words (5 -> 3+2, 6 -> 3+3, 9 -> 3+3+3)
+        n = max(1, -(-len(c) // 4))
+        while True:
+            size = [len(c) // n + (1 if k < len(c) % n else 0) for k in range(n)]
+            parts, i = [], 0
+            for z in size:
+                parts.append(c[i:i + z])
+                i += z
+            if n >= len(c) or all(sum(len(y["w"]) for y in g) + len(g) - 1 <= 22 for g in parts):
+                break
+            n += 1
+        merged += parts
+    out = []
+    for g in merged:
+        out.append([g[0]["t0"], g[-1]["t1"], " ".join(y["w"] for y in g), "group",
+                    [(y["w"], y["t0"]) for y in g]])
+    return out
+
+
+def _draw_group(img, cap, t):
+    """A 2-4 word phrase centred at the word-caption height; the word being spoken in yellow, slightly bigger."""
+    t0, t1, text, style, ws = cap[:5]
+    st = STYLES["group"]
+    W, H = img.size
+    k = (t - t0) * 30.0
+    scale = 0.8 + 0.2 * (1 - (1 - min(1.0, max(0.0, k / 3.0))) ** 2) if k < 3 else 1.0
+    cur = 0
+    for j, (_, ts) in enumerate(ws):
+        if ts <= t + 1e-6:
+            cur = j
+    cap_px = st["cap"] * W * scale
+    font = _font("group", round(cap_px * 4) / 4)
+    big = _font("group", round(cap_px * 1.12 * 4) / 4)
+    sw = max(1, int(round(st["stroke"] * W * scale)))
+    space = font.getlength(" ")
+    fonts = [big if j == cur else font for j in range(len(ws))]
+    widths = [f.getlength(w) for (w, _), f in zip(ws, fonts)]
+    lines, row, rw = [], [], 0.0                  # wrap to at most two centred lines
+    for j, wd in enumerate(widths):
+        add = wd + (space if row else 0)
+        if row and rw + add > st["wrap"] * W:
+            lines.append((row, rw))
+            row, rw = [], 0.0
+            add = wd
+        row.append(j)
+        rw += add
+    lines.append((row, rw))
+    y0 = st["base"] * H - (len(lines) - 1) * st["pitch"] * H * scale / 2
+    for li, (row, rw) in enumerate(lines):
+        x = (W - rw) / 2
+        y = y0 + li * st["pitch"] * H * scale
+        for j in row:
+            col = st["hi"] if j == cur else st["color"]
+            _render(img, [(ws[j][0], x, y, fonts[j], 0.0, sw)], col)
+            x += widths[j] + space
 
 
 def _flash_alpha(effects, t):

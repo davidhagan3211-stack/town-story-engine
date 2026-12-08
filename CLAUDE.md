@@ -1,7 +1,7 @@
 # Town Story Engine: read this first
 
 This folder makes vertical "In this town..." Roblox-style story Shorts (about 30-150 s): blocky characters in real
-Roblox clothing, bouncy animation, a cut every second or two, one-word captions and a narrator. Blender draws the
+Roblox clothing, bouncy animation, a cut every second or two, 2-4 word phrase captions (the spoken word in yellow) and a narrator. Blender draws the
 pictures; Python does everything else. **In this copy, Blender runs in the cloud (GitHub Actions), never on this
 computer: read "This setup" below first. It overrides anything else in this file or the skills.**
 
@@ -85,11 +85,31 @@ test.
 
 ## Story rules for this channel
 
+**Creative standard 2 (user, 2026-12-08, permanent): retention first.** "Our primary objective is reducing swipe-away
+rates and increasing audience retention. Be extremely critical of every production." Keep the narrator, the Roblox
+look, the engine, automatic production and public uploading; improve the creative work:
+- Structure (flexible): 0-2 s scroll-stopping event (the rule already happening, at its peak) -> 2-8 s the problem
+  -> 8-20 s escalation -> 20-35 s an unexpected complication -> 35-50 s climax -> 50-60 s reward or twist. Not every
+  episode needs a loophole; vary the endings. Bigger on-screen consequences (they fill rooms, knock things over,
+  trap people), expressive faces and bodies on every line, secondary characters who react, laugh, run, betray.
+- Camera: `make_video.py check` enforces `bounce/tools/variety_check.py` on plans with `"standard": 2` (the bot
+  requires it via `NEW_STANDARD=1`): at most 40 % medium/chest shots, at least 20 % close-ups, 3 low, 2
+  high/overhead and 2 wide shots, never the same composition twice in a row.
+- Captions: 2-4 word phrases, the spoken word in yellow (`post.build_captions`; `CAPTIONS=word` = the old style).
+- The bot's write job runs four Claude passes: **draft** (script + plan, no voice) -> **critic** (`bot/critic.md`,
+  a fresh session scoring 10 retention items out of 100 with concrete fixes -> review.json) -> **final** (applies
+  every fix, then voice + check) -> critic again (the final score, recorded in meta.json "review" and
+  `videos/<name>/review*.json`; never blocks the upload). No credits are spent before the critic has run.
+- Real retention: `retention.yml` (Mondays + by hand) runs `bot/retention.py` -> `bot/lessons.md` +
+  `bot/retention.json` (+ a Telegram summary). The picker, the writer and the critic read lessons.md. Retention
+  curves need the yt-analytics.readonly permission on the YouTube login; without it the report ranks by views.
+
 From the user's notes on Cocajola's tutorial (`~/video-notes/`, see `~/video-notes/INDEX.md`), on top of the
 engine's own rules (`bounce/STORY_PIPELINE.md`, `town-story-scripts` skill):
 - **Cuts every 3-4 s at most.** The engine's `check` caps shots at 3 s, which meets this; cut often.
-- **The story comes full circle:** "In this town, [strange rule]" -> what it causes in the town -> the same rule (or
-  its loophole) resolves it, and the last line echoes the first.
+- **The story comes full circle** when that is the best ending: "In this town, [strange rule]" -> what it causes ->
+  the same rule (or its loophole) resolves it. Since creative standard 2 it is one option among betrayals, rivals,
+  backfires and twists, not a must.
 - **Bring original ideas.** Claude's stock pitches repeat across everyone using the engine (spelling bee -> bug,
   locked in school, cookie -> float away): check `videos/` and avoid repeats; the user's own ideas come first.
 - **The story is what goes viral**, not the polish: spend the effort on the premise, the hook and the ending.

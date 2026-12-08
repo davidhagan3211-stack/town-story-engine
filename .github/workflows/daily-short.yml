@@ -106,7 +106,7 @@ jobs:
     needs: pick
     if: needs.pick.outputs.skip == 'false'
     runs-on: ubuntu-24.04
-    timeout-minutes: 120
+    timeout-minutes: 170        # draft + critic + final + critic (creative standard 2, 2026-12-08)
     permissions:
       contents: write
     outputs:
@@ -140,10 +140,29 @@ jobs:
           import os, pathlib
           idea = pathlib.Path("bot_out/idea.json").read_text()
           t = pathlib.Path("bot/write_prompt.md").read_text()
-          pathlib.Path("bot_out/prompt.md").write_text(t.format(idea=idea, name=os.environ["NAME"]))
+          c = pathlib.Path("bot/critic.md").read_text()
+          n = os.environ["NAME"]
+          for ph in ("draft", "final"):
+              pathlib.Path(f"bot_out/prompt_{ph}.md").write_text(t.format(idea=idea, name=n, phase=ph))
+          pathlib.Path("bot_out/critic.md").write_text(c.format(name=n))
           EOF
-          claude -p "$(cat bot_out/prompt.md)" --dangerously-skip-permissions --max-turns 300 \
+          D="bounce/clips/$NAME"
+          # 1. draft: script + staged plan.json, no voice (creative standard 2, user 2026-12-08)
+          claude -p "$(cat bot_out/prompt_draft.md)" --dangerously-skip-permissions --max-turns 200 \
+            --output-format text 2>&1 | tee bot_out/claude_draft.log
+          # 2. an independent critic (fresh session) scores it and lists fixes before any credits are spent
+          if [ -f "$D/plan.json" ]; then
+            claude -p "$(cat bot_out/critic.md)" --dangerously-skip-permissions --max-turns 40 \
+              --output-format text 2>&1 | tee bot_out/critic_draft.log || true
+            cp "$D/review.json" bot_out/review_draft.json 2>/dev/null || echo "::warning::the critic wrote no review"
+          fi
+          # 3. final: apply every fix, voice, check
+          claude -p "$(cat bot_out/prompt_final.md)" --dangerously-skip-permissions --max-turns 300 \
             --output-format text 2>&1 | tee bot_out/claude.log
+          # 4. the critic scores the final version (recorded with the video; never blocks the upload)
+          claude -p "$(cat bot_out/critic.md)" --dangerously-skip-permissions --max-turns 40 \
+            --output-format text 2>&1 | tee bot_out/critic_final.log || true
+          python bot/review_note.py "$D" bot_out/review_draft.json || true
           tail -3 bot_out/claude.log | grep -q "DONE $NAME" || echo "::warning::Claude didn't say DONE (checking anyway)"
 
       - name: Check it myself (must be 0 problems)
@@ -151,7 +170,7 @@ jobs:
         run: |
           D="bounce/clips/$NAME"
           for f in script.txt plan.json timings.json meta.json; do test -f "$D/$f" || { echo "::error::$D/$f is missing"; exit 1; }; done
-          python make_video.py check "$NAME" | tee bot_out/check.txt
+          NEW_STANDARD=1 python make_video.py check "$NAME" | tee bot_out/check.txt
           grep -q "^0 problem(s)" bot_out/check.txt || { echo "::error::staging check found problems"; exit 1; }
           echo "words: $(wc -w < "$D/script.txt"), characters (ElevenLabs bills these): $(wc -m < "$D/script.txt")"
           echo "voice: $(cat "$D/audio/voice_used.txt" 2>/dev/null || echo unknown)"
@@ -162,7 +181,7 @@ jobs:
         run: |
           src="bounce/clips/$NAME"; dst="videos/$NAME"
           mkdir -p "$dst/audio"
-          for f in script.txt plan.json story.py meta.json; do [ -f "$src/$f" ] && cp "$src/$f" "$dst/"; done
+          for f in script.txt plan.json story.py meta.json review.json review_draft.json; do [ -f "$src/$f" ] && cp "$src/$f" "$dst/"; done
           # never the voice file itself (it goes to the render job as an artifact, below)
           for f in "$src"/audio/music.* "$src"/audio/voice_used.txt; do [ -f "$f" ] && cp "$f" "$dst/audio/"; done
           git config user.name "github-actions[bot]"

@@ -19,7 +19,7 @@ plan.json); `python make_video.py demo` renders it. The steps are:
 | cuts | A cut or camera change at least every 3 s. Hard cuts. A whoosh only when the place changes. |
 | scenes | **Every line happens in the place the script names.** School → hallway with lockers and kids. Walking to school → sidewalk with the school behind and a bus passing. Cafeteria → counter, trays, lunch lady. "In the mirror" → bedroom with a real mirror. |
 | fullness | Backgrounds are never empty. Extras walk the lanes and stand in groups (moves/crowd.py), set dressing fills every angle. Skip extras only where it makes no sense (alone in a bedroom, at night). |
-| captions | ONE word at a time, lowercase. Fredoka Bold, white, thick black outline, soft shadow, pop-in. Cap height 34/540 of the width, baseline 61 % down. No speech bubbles. |
+| captions | **2-4 word phrases** (user, 2026-12-08; was one word): each clause cut into balanced chunks, lowercase, Fredoka Bold, white, thick black outline, soft shadow, the phrase pops in and the word being spoken is **yellow** and a touch bigger. Cap height 32/540 of the width, centred 61 % down. A one-word clause ("pop!") stays alone for impact. `post.build_captions`; `CAPTIONS=word` brings back the old one-word style. No speech bubbles. |
 | cover | **Every video opens on a ~1.5 s thumbnail cover** (rule 2026-12-01, `tools/cover.py`): the hook shot blurred and brightened behind a yellow/orange burst, the 1-3 main characters waist-up, big and centred, and the rule in huge yellow/white text with a thick black outline in the top part (clear of the bottom, where YouTube/TikTok put their buttons). The story starts after it. Added in the cloud's assemble step; also saved as `cover.jpg` (the YouTube custom thumbnail). plan.json needs a top-level `"cover": {"text": "LIES GROW HAIR 😳", "chars": [{"who", "face", "pose"}]}`: 3-7 words stating the rule, ALL CAPS, one emoji at most; faces from `assets/generated/faces`, poses from `moves/act.py` POSES. `check` reports a missing or invalid cover. |
 | colour | Vivid but not crunchy: `tools/grade.py` preset `vivid` (v2: slightly brighter, less contrast/saturation than v1). Applied to every frame in post. |
 | music | Instrumental only: no sung words. Check a downloaded track with faster-whisper and cut around any vocals. Bed 21 dB under the voice, ducked under speech. |
@@ -408,7 +408,7 @@ Steps, in order:
 2. Join them.
 3. Apply the vivid grade.
 4. Generate foley and ambience.
-5. Add one-word captions.
+5. Add the 2-4 word phrase captions (spoken word in yellow).
 6. Mix: voice, music (`MUSIC_DB`), effects, ambience; -14 LUFS.
 7. Write `out.mp4` and contact sheets.
 

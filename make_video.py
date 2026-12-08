@@ -160,6 +160,15 @@ def cmd_check(a):
                 print("beat %2d picture waiver %r: %s   <- show the user" % (i, word, why))
             for x in warn:
                 print("beat %2d picture warning: %s" % (i, x))
+        plan = json.load(open(pp, encoding="utf8"))
+        if plan.get("standard", 1) >= 2:      # creative standard 2 (user, 2026-12-08): camera variety
+            import variety_check
+            for x in variety_check.problems(plan):
+                bad += 1
+                print(x)
+        elif os.environ.get("NEW_STANDARD"):  # the bot's new productions must be written to standard 2
+            bad += 1
+            print('STANDARD: plan.json needs "standard": 2 (bot/write_prompt.md, creative standard 2026-12-08)')
         import cover                          # the thumbnail cover at the start (user rule 2026-12-01)
         for x in cover.problems(json.load(open(pp, encoding="utf8"))):
             bad += 1

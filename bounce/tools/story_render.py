@@ -109,13 +109,7 @@ cp = os.path.join(clip, "captions.json")       # a dub (tools/dub.py): staging k
 if os.path.exists(cp):                         # show the spoken language
     c = json.load(open(cp, encoding="utf8"))
     words, times = c["words"], c["times"]
-caps = []
-for k, w in enumerate(words):
-    t0 = times[k][0]
-    t1 = times[k + 1][0] if k + 1 < len(words) else tm["duration"]
-    text = w.strip('".,!?;:¿¡').lower()
-    if text:
-        caps.append([t0, t1, text, "word"])
+caps = post.build_captions(words, times, tm["duration"], os.environ.get("CAPTIONS", "group"))  # "word" = old style
 data = dict(fps=FPS, captions=caps, effects=[])
 if not args.no_captions:
     post.captions(fdir, data)

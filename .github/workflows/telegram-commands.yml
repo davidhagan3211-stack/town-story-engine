@@ -20,7 +20,7 @@ permissions:
 jobs:
   listen:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25          # a test send re-encodes a full video (two passes)
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

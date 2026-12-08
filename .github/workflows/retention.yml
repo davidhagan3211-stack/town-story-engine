@@ -1,0 +1,47 @@
+# Weekly: real YouTube retention of every published video -> bot/lessons.md, which the idea picker, the script
+# writer and the critic read (creative standard 2, user 2026-12-08: "continuous improvement using actual YouTube
+# retention analytics"). Read-only on YouTube; Claude Code on the user's subscription; free standard runner.
+name: retention
+on:
+  schedule:
+    - cron: "41 10 * * 1"        # Mondays ~10:40 UK, between the 08:00 and 16:00 picks
+  workflow_dispatch:
+    inputs:
+      telegram:
+        description: "Send the summary to Telegram"
+        type: boolean
+        default: true
+concurrency:
+  group: retention
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  retention:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - name: Install Claude Code
+        run: npm install -g @anthropic-ai/claude-code
+      - name: Read the numbers and draw the lessons
+        env:
+          TG: ${{ github.event_name == 'schedule' || inputs.telegram }}
+        run: |
+          if [ "$TG" = "true" ]; then python3 bot/retention.py --telegram; else python3 bot/retention.py; fi
+      - name: Save bot/lessons.md + bot/retention.json
+        run: |
+          git add bot/lessons.md bot/retention.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "retention: lessons from YouTube"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 10; done

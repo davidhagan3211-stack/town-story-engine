@@ -175,6 +175,10 @@ def main():
                    "already the thumbnail):\n\n" + meta.get("tiktok_caption", idea["first_line"]))
     else:
         msg.append(f"❌ TikTok draft failed: {tt}")
+    rv = meta.get("review") or {}
+    if rv.get("final") is not None:              # creative standard 2: the independent critic's score
+        msg.append(f"\n🧐 Critic: {rv['final']}/100" + (f" (draft {rv['draft']})" if rv.get("draft") is not None
+                                                      else "") + (f": {rv['verdict']}" if rv.get("verdict") else ""))
     used = Path(a.meta).parent / "audio" / "voice_used.txt"
     if used.exists() and not used.read_text().startswith("elevenlabs"):
         msg.append("\n🗣️ Heads up: ElevenLabs didn't work this time (out of credits?), so Brian narrated this one.")

@@ -44,12 +44,7 @@ cp = os.path.join(clip, "captions.json")
 if os.path.exists(cp):
     c = json.load(open(cp, encoding="utf8"))
     words, times = c["words"], c["times"]
-CAPS = []
-for k, w in enumerate(words):
-    t1 = times[k + 1][0] if k + 1 < len(words) else tm["duration"]
-    text = w.strip('".,!?;:¿¡').lower()
-    if text:
-        CAPS.append([times[k][0], t1, text, "word"])
+CAPS = post.build_captions(words, times, tm["duration"], os.environ.get("CAPTIONS", "group"))  # "word" = old style
 
 SIZE = tuple(int(v) for v in a.to.split("x")) if a.to else None
 

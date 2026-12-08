@@ -16,26 +16,88 @@ This runner is not the Chromebook described in CLAUDE.md:
 
 Folder name: **`{name}`** (use exactly this).
 
+## This run: phase **{phase}**
+
+The video is made in three Claude runs so a harsh, independent critic sees it before any credits are spent:
+1. **draft** (you, now if the phase is draft): the script + a fully staged `plan.json`. **No voice.** End with
+   `DRAFT {name}`.
+2. **critic** (a separate session that did not write it, `bot/critic.md`): scores it out of 100 and writes
+   `bounce/clips/{name}/review.json` with concrete fixes.
+3. **final** (you again): read `review.json` and apply **every** fix (rewrite lines, restage beats, change the
+   ending if it was called predictable). If the total was under 80, the draft was not good enough: rework it
+   properly, not cosmetically. Then voice, check, cover, meta. End with `DONE {name}`.
+
+In the final phase the folder already holds the draft; change it in place (`make_video.py new` keeps plan.json:
+write the new script.txt yourself if you rewrite lines, and keep plan.json's beat texts identical to it).
+
 ## Do this
 
-Follow `.claude/commands/new-short.md` **steps 2, 3 and 4** exactly (the script, staging `plan.json`, then voice
-and check), with all their rules. Read the files they point to before you start: the `town-story-scripts` skill,
-the `make-town-video` skill step 3, `bounce/STORY_PIPELINE.md` (whole file), the `bounce/tools/plan_story.py`
-docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a finished example.
+Follow `.claude/commands/new-short.md` **steps 2, 3 and 4** (the script, staging `plan.json`, then voice and check),
+with all their rules **except where the creative standard below overrides them** (the "full circle" ending is now
+one option, not a must). Read the files they point to before you start: the `town-story-scripts` skill, the
+`make-town-video` skill step 3, `bounce/STORY_PIPELINE.md` (whole file), the `bounce/tools/plan_story.py`
+docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a finished example, and read
+`bot/lessons.md` (what the real YouTube retention of earlier videos taught us) if it exists.
 
-- Length: **60 s, about 270 words** (count them; the voice speaks ~270 words a minute and is never sped up or slowed down). Keep the idea's first line, loophole and ending unless a part
-  can't be animated; then change that part and keep the full circle.
-- Commands:
+## Creative standard 2 (user, 2026-12-08): retention first
+
+Our primary objective is fewer swipe-aways and higher retention. Be extremely critical: a video that renders is
+not automatically good. Keep the narrator, the Roblox look and the engine; put the effort into the story, the
+staging and the camera. Put `"standard": 2` at the top level of plan.json (check then enforces the camera rules).
+
+Retention structure (flexible, not a formula every story must follow; scale it to the length):
+| time | job |
+|---|---|
+| 0-2 s | **Scroll-stopping event**: the unusual rule ALREADY happening at its most extreme, big in frame. Never an ordinary scene first. |
+| 2-8 s | **Establish the problem**: why it matters to the hero. |
+| 8-20 s | **Escalation**: increasingly entertaining consequences, each bigger than the last. |
+| 20-35 s | **Unexpected complication**: something the viewer didn't predict. |
+| 35-50 s | **Climax**: the hero's biggest problem, solved or lost with physical action. |
+| 50-60 s | **Reward**: a satisfying ending or a surprising twist. |
+
+- **Stronger concepts, unpredictable endings.** Not every episode needs a loophole. Use betrayals, rivalries,
+  backfiring fixes, embarrassing situations and emotional decisions. Break the old pattern
+  (rule -> break rule -> punishment -> loophole -> solution) whenever something better fits.
+- **Exaggerate the consequences.** If the premise is hair growth, the hair should end up filling rooms, knocking
+  over furniture and trapping people, not a few strands. Use the engine's scale tools: `mane` to 1, followers
+  crowds, creature `scale_keys`, props with `path` (things flying, falling, crashing), `sink`, `drop`, flying,
+  falls on several people at once. Damage stays in later beats.
+- **The camera tells the story.** Hand-write `"shots"` for every beat, chosen by purpose: close/xclose = emotion and
+  reactions (a reaction shot after every big event), height `ground` = danger, power and impacts (with `kick`),
+  `high`/`top` = overhead scale, `wide` = how big the consequence has become, `follow` on runs. Never the same
+  composition twice in a row. Check fails a plan where over 40 % of shots are medium at chest height, under 20 %
+  are close-ups, or there are fewer than 3 low, 2 high/overhead and 2 wide shots.
+- **Expressive characters.** Every beat: a face change (`face`) and a body action on its key word (`shock`,
+  `pose` with arms, `point`, `jump`, `fall`, `run`, `hop`, `look`), never people standing in a line while the
+  narrator explains.
+- **Living secondary characters and sets.** Others react, laugh (`face` laugh + `pose`), point, run away, get
+  dragged in, betray or help: give each named character a moment. Use the sets creatively (different corners,
+  furniture used, props in hands, extras reacting with `life`), not the same wide of the same hallway.
+- **Pacing, comedy, suspense.** A new picture every 1-2 s, at least two real laughs, one moment of genuine
+  suspense, no line that only explains. Short punchy sentences.
+
+## Steps and commands
+
+- Length: **60 s, about 270 words** (count them; the voice speaks ~270 words a minute and is never sped up or
+  slowed down). Keep the idea's premise (its first line); the middle and the ending may change when that makes a
+  stronger video (the critic will push for it).
+- **Draft phase:**
   ```
   python make_video.py new {name} --text "<the whole script>"
   python make_video.py cast
+  python bounce/tools/variety_check.py bounce/clips/{name}/plan.json     # camera rules: must print 0
+  ```
+  Stage every beat fully (sets, places, actions, faces, hand-written shots, cover). No `voice`: it costs credits.
+- **Final phase:** apply the review's fixes, then
+  ```
   python make_video.py voice {name} --target 60
   python make_video.py check {name}
   ```
 - Fix **every** `check` problem in plan.json and run `check` again until it prints `0 problem(s)`. Re-run
-  `voice {name} --target 60 --redo` only if you changed the script text (each voice costs ElevenLabs credits).
-  Never change the voice settings: if ElevenLabs fails, the tool falls back to Brian by itself. If after many honest tries one problem
-  can't be fixed, rewrite that line of the script so it can be shown, re-voice, and check again.
+  `voice {name} --target 60 --redo` only if you changed the script text after voicing (each voice costs
+  ElevenLabs credits). Never change the voice settings: if ElevenLabs fails, the tool falls back to Brian by itself.
+  If after many honest tries one problem can't be fixed, rewrite that line of the script so it can be shown,
+  re-voice, and check again.
 
 - **The cover** (a top-level `"cover"` in plan.json; the cloud draws it as the first ~1.5 s and as the YouTube
   thumbnail): `"text"` = the rule in 3-7 punchy words, ALL CAPS, ending in one emoji (😳 😱 💀 🤯 😭 😬), like
@@ -63,5 +125,6 @@ Lessons from earlier bot videos (the first one, fall_clock, had all three proble
 }}
 ```
 
-No copyrighted names, characters or music. When everything is done and `check` says `0 problem(s)`, end your
-answer with the line `DONE {name}`. If you truly could not finish, end with `FAILED: <one-line reason>`.
+No copyrighted names, characters or music. **Draft phase:** stop after script.txt + plan.json (+ cover in plan.json),
+run nothing that costs credits, and end with the line `DRAFT {name}`. **Final phase:** when everything is done and
+`check` says `0 problem(s)`, end your answer with the line `DONE {name}`. If you truly could not finish, end with `FAILED: <one-line reason>`.

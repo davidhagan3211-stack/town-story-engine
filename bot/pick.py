@@ -72,21 +72,29 @@ out is locked in school, sneaking a cookie makes you float away.
 
 Make exactly 5 strong, different ideas. Each one:
 - first_line: "In this town, ..." with the rule AND its consequence, 12 words or fewer.
-- full circle: the same rule (or a loophole in it) solves the problem; the last line echoes the first.
-- every place must be one of these engine sets: school_hall, school_hall_night, cafeteria, school_front,
+- built for retention (creative standard 2, user 2026-12-08): the rule's most extreme moment can be SHOWN in the
+  first 2 seconds; the consequences can escalate on screen into something huge (filling rooms, knocking things
+  over, trapping people, the whole town involved); there is an unexpected complication around the middle (a
+  betrayal, a rival, the fix backfiring, an embarrassing reveal, a hard choice); and the ending is a satisfying
+  payoff or a twist nobody predicts. A loophole ending is allowed but no longer the default: vary the endings.
+- avoid the worn pattern rule -> break rule -> punishment -> loophole -> solution unless the idea is unusually good.
+{lessons}- every place must be one of these engine sets: school_hall, school_hall_night, cafeteria, school_front,
   driveway, bedroom, park, playground, dining_room, doctor_office, maze_hall, north_pole, baseplate.
 - score it honestly with the 11-question scorecard (0-22). Spread the scores; don't give everything 18.
 
 Answer with ONLY a JSON array, no other text:
 [{{"name": "short_snake_case_folder_name", "title": "2-4 word title", "first_line": "...",
-   "story": "2 sentences: who is in trouble and how it escalates", "loophole": "...", "last_line": "...",
+   "story": "2 sentences: who is in trouble and how it escalates", "loophole": "the complication and the twist or
+   payoff (a loophole only if it is the best ending)", "last_line": "...",
    "sets": ["cafeteria", "..."], "seeds": "place / trigger / consequence it came from", "score": 17,
    "why": "one line: the strongest and weakest scorecard points"}}, ...]
 """
 
 
 def claude_ideas(combos, used):
-    prompt = PROMPT.format(n=len(combos), combos="\n".join(f"- {c['place']} / {c['trigger']} / {c['consequence']}"
+    lp = ROOT / "bot" / "lessons.md"            # what real YouTube retention taught us (bot/retention.py)
+    lessons = ("- what our real retention data says (follow it):\n" + lp.read_text()[:2500] + "\n") if lp.exists() else ""
+    prompt = PROMPT.format(lessons=lessons, n=len(combos), combos="\n".join(f"- {c['place']} / {c['trigger']} / {c['consequence']}"
                                                            for c in combos),
                            used="\n".join(f"- {u}" for u in used) or "- (nothing yet)")
     for attempt in range(3):
