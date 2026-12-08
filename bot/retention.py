@@ -9,9 +9,23 @@ retention").
    retention curve (how many are still watching at 3 s, 10 s, 25 %, 50 %, the end), plus where the biggest drop
    is, mapped to the script line spoken there. Without it (the login only has upload/readonly): public views,
    likes and comments from the Data API, and the report says which permission is missing.
-3. bot/retention.json (the numbers) and bot/lessons.md: a data table, then 5-8 concrete lessons that Claude Code
-   (the user's subscription, no paid API) draws by comparing the best and worst videos' scripts and plans.
-   pick.py and write_prompt.md / critic.md read lessons.md, so every new idea and script learns from them.
+3. bot/retention.json (the numbers) and bot/lessons.md, both built by CODE (user, 2026-12-08: deterministic, no AI
+   pass): the user's standing directives, the reference videos, each new video vs the frozen baseline
+   (bot/retention_baseline.json), where videos lost viewers, and the table. pick.py, write_prompt.md and critic.md
+   read lessons.md. `--claude` adds the old Claude-drawn hypotheses (manual runs only; never a permanent rule).
+
+What the numbers mean (verified on our own data, 2026-12-08). YouTube's audienceWatchRatio counts every play of
+each moment, loops and replays included, so on Shorts it starts ABOVE 1 (1.25-1.6 at 1 %): it is not "share of
+viewers still there" and says nothing about swipe-aways.
+- watch_3s: audienceWatchRatio at 3 s (replays included). NOT 3-second retention, NOT the swipe-away rate.
+- swipe-away: Studio's "viewed vs swiped away" has no documented Analytics API metric. The closest the API gives is
+  engagedViews (plays past YouTube's short threshold) / views (every play start): `engaged_share`, probed on each
+  run and stored as null with the API's answer when the metric is refused. It is a proxy, not Studio's figure.
+- avg_view_pct: YouTube's averageViewPercentage (exact, as reported).
+- completion: mean audienceWatchRatio over the last 10 % of the video (approximately the share reaching the end;
+  a viewer on a second loop can add to it).
+- rewatch_est: ESTIMATE, YouTube reports no rewatch metric: (audienceWatchRatio at the very start - 1) = extra
+  plays of the opening per view, i.e. loops/replays, plus any averageViewPercentage above 100 %.
 Never prints tokens. Read-only on YouTube.
 """
 import json
@@ -76,6 +90,14 @@ def analytics(tok, v, since):
             metrics="views,averageViewDuration,averageViewPercentage,likes,shares,subscribersGained", **q)
     row = (d.get("rows") or [[0] * 6])[0]
     r = dict(zip(["views", "avg_view_s", "avg_view_pct", "likes", "shares", "subs"], row))
+    try:                                          # the API's closest thing to "stayed to watch" (probe each run)
+        e = get("https://youtubeanalytics.googleapis.com/v2/reports", tok, metrics="views,engagedViews", **q)
+        ev = (e.get("rows") or [[0, 0]])[0]
+        r["engaged_views"] = ev[1]
+        r["engaged_share"] = round(ev[1] / ev[0], 3) if ev[0] else None
+    except RuntimeError as ex:
+        r["engaged_views"] = r["engaged_share"] = None
+        r["engaged_error"] = str(ex)[:160]
     c = get("https://youtubeanalytics.googleapis.com/v2/reports", tok, dimensions="elapsedVideoTimeRatio",
             metrics="audienceWatchRatio,relativeRetentionPerformance", **q)
     rows = c.get("rows") or []
@@ -129,19 +151,18 @@ def line_at(name, ratio, dur=60.0):
 
 
 def summarise(rec, r, dur):
-    """The four numbers the user asked to push (2026-12-08): swipe-aways (hook hold: share still watching at ~3 s),
-    average percentage viewed, completion (still watching at the end) and rewatches (average view over 100 %,
-    or the curve above 1 = people watching parts again), plus the moments that lost the most viewers."""
+    """watch_3s, completion and rewatch_est from the curve (definitions in the module docstring), plus the moments
+    that lost the most viewers."""
     cur = r.get("curve") or []
     if not cur:
         return r
     dur = dur or 60.0
     r["duration"] = round(dur, 1)
-    r["hook_hold"] = at_ratio(cur, 3 / dur)
+    r["watch_3s"] = at_ratio(cur, 3 / dur)
     r["at_50pct"] = at_ratio(cur, 0.5)
     tail = [y for x, y in cur if x >= 0.9]
     r["completion"] = round(sum(tail) / len(tail), 3) if tail else at_ratio(cur, 0.97)
-    r["rewatch"] = round(max(0.0, (r.get("avg_view_pct") or 0) / 100 - 1) + max(0.0, max(y for _, y in cur) - 1), 3)
+    r["rewatch_est"] = round(max(0.0, (r.get("avg_view_pct") or 0) / 100 - 1) + max(0.0, cur[0][1] - 1), 3)
     tl = beats_timeline(rec["name"], dur)
     drops = []
     for k in range(1, len(cur)):
@@ -173,12 +194,13 @@ def summarise(rec, r, dur):
 
 
 def score(r):
-    """One ranking number for the four goals (higher = better): hook hold counts most, then % viewed,
-    completion and rewatches."""
-    if r.get("hook_hold") is None:
+    """One ranking number (higher = better), from the exact or near-exact numbers: % viewed and completion (the
+    user's baseline metrics), the engaged share when the API gives it, the rewatch estimate least. watch_3s is not
+    used: replays inflate it."""
+    if r.get("completion") is None:
         return float(r.get("views") or 0)
-    return round(40 * r["hook_hold"] + 25 * min(1.5, (r.get("avg_view_pct") or 0) / 100) +
-                 20 * (r.get("completion") or 0) + 15 * min(1.0, r.get("rewatch") or 0), 2)
+    s = 45 * min(1.5, (r.get("avg_view_pct") or 0) / 100) + 35 * r["completion"] + 10 * min(1.0, r.get("rewatch_est") or 0)
+    return round(s + 10 * (r["engaged_share"] if r.get("engaged_share") is not None else r["completion"]), 2)
 
 
 MIN_VIEWS = 100          # fewer views: the curve is noise, so the video is listed but not judged
@@ -187,13 +209,15 @@ MIN_AGE_DAYS = 2         # YouTube Analytics lags ~2 days
 
 def table(rows, have_analytics):
     if have_analytics:
-        h = ("| video | views | still there at 3 s (swipe-aways) | avg % viewed | completion | rewatch | "
-             "vs similar videos | biggest loss (beat: line) |\n|---|---|---|---|---|---|---|---|\n")
+        h = ("| video | views | avg % viewed | completion | engaged share (API proxy for stayed-to-watch) | "
+             "watch ratio at 3 s (incl. replays) | rewatch (estimate) | vs similar videos | biggest loss (beat: line) |"
+             "\n|---|---|---|---|---|---|---|---|---|\n")
 
         def f(r):
             w = (r.get("weak_spots") or [{}])[0]
-            return (f"| {r['title']} | {r.get('views', 0)} | {_pct(r.get('hook_hold'))} | "
-                    f"{r.get('avg_view_pct') or 0:.0f} % | {_pct(r.get('completion'))} | {_pct(r.get('rewatch'))} | "
+            return (f"| {r['title']} | {r.get('views', 0)} | {r.get('avg_view_pct') or 0:.0f} % | "
+                    f"{_pct(r.get('completion'))} | {_pct(r.get('engaged_share')) or 'n/a'} | "
+                    f"{_x(r.get('watch_3s'))} | {_x(r.get('rewatch_est'))} | "
                     f"{r.get('vs_similar', '')} | " + (f"{w['at_s']} s, beat {w['beat']}: {(w.get('line') or '')[:70]}"
                                                        if w else "no sharp drop") + " |")
     else:
@@ -209,8 +233,12 @@ def _pct(x):
     return "" if x is None else f"{x * 100:.0f} %"
 
 
+def _x(x):
+    return "" if x is None else f"{x:.2f}"
+
+
 def baseline(rows):
-    keys = ("hook_hold", "avg_view_pct", "completion", "rewatch")
+    keys = ("avg_view_pct", "completion", "engaged_share", "watch_3s", "rewatch_est")
     out = {}
     for k in keys:
         v = [r[k] for r in rows if isinstance(r.get(k), (int, float))]
@@ -221,8 +249,8 @@ def baseline(rows):
 def weaknesses(r, base):
     """Where this video is below the channel's own average, in the user's priority order."""
     w = []
-    for k, label in (("hook_hold", "swipe-aways (hook hold at 3 s)"), ("avg_view_pct", "average % viewed"),
-                     ("completion", "completion"), ("rewatch", "rewatches")):
+    for k, label in (("avg_view_pct", "average % viewed"), ("completion", "completion"),
+                     ("engaged_share", "engaged share"), ("rewatch_est", "rewatch (estimate)")):
         if base.get(k) is not None and isinstance(r.get(k), (int, float)) and r[k] < base[k] * 0.95:
             w.append(f"{label}: {r[k]:.2f} vs channel {base[k]:.2f}")
     return w
@@ -240,6 +268,66 @@ def diagnosis(rows, base):
             out.append(f"- at {w['at_s']} s it lost {w['lost_share'] * 100:.0f} % of the remaining viewers: beat "
                        f"{w['beat']} \"{w['line'][:120]}\" ({w['staging'][:160]})")
     return "\n".join(out)
+
+
+# The user's standing directives (2026-12-08). Written into lessons.md by code on every run, so the picker, writer
+# and critic always get them; they change only when the user changes them.
+DIRECTIVES = """User's directives (2026-12-08), apply to every new story:
+- No unnecessary character introductions: a character appears doing something, never presented ("This is Max...").
+- Immediate physical consequences: the rule's effect is on screen, big, in the first seconds and after every trigger.
+- No narrated stillness: never a beat where the narrator explains while nobody on screen moves or anything changes.
+- Increasingly entertaining events throughout: each event bigger or funnier than the one before, to the last second."""
+
+METRIC_NOTE = ("Exact from YouTube: views, avg % viewed. Derived from the retention curve (audienceWatchRatio, which "
+               "counts replays, so it starts above 100 % on Shorts): completion ~ share reaching the end; watch ratio "
+               "at 3 s is NOT the swipe-away rate. Engaged share = engagedViews / views, the API's nearest proxy for "
+               "Studio's stayed-to-watch (n/a = the API refused the metric). Rewatch = an ESTIMATE (opening plays "
+               "above 1 per view); YouTube reports no rewatch metric.")
+
+MIN_EVIDENCE = 3          # a pattern must hold in at least this many judged videos ...
+MIN_JUDGED = 12           # ... and the channel needs this many judged videos before ANY permanent rule
+
+
+def evidence_status(judged):
+    return ("### When a pattern may become a permanent rule\n\n"
+            f"Judged videos so far: {len(judged)} (>= {MIN_VIEWS} views, >= {MIN_AGE_DAYS} days old). A pattern seen "
+            f"here becomes a permanent creative rule only when it holds in >= {MIN_EVIDENCE} judged videos in the same "
+            f"direction, in two retention reports, with >= {MIN_JUDGED} judged videos on the channel, and the user "
+            "agrees. Until then it is a hypothesis: use it, but never as a rule.")
+
+
+def references(rows, fixed):
+    """The reference videos with their real numbers and opening lines (from plan.json), built by code."""
+    by = {r["name"]: r for r in rows}
+    out = ["### High-retention references (user, 2026-12-08): study their openings and escalation"]
+    for n in fixed.get("references", []):
+        r = by.get(n, {})
+        try:
+            beats = json.loads((ROOT / "videos" / n / "plan.json").read_text())["beats"]
+        except (OSError, ValueError, KeyError):
+            beats = []
+        first = " / ".join(b.get("text", "") for b in beats[:2])[:220]
+        out.append(f"- {r.get('title', n)} (videos/{n}/): {r.get('avg_view_pct') or 0:.0f} % viewed, "
+                   f"{_pct(r.get('completion')) or '?'} completion. Opens: \"{first}\"")
+    return "\n".join(out)
+
+
+def vs_baseline(rows, fixed):
+    """Every video published after the frozen baseline, against it (percentage points)."""
+    out = []
+    for r in sorted(rows, key=lambda r: r.get("at", "")):
+        if r["name"] in fixed["videos"] or (r.get("at") or "")[:10] < fixed["compare_from"]:
+            continue
+        if not r.get("judged"):
+            out.append(f"- {r['title']}: waiting for data ({r.get('views') or 0} views; judged at >= {MIN_VIEWS} views "
+                       f"and {MIN_AGE_DAYS} days old)")
+            continue
+        dv = (r.get("avg_view_pct") or 0) - fixed["avg_view_pct"]
+        dc = ((r.get("completion") or 0) - fixed["completion"]) * 100
+        tag = "✅ above" if dv >= 0 and dc >= 0 else "❌ below" if dv < 0 and dc < 0 else "➖ mixed"
+        out.append(f"- {r['title']}: {tag}: {r.get('avg_view_pct') or 0:.0f} % viewed ({dv:+.0f} pts), "
+                   f"{(r.get('completion') or 0) * 100:.0f} % completion ({dc:+.0f} pts)")
+    return "\n".join(out) or "- No video published after the baseline has been judged yet."
 
 
 def claude_lessons(rows, have_analytics, diag=""):
@@ -310,37 +398,44 @@ def main():
     good = [r for r in rows if "error" not in r and (r.get("judged") or not have)]
     good.sort(key=score, reverse=True)
     diag = diagnosis(good, base) if have else ""
-    lessons = claude_lessons(good, have, diag) if "--no-claude" not in sys.argv else "- (skipped)"
+    fixed = json.loads((HERE / "retention_baseline.json").read_text())
+    vs = vs_baseline(rows, fixed)
+    hyp = claude_lessons(good, have, diag) if "--claude" in sys.argv else ""
     note = "" if have else ("\n> Retention curves need the YouTube Analytics permission (yt-analytics.readonly): "
                             "connect it from the iPhone (ANALYTICS_IPHONE.md). Until then, ranked by views.\n")
-    base_txt = ("\nChannel average (judged videos): " + ", ".join(f"{k} {v}" for k, v in base.items()) + "\n"
-                if have and judged else "")
-    md = (f"# What our real YouTube numbers say ({date.today().isoformat()})\n\nMade by bot/retention.py; read by "
-          f"pick.py, write_prompt.md and the critic. Goals: fewer swipe-aways, higher % viewed, completion, "
-          f"rewatches.{note}{base_txt}\n## Lessons for the next stories\n\n{lessons}\n\n"
+    md = (f"# What our real YouTube numbers say ({date.today().isoformat()})\n\nBuilt by code (bot/retention.py, no AI "
+          f"pass); read by pick.py, write_prompt.md and the critic. Goals: fewer swipe-aways, higher % viewed, "
+          f"completion, rewatches.{note}\n## Lessons for the next stories\n\n{DIRECTIVES}\n\n"
+          f"{references(rows, fixed)}\n\n{evidence_status(judged)}\n\n## New videos vs the baseline "
+          f"({fixed['avg_view_pct']:.0f} % viewed, {fixed['completion'] * 100:.0f} % completion; "
+          f"set {fixed['set_on']})\n\n{vs}\n\n"
+          + (f"## Hypotheses drawn by Claude (manual --claude run; NOT rules)\n\n{hyp}\n\n" if hyp else "")
           + (f"## Where recent videos lost viewers\n\n{diag}\n\n" if diag else "")
-          + f"## The numbers (best first)\n\n{table(good, have)}\n")
+          + f"## The numbers (best first)\n\n{METRIC_NOTE}\n\n{table(good, have)}\n")
     (HERE / "lessons.md").write_text(md)
     print(md)
     if tg_on:
         import tg
         msg = ["📈 Retention check" + ("" if have else " (views only: the Analytics login isn't connected yet)")]
         if have and judged:
-            msg.append(f"Channel average: {_pct(base.get('hook_hold'))} still watching at 3 s, "
-                       f"{base.get('avg_view_pct') or 0:.0f} % viewed, {_pct(base.get('completion'))} reach the end, "
-                       f"rewatch {_pct(base.get('rewatch'))}")
+            es = base.get("engaged_share")
+            msg.append(f"Channel average ({len(judged)} videos): {base.get('avg_view_pct') or 0:.0f} % viewed, "
+                       f"{_pct(base.get('completion'))} completion, engaged share "
+                       f"{_pct(es) if es is not None else 'not available from the API'}, "
+                       f"rewatch estimate {_x(base.get('rewatch_est'))}")
+        msg.append(f"\nNew videos vs the baseline ({fixed['avg_view_pct']:.0f} % viewed / "
+                   f"{fixed['completion'] * 100:.0f} % completion):\n{vs}")
         for r in good[:3]:
             msg.append(f"🏆 {r['title']}: {r.get('views', 0)} views" +
-                       (f", {_pct(r.get('hook_hold'))} at 3 s, {r.get('avg_view_pct') or 0:.0f} % viewed"
+                       (f", {r.get('avg_view_pct') or 0:.0f} % viewed, {_pct(r.get('completion'))} completion"
                         if r.get("judged") else ""))
         if have and len(good) > 3:
             w = good[-1]
             spot = (w.get("weak_spots") or [{}])[0]
             msg.append(f"⚠️ Weakest: {w['title']}" + (f" (lost {spot['lost_share'] * 100:.0f} % at {spot['at_s']} s: "
                                                      f"\"{spot['line'][:80]}\")" if spot else ""))
-        msg.append("\nLessons now used by the next videos:\n" + lessons[:1500])
-        tg.send("\n".join(msg))
-
+        msg.append("\n" + evidence_status(judged).split("\n", 2)[-1][:600])
+        tg.send("\n".join(msg)[:4000])
 
 if __name__ == "__main__":
     main()
