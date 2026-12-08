@@ -246,13 +246,6 @@ jobs:
           name: bot-idea
           path: bot_out/
 
-      - name: FFmpeg (the Telegram copy of the video)
-        if: github.event_name == 'schedule' || inputs.upload
-        run: |
-          command -v ffmpeg >/dev/null && exit 0
-          for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null && exit 0; sleep 15; done
-          echo "::warning::no ffmpeg: the video can't be sent to Telegram this time (the upload is unaffected)"
-
       - name: YouTube (public) + TikTok drafts + log + Telegram (the MP4 + link)
         if: github.event_name == 'schedule' || inputs.upload
         env:

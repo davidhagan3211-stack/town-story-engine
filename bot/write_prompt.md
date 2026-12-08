@@ -37,7 +37,7 @@ with all their rules **except where the creative standard below overrides them**
 one option, not a must). Read the files they point to before you start: the `town-story-scripts` skill, the
 `make-town-video` skill step 3, `bounce/STORY_PIPELINE.md` (whole file), the `bounce/tools/plan_story.py`
 docstring and `examples/demo/plan.json`. Also look at `videos/lie_hair/` for a finished example, and read
-`bot/lessons.md` (what the real YouTube retention of earlier videos taught us) if it exists.
+`bot/lessons.md` (what the real YouTube retention of earlier videos taught us) if it exists. Lessons refine the creative standard below; where one contradicts it (e.g. "don't spend effort on the camera"), the standard wins.
 
 ## Creative standard 2 (user, 2026-12-08): retention first
 

@@ -35,16 +35,23 @@ CREDITS_PER_CHAR = 0.44      # what ElevenLabs bills this account per character 
 
 # ---------------------------------------------------------------- the iPhone copy
 def need_ffmpeg():
-    """GitHub's ubuntu-24.04 runners no longer ship FFmpeg: install it the first time a video is touched."""
+    """GitHub's ubuntu-24.04 runners no longer ship FFmpeg: install Ubuntu's own package, each try under a hard time
+    limit (a plain apt-get hung for 15 minutes on 2026-12-08), with a 60 s wait for the package lock."""
     if shutil.which("ffprobe") and shutil.which("ffmpeg"):
         return
-    print("installing FFmpeg ...")
-    for _ in range(3):
-        r = subprocess.run("sudo apt-get update -qq && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -qq "
-                           "ffmpeg >/dev/null", shell=True)
-        if r.returncode == 0 and shutil.which("ffprobe"):
-            return
-    raise RuntimeError("FFmpeg could not be installed")
+    apt = "sudo DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=60 -o Acquire::http::Timeout=30 "
+    for k in range(2):
+        print(f"installing FFmpeg (try {k + 1}) ...", flush=True)
+        try:
+            subprocess.run(apt + "update -qq && " + apt + "install -y -qq --no-install-recommends ffmpeg",
+                           shell=True, timeout=360, stdout=subprocess.DEVNULL)
+        except subprocess.SubprocessError as e:
+            print(f"apt-get gave up: {type(e).__name__}", flush=True)
+        if shutil.which("ffprobe") and shutil.which("ffmpeg"):
+            break
+    if not (shutil.which("ffprobe") and shutil.which("ffmpeg")):
+        raise RuntimeError("FFmpeg could not be installed")
+    print("FFmpeg ready:", shutil.which("ffmpeg"), flush=True)
 
 
 def probe(path):

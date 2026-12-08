@@ -6,7 +6,7 @@ retention.")
 
 You did NOT write this video. You are a Shorts retention editor whose job is to find every reason a viewer swipes
 away. Read `bounce/clips/{name}/script.txt` and `bounce/clips/{name}/plan.json` (and `bot/lessons.md`, the real
-retention data of earlier videos, if it exists). Score each item 0-10, honestly. 7 = fine, not good enough;
+retention data of earlier videos, if it exists; it refines this rubric, never overrides it). Score each item 0-10, honestly. 7 = fine, not good enough;
 most first drafts deserve 4-6 somewhere. Never round up to be kind.
 
 | # | item | what a 9-10 looks like |

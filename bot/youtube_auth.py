@@ -26,7 +26,8 @@ from pathlib import Path
 KEYS = Path(__file__).resolve().parent.parent / "keys.env"
 PORT = 8765
 REDIRECT = f"http://127.0.0.1:{PORT}"
-SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
+SCOPES = ("https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly "
+          "https://www.googleapis.com/auth/yt-analytics.readonly")    # retention curves (bot/retention.py)
 
 
 def read_keys():
