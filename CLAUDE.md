@@ -101,13 +101,20 @@ look, the engine, automatic production and public uploading; improve the creativ
   requires it via `NEW_STANDARD=1`): at most 40 % medium/chest shots, at least 20 % close-ups, 3 low, 2
   high/overhead and 2 wide shots, never the same composition twice in a row.
 - Captions: 2-4 word phrases, the spoken word in yellow (`post.build_captions`; `CAPTIONS=word` = the old style).
-- The bot's write job runs four Claude passes: **draft** (script + plan, no voice) -> **critic** (`bot/critic.md`,
-  a fresh session scoring 10 retention items out of 100 with concrete fixes -> review.json) -> **final** (applies
-  every fix, then voice + check) -> critic again (the final score, recorded in meta.json "review" and
-  `videos/<name>/review*.json`; never blocks the upload). No credits are spent before the critic has run.
-- Real retention: `retention.yml` (Mondays + by hand) runs `bot/retention.py` -> `bot/lessons.md` +
-  `bot/retention.json` (+ a Telegram summary). The picker, the writer and the critic read lessons.md. Retention
-  curves need the yt-analytics.readonly permission on the YouTube login; without it the report ranks by views.
+- The bot's write job (optimised 2026-12-08, user: "I am already experiencing Claude usage limits"): **one writer
+  session** (`bot/write_prompt.md`, draft: script + plan, no voice) -> **critic** (`bot/critic.md`, a separate
+  session with the script, a plan summary `bot/plan_summary.py` and the lessons INLINE, <= 6 turns, scoring 10
+  retention items incl. rewatch/loop out of 100 with concrete fixes) -> the writer session is **resumed** with the
+  review (`bot/final_prompt.md`: applies every fix, voice, check; a fresh full session only if resuming fails) ->
+  a one-turn, no-tools final score. Prompts: `bot/prompts.py`; every pass runs through `bot/claude_pass.py`, which
+  logs real usage to `usage.jsonl` (committed in `videos/<name>/`, summed in meta.json "claude", shown on
+  Telegram). No credits are spent before the critic has run. Test free: `creative-dryrun.yml` (mode old|new|both).
+- Real retention (`retention.yml`, Mondays + Thursdays + by hand; `bot/retention.py`): per video hook hold at 3 s
+  (swipe-aways), average % viewed, completion, rewatches, vs similar videos, and the sharpest losses mapped to the
+  beat, line and shots on screen (`videos/<name>/timings.json`, committed since 2026-12-08) -> `bot/lessons.md`
+  (lessons + weak spots + table) + `bot/retention.json` + Telegram. Read by the picker, writer and critic. Needs
+  the read-only analytics login `YT_ANALYTICS_REFRESH_TOKEN` (`python3 bot/youtube_auth.py --analytics` on the
+  Chromebook; the upload login is never touched); without it, views only.
 
 From the user's notes on Cocajola's tutorial (`~/video-notes/`, see `~/video-notes/INDEX.md`), on top of the
 engine's own rules (`bounce/STORY_PIPELINE.md`, `town-story-scripts` skill):

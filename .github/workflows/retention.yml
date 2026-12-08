@@ -1,10 +1,10 @@
-# Weekly: real YouTube retention of every published video -> bot/lessons.md, which the idea picker, the script
+# Twice a week: real YouTube retention of every published video -> bot/lessons.md, which the idea picker, the script
 # writer and the critic read (creative standard 2, user 2026-12-08: "continuous improvement using actual YouTube
 # retention analytics"). Read-only on YouTube; Claude Code on the user's subscription; free standard runner.
 name: retention
 on:
   schedule:
-    - cron: "41 10 * * 1"        # Mondays ~10:40 UK, between the 08:00 and 16:00 picks
+    - cron: "41 10 * * 1,4"      # Mondays + Thursdays ~10:40 UK, between the 08:00 and 16:00 picks
   workflow_dispatch:
     inputs:
       telegram:
@@ -24,6 +24,7 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      YT_ANALYTICS_REFRESH_TOKEN: ${{ secrets.YT_ANALYTICS_REFRESH_TOKEN }}   # read-only (youtube_auth.py --analytics)
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
