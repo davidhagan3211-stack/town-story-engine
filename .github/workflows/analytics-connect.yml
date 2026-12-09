@@ -1,0 +1,47 @@
+# Connect YouTube Analytics (read-only) for And Then What from the iPhone: Telegram sign-in button -> Google in
+# Safari -> the GitHub Pages callback (survive-shorts docs/oauth/, shared with Minute Mayhem) -> encrypted hand-over
+# via ntfy.sh -> bot/analytics_connect.py checks the channel against the upload login, saves the secret
+# ATW_ANALYTICS_REFRESH_TOKEN, confirms in Telegram and runs a real retention report. Upload login untouched.
+# Started by a change to bot/connect/request.txt (pushed by Claude) or by hand. Free standard runner.
+name: analytics-connect
+on:
+  push:
+    paths: ["bot/connect/request.txt"]
+  workflow_dispatch:
+concurrency:
+  group: analytics-connect
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  connect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      ATW_ANALYTICS_CLIENT_ID: ${{ secrets.ATW_ANALYTICS_CLIENT_ID }}
+      ATW_ANALYTICS_CLIENT_SECRET: ${{ secrets.ATW_ANALYTICS_CLIENT_SECRET }}
+      GH_SECRETS_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - name: Tools
+        run: |
+          pip install -q cryptography
+          npm install -g @anthropic-ai/claude-code
+      - name: Sign in, verify the channel, save, report
+        run: python3 bot/analytics_connect.py
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: retention-report
+          path: |
+            bot/lessons.md
+            bot/retention.json
+          if-no-files-found: ignore

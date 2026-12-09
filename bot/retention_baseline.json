@@ -1,0 +1,69 @@
+{
+ "_doc": "Frozen retention baseline (user, 2026-12-08). bot/retention.py compares every video published after it against these averages. Changed only by the user. completion = mean audienceWatchRatio over the last 10 % (see retention.py). Videos published on/after compare_from that are not in `videos` are compared.",
+ "set_on": "2026-12-08",
+ "compare_from": "2026-12-07",
+ "source": "retention report 2026-12-08 (9 judged videos: >=100 views, >=2 days old)",
+ "avg_view_pct": 68.0,
+ "completion": 0.461,
+ "references": [
+  "complain_cloud_snow",
+  "promise_gold",
+  "whisper_statue"
+ ],
+ "videos": {
+  "hug_heavy_maze": {
+   "title": "Heavy Hugs",
+   "views": 1717,
+   "avg_view_pct": 75.8,
+   "completion": 0.494
+  },
+  "complain_cloud_snow": {
+   "title": "Complaint Elves",
+   "views": 1038,
+   "avg_view_pct": 87.2,
+   "completion": 0.681
+  },
+  "brag_see_through": {
+   "title": "Fading Out",
+   "views": 1099,
+   "avg_view_pct": 60.1,
+   "completion": 0.352
+  },
+  "whisper_statue": {
+   "title": "Don't Whisper",
+   "views": 1231,
+   "avg_view_pct": 79.0,
+   "completion": 0.552
+  },
+  "reflection_pick": {
+   "title": "Picked Last",
+   "views": 1304,
+   "avg_view_pct": 55.6,
+   "completion": 0.375
+  },
+  "phone_dinner_door": {
+   "title": "The Door Nobody Sees",
+   "views": 1333,
+   "avg_view_pct": 58.3,
+   "completion": 0.376
+  },
+  "cut_line_baseplate": {
+   "title": "Stuck Feet",
+   "views": 1332,
+   "avg_view_pct": 55.5,
+   "completion": 0.377
+  },
+  "promise_gold": {
+   "title": "Gold Teeth",
+   "views": 1642,
+   "avg_view_pct": 79.8,
+   "completion": 0.578
+  },
+  "fall_clock": {
+   "title": "In this town, laughing at a fall costs one second",
+   "views": 2338,
+   "avg_view_pct": 60.5,
+   "completion": 0.362
+  }
+ }
+}

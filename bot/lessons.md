@@ -1,76 +1,80 @@
-# What our real YouTube numbers say (2026-12-08)
+# What our real YouTube numbers say (2026-12-09)
 
-Made by bot/retention.py; read by pick.py, write_prompt.md and critic.md.
-> Retention curves need the YouTube Analytics permission (yt-analytics.readonly), which this login doesn't have: ranked by views until it is added.
-
+Built by code (bot/retention.py, no AI pass); read by pick.py, write_prompt.md and the critic. Goals: fewer swipe-aways, higher % viewed, completion, rewatches.
 ## Lessons for the next stories
 
-- **No retention curve exists yet, so I can't say where the biggest drop is.** `bot/retention.json` has `"analytics": false`, so there is no per-second data. `bot/lessons.md` doesn't exist. Two other limits apply:
-  - Views depend partly on age. The three "worst" were posted 6–8 Dec and the best are older (`promise_door_doctor` was posted today).
-  - Likes per 1k points a different way. `promise_door_doctor` has 22 likes per 1k, above most of the channel, while `hug_heavy_maze` has only 6 despite 1,733 views.
-  - Treat everything below as a hypothesis from 3 vs 3 videos. Get the YouTube analytics permission before trusting any of it.
+User's directives (2026-12-08), apply to every new story:
+- No unnecessary character introductions: a character appears doing something, never presented ("This is Max...").
+- Immediate physical consequences: the rule's effect is on screen, big, in the first seconds and after every trigger.
+- No narrated stillness: never a beat where the narrator explains while nobody on screen moves or anything changes.
+- Increasingly entertaining events throughout: each event bigger or funnier than the one before, to the last second.
 
-- **Change the set whenever the story changes place.** The three best use 4–6 sets each.
-  - `fall_clock` uses playground, school_front, school_hall and cafeteria.
-  - `promise_gold` uses school_front, dining_room, bedroom, driveway and school_hall.
-  - `hug_heavy_maze` uses park and maze_gate/maze_hall.
-  - `complain_cloud_snow` is all 26 beats in `north_pole`. `promise_door_doctor` is 2 sets, with 12 of its 23 beats in one maze_hall. Keep any one set to about half the beats at most.
+### High-retention references (user, 2026-12-08): study their openings and escalation
+- Complaint Elves (videos/complain_cloud_snow/): 87 % viewed, 68 % completion. Opens: "In this town, complaining at Santa's workshop turns you into an elf. / I'm Red, and I complain about everything."
+- Gold Teeth (videos/promise_gold/): 80 % viewed, 58 % completion. Opens: "In this town, every broken promise turns one of your teeth gold. / Break ten, and your whole smile glitters."
+- Don't Whisper (videos/whisper_statue/): 79 % viewed, 55 % completion. Opens: "In this town, whisper once and you freeze solid until someone shouts. / Ben whispered his lunch order. Click. Frozen mid-sentence."
 
-- **Pick a rule that people already break every day, and that fires on a visible action.** The best rules are laughing at a fall, hugging, and breaking a promise. They need no setup and the first beat can show them. The worst need a world or a condition first.
-  - "Complaining at Santa's workshop" is tied to a place.
-  - "Staying up past bedtime" produces a teacher.
-  - "Saying I promise" opens a door.
-  - Make the first line about an everyday act the viewer has done, not a place or a time.
+### When a pattern may become a permanent rule
 
-- **Open on the rule happening to a bystander, in one clear physical gag.** `fall_clock` beat 1 is a stranger (ben) running and falling at the "fall" word, with two kids laughing (joy faces) and a whoosh. It's a low wide follow shot, and the whole joke reads with the sound off. The weaker openings are calmer:
-  - `complain_cloud_snow` opens with an extra (kai) in a wide north_pole shot and no sound effect.
-  - `bedtime_teacher` opens on a medium shot of a teacher and Red standing.
-  - Caveat: `promise_gold` has no sound effect in beat 1 and still did well, and `hug_heavy_maze` has only a late boing at word 8. The hook evidence is therefore weak.
+Judged videos so far: 9 (>= 100 views, >= 2 days old). A pattern seen here becomes a permanent creative rule only when it holds in >= 3 judged videos in the same direction, in two retention reports, with >= 12 judged videos on the channel, and the user agrees. Until then it is a hypothesis: use it, but never as a rule.
 
-- **Keep one rule and one fix, and explain it in one line.** `bedtime_teacher` (279 words) stacks too much:
-  - a teacher appears for each minute awake;
-  - each teacher deletes a room;
-  - a doctor explains the cure;
-  - "teach a teacher" is the fix, which turns out to be a lullaby.
-  - `promise_door_doctor` (267 words) explains its rule mid-story ("a door only shuts for good when you keep the promise it came from"), then needs 7 more fixes.
-  - `promise_gold` is the shortest at 164 words. Its rule and fix are one idea, "a promise kept late still counts", and it scored the best likes per 1k at 26.
-  - Aim for 160–260 words with a single fix stated once.
+## New videos vs the baseline (68 % viewed, 46 % completion; set 2026-12-08)
 
-- **End by turning the rule into the hero's habit or something the whole town does, not by giving it up.** The best three end on:
-  - "I catch it" (`fall_clock`, after Nora trips on the stairs);
-  - "So we all hug" (`hug_heavy_maze`);
-  - "Even the late ones" (`promise_gold`).
-  - The worst three end on abstaining: "I never complain… go home", "So I go to bed", "The doors stay shut". An ending that does something beats one that stops doing something.
+- The Tattle Count: waiting for data (0 views; judged at >= 100 views and 2 days old)
+- Lights Out: waiting for data (0 views; judged at >= 100 views and 2 days old)
+- The Promise Door: waiting for data (0 views; judged at >= 100 views and 2 days old)
 
-- **Put a bystander, a crowd or a villain in the way of the fix, so it takes action rather than a quiet gesture.**
-  - `fall_clock` has fifty kids slipping on marbles, and Red helps every one.
-  - `hug_heavy_maze` has the mayor blocking the only exit, and the whole town hugs him.
-  - `complain_cloud_snow` is solved by saying thank-yous down a row.
-  - `bedtime_teacher` is solved by singing, and the teachers just fall asleep.
-  - The pattern is thin evidence and `complain_cloud_snow` partly breaks it, so treat it as a lean, not a rule.
+## Where recent videos lost viewers
 
-- **Don't spend effort on the cover or the camera yet.** The data doesn't separate the two groups:
-  - The cover template is the same in both (Red with hands on head, plus an antagonist, plus 😱). `fall_clock` and `promise_gold` have no `cover` block and are still among the best.
-  - Shot counts per beat are about 2–3 in all six.
+### Complaint Elves (videos/complain_cloud_snow/): at or above the channel average
+- at 5.5 s it lost 5 % of the remaining viewers: beat 2 ""Brr, it's freezing!" Boing. My ears went pointy." (set north_pole; shots medium/chest, close/high; actions red:pose, red:face, redelf:show, red:vanish, redelf:face, None:sfx)
+- at 2.1 s it lost 3 % of the remaining viewers: beat 0 "In this town, complaining at Santa's workshop turns you into an elf." (set north_pole; shots wide/chest, close/chest, medium/chest, medium/chest; actions kai:run, kai:face, kaielf:show, kai:vanish, kaielf:face, head:face, kaielf:po)
+- at 9.6 s it lost 2 % of the remaining viewers: beat 3 ""These shoes are ugly!" Poof. Even my shoes turned green." (set north_pole; shots medium/ground, wide/ground; actions redelf:face, redelf:hop, redelf:face)
+### Gold Teeth (videos/promise_gold/): at or above the channel average
+- at 1.8 s it lost 4 % of the remaining viewers: beat 0 "In this town, every broken promise turns one of your teeth gold." (set school_front; shots medium/chest, close/chest, medium/chest; actions red:run, red:face, nora:point, nora:face, red:turn)
+- at 5.3 s it lost 4 % of the remaining viewers: beat 1 "Break ten, and your whole smile glitters." (set school_hall; shots medium/chest, medium/chest; actions red:face, nora:face, nora:wave)
+- at 7.7 s it lost 4 % of the remaining viewers: beat 3 "I'm Red." (set school_front; shots medium/chest, close/chest; actions red:face, red:pose)
+### Don't Whisper (videos/whisper_statue/): at or above the channel average
+- at 5.7 s it lost 7 % of the remaining viewers: beat 1 "Ben whispered his lunch order. Click. Frozen mid-sentence." (set cafeteria; shots medium/chest, close/chest; actions ben:face, ben:pose, lady:face, lady:pose, ben:pose)
+- at 8.9 s it lost 6 % of the remaining viewers: beat 2 "The lunch lady, a stern giant named Mrs. Grumble, rolled him out like a decoration." (set cafeteria; shots medium/chest, close/chest, medium/ground; actions ben:pose, lady:face, lady:pose)
+- at 14.6 s it lost 4 % of the remaining viewers: beat 4 "Then my little sister Zoe tugged my sleeve." (set cafeteria; shots medium/chest, close/chest; actions zoe:walk, zoe:face, leo:face, leo:turn)
+### Heavy Hugs (videos/hug_heavy_maze/): rewatch (estimate): 0.35 vs channel 0.39
+- at 5.6 s it lost 5 % of the remaining viewers: beat 2 "Hug your dad? Thud. Another inch." (set park; shots medium/chest, close/chest; actions red:hug, red:sink, red:face, dad:face)
+- at 7.7 s it lost 5 % of the remaining viewers: beat 3 "But there's a second rule. A hug given back splits the weight in half." (set park; shots medium/chest, medium/chest, close/chest; actions red:hug, red:sink, nora:sink, red:face, nora:face)
+- at 67.9 s it lost 4 % of the remaining viewers: beat 25 "In this town, every hug makes you heavier. So we all hug." (set park; shots medium/chest, medium/chest; actions red:hug, red:face, red:sink)
+### In this town, laughing at a fall costs one second (videos/fall_clock/): average % viewed: 60.51 vs channel 67.98; completion: 0.36 vs channel 0.46; rewatch (estimate): 0.31 vs channel 0.39
+- at 1.8 s it lost 6 % of the remaining viewers: beat 0 "In this town, laughing at a fall costs one second of life." (set playground; shots wide/ground, medium/chest, wide/chest; actions ben:run, ben:face, ben:fall, zoe:face, zoe:point, kai:face)
+- at 8.9 s it lost 4 % of the remaining viewers: beat 4 "Me? I'm Red, the clumsiest kid in school." (set school_front; shots medium/chest, close/chest, wide/chest; actions red:wave, red:face, red:face, red:pose)
+- at 5.4 s it lost 4 % of the remaining viewers: beat 2 "Trip on the stairs? Ha. Minus one second." (set school_hall; shots wide/chest, medium/ground, wide/chest, wide/chest; actions ben:run, ben:face, ben:fall, zoe:face, zoe:point)
+### Fading Out (videos/brag_see_through/): average % viewed: 60.11 vs channel 67.98; completion: 0.35 vs channel 0.46; rewatch (estimate): 0.30 vs channel 0.39
+- at 2.0 s it lost 4 % of the remaining viewers: beat 0 "In this town, every brag makes you a little see-through." (set school_hall; shots wide/ground, medium/chest, close/chest; actions red:run, red:face, red:pose, red:turn, ben:face, mia:face)
+- at 2.7 s it lost 4 % of the remaining viewers: beat 1 "I'm Red, and I brag about everything." (set school_hall; shots medium/chest, close/chest; actions red:face, red:pose, mia:nod)
+- at 10.9 s it lost 4 % of the remaining viewers: beat 5 "By lunch, you could see the lockers right through my belly." (set school_hall; shots medium/chest, close/chest; actions red:hold, red:face, red:point, zoe:face)
+### The Door Nobody Sees (videos/phone_dinner_door/): average % viewed: 58.32 vs channel 67.98; completion: 0.38 vs channel 0.46; rewatch (estimate): 0.25 vs channel 0.39
+- at 6.2 s it lost 6 % of the remaining viewers: beat 2 "I just scroll my phone." (set dining_room; shots close/chest; actions red:hold, red:face, mom:face)
+- at 2.1 s it lost 3 % of the remaining viewers: beat 0 "In this town, ignoring Mom opens a door only you can see." (set dining_room; shots medium/chest, close/chest; actions red:hold, red:face, mom:face, mom:point, red:jump, red:face)
+- at 13.7 s it lost 3 % of the remaining viewers: beat 6 "A door only closes when you answer the call it came from." (set dining_room; shots medium/chest, close/chest; actions red:face, red:point, mom:face)
+### Picked Last (videos/reflection_pick/): average % viewed: 55.64 vs channel 67.98; completion: 0.38 vs channel 0.46; rewatch (estimate): 0.30 vs channel 0.39
+- at 6.5 s it lost 7 % of the remaining viewers: beat 3 "Mia. Kai. Zoe. Nora. Everyone. Then me. Last." (set playground; shots wide/chest, medium/chest, close/chest; actions mia:walk, kai:walk, zoe:walk, nora:walk, red:face, red:pose)
+- at 5.7 s it lost 6 % of the remaining viewers: beat 2 "At recess, two captains picked teams." (set playground; shots medium/chest, medium/chest; actions ben:face, dex:face, ben:point, dex:point, red:face)
+- at 8.9 s it lost 5 % of the remaining viewers: beat 4 "I looked down at the puddle. My reflection waved. I never waved." (set playground; shots medium/high, medium/chest, close/chest; actions red:face, red:pose, refl:show, refl:face, refl:wave, red:face)
+### Stuck Feet (videos/cut_line_baseplate/): average % viewed: 55.53 vs channel 67.98; completion: 0.38 vs channel 0.46; rewatch (estimate): 0.27 vs channel 0.39
+- at 7.2 s it lost 6 % of the remaining viewers: beat 2 "I'm Red, and I was starving, so I squeezed in ahead of Kai." (set cafeteria; shots medium/chest, medium/chest, medium/chest; actions red:face, red:walk, red:turn, kai:face, kai:pose)
+- at 2.2 s it lost 5 % of the remaining viewers: beat 0 "In this town, cutting in line glues your feet down forever." (set cafeteria; shots medium/ground, medium/ground, close/ground; actions red:run, red:face, red:turn, red:sink, red:face, kai:face, zoe:face, lady:hold)
+- at 5.0 s it lost 4 % of the remaining viewers: beat 1 "Friday lunch. The cafeteria line was a mile long." (set cafeteria; shots wide/chest, medium/chest, wide/chest; actions lady:hold)
 
 ## The numbers (best first)
 
-| video | views | likes | comments | likes per 1k views |
-|---|---|---|---|---|
-| In this town, laughing at a fall costs one second | 2338 | 38 | 1 | 16 |
-| Heavy Hugs | 1733 | 11 | 0 | 6 |
-| Gold Teeth | 1644 | 43 | 1 | 26 |
-| The Door Nobody Sees | 1335 | 25 | 0 | 19 |
-| Stuck Feet | 1332 | 28 | 0 | 21 |
-| Picked Last | 1302 | 21 | 0 | 16 |
-| Don't Whisper | 1232 | 20 | 0 | 16 |
-| Fading Out | 1191 | 18 | 1 | 15 |
-| The Tattle Count | 1050 | 17 | 0 | 16 |
-| Complaint Elves | 1047 | 13 | 0 | 12 |
-| Lights Out | 905 | 11 | 2 | 12 |
-| The Promise Door | 733 | 16 | 0 | 22 |
-| The Last Slice | 0 | 0 | 0 | 0 |
-| Winning Ages You | 0 | 0 | 0 | 0 |
-| Five More Minutes | 0 | 0 | 0 | 0 |
-| Brick Secrets | 0 | 0 | 0 | 0 |
-| Shadow Walks Away | 0 | 0 | 0 | 0 |
+Exact from YouTube: views, avg % viewed. Derived from the retention curve (audienceWatchRatio, which counts replays, so it starts above 100 % on Shorts): completion ~ share reaching the end; watch ratio at 3 s is NOT the swipe-away rate. Engaged share = engagedViews / views: NOT Studio's stayed-to-watch (that has no API metric); loops lower it, so it is shown for reference only. Rewatch = an ESTIMATE (opening plays above 1 per view); YouTube reports no rewatch metric.
+
+| video | views | avg % viewed | completion | engaged share (loops lower it; not swipe-away) | watch ratio at 3 s (incl. replays) | rewatch (estimate) | vs similar videos | biggest loss (beat: line) |
+|---|---|---|---|---|---|---|---|---|
+| Complaint Elves | 1038 | 87 % | 68 % | 36 % | 1.46 | 0.61 | 0.72 | 5.5 s, beat 2: "Brr, it's freezing!" Boing. My ears went pointy. |
+| Gold Teeth | 1642 | 80 % | 58 % | 60 % | 1.37 | 0.54 | 0.68 | 1.8 s, beat 0: In this town, every broken promise turns one of your teeth gold. |
+| Don't Whisper | 1231 | 79 % | 55 % | 42 % | 1.41 | 0.54 | 0.65 | 5.7 s, beat 1: Ben whispered his lunch order. Click. Frozen mid-sentence. |
+| Heavy Hugs | 1717 | 76 % | 49 % | 44 % | 1.24 | 0.35 | 0.68 | 5.6 s, beat 2: Hug your dad? Thud. Another inch. |
+| In this town, laughing at a fall costs one second | 2338 | 61 % | 36 % | 59 % | 1.11 | 0.31 | 0.48 | 1.8 s, beat 0: In this town, laughing at a fall costs one second of life. |
+| Fading Out | 1099 | 60 % | 35 % | 42 % | 1.15 | 0.30 | 0.48 | 2.0 s, beat 0: In this town, every brag makes you a little see-through. |
+| The Door Nobody Sees | 1333 | 58 % | 38 % | 46 % | 1.14 | 0.25 | 0.62 | 6.2 s, beat 2: I just scroll my phone. |
+| Picked Last | 1304 | 56 % | 38 % | 40 % | 1.15 | 0.30 | 0.66 | 6.5 s, beat 3: Mia. Kai. Zoe. Nora. Everyone. Then me. Last. |
+| Stuck Feet | 1332 | 56 % | 38 % | 44 % | 1.10 | 0.27 | 0.52 | 7.2 s, beat 2: I'm Red, and I was starving, so I squeezed in ahead of Kai. |

@@ -72,9 +72,14 @@ test.
   a one-turn, no-tools final score. Prompts: `bot/prompts.py`; every pass runs through `bot/claude_pass.py`, which
   logs real usage to `usage.jsonl` (committed in `videos/<name>/`, summed in meta.json "claude", shown on
   Telegram). No credits are spent before the critic has run. Test free: `creative-dryrun.yml` (mode old|new|both).
-- Real retention (`retention.yml`, Mondays + Thursdays + by hand; `bot/retention.py`): per video hook hold at 3 s
-  (swipe-aways), average % viewed, completion, rewatches, vs similar videos, and the sharpest losses mapped to the
-  beat, line and shots on screen (`videos/<name>/timings.json`, committed since 2026-12-08) -> `bot/lessons.md`
-  (lessons + weak spots + table) + `bot/retention.json` + Telegram. Read by the picker, writer and critic. Needs
-  the read-only analytics login `YT_ANALYTICS_REFRESH_TOKEN` (`python3 bot/youtube_auth.py --analytics` on the
-  Chromebook; the upload login is never touched); without it, views only.
+- Real retention (`retention.yml`, Mondays + Thursdays + by hand; `bot/retention.py`, **deterministic, no Claude
+  pass**; user 2026-12-08): per video avg % viewed (exact), completion and watch ratio at 3 s (from
+  audienceWatchRatio, which counts replays, so it starts above 1 on Shorts: the 3 s value is NOT the swipe-away
+  rate), engaged share = engagedViews/views (reference only: loops lower it; Studio's swiped-away vs
+  stayed has no API metric), rewatch = an ESTIMATE (opening plays above 1 per view), and the sharpest losses mapped to the beat on
+  screen -> `bot/lessons.md` (user's directives + reference videos + new videos vs the frozen baseline
+  `bot/retention_baseline.json` 68 % viewed / 46 % completion + rule-evidence gate + weak spots + table) +
+  `bot/retention.json` + Telegram. Read by the picker, writer and critic. Permanent creative rules only with
+  repeated evidence (>= 3 judged videos, two reports, >= 12 judged on the channel, the user agrees). `--claude` =
+  optional hypotheses, manual only. Login: `ATW_ANALYTICS_*` (iPhone sign-in, `analytics_connect.py`); without
+  it, views only.
