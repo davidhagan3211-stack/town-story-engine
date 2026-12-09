@@ -23,6 +23,7 @@ Judged videos so far: 9 (>= 100 views, >= 2 days old). A pattern seen here becom
 - The Tattle Count: waiting for data (0 views; judged at >= 100 views and 2 days old)
 - Lights Out: waiting for data (0 views; judged at >= 100 views and 2 days old)
 - The Promise Door: waiting for data (0 views; judged at >= 100 views and 2 days old)
+- Height Thief: waiting for data (0 views; judged at >= 100 views and 2 days old)
 
 ## Where recent videos lost viewers
 
@@ -49,7 +50,7 @@ Judged videos so far: 9 (>= 100 views, >= 2 days old). A pattern seen here becom
 ### Fading Out (videos/brag_see_through/): average % viewed: 60.11 vs channel 67.98; completion: 0.35 vs channel 0.46; rewatch (estimate): 0.30 vs channel 0.39
 - at 2.0 s it lost 4 % of the remaining viewers: beat 0 "In this town, every brag makes you a little see-through." (set school_hall; shots wide/ground, medium/chest, close/chest; actions red:run, red:face, red:pose, red:turn, ben:face, mia:face)
 - at 2.7 s it lost 4 % of the remaining viewers: beat 1 "I'm Red, and I brag about everything." (set school_hall; shots medium/chest, close/chest; actions red:face, red:pose, mia:nod)
-- at 10.9 s it lost 4 % of the remaining viewers: beat 5 "By lunch, you could see the lockers right through my belly." (set school_hall; shots medium/chest, close/chest; actions red:hold, red:face, red:point, zoe:face)
+- at 5.5 s it lost 4 % of the remaining viewers: beat 2 "I'm the fastest kid in school. Fade." (set school_hall; shots wide/ground, medium/chest; actions red:run, red:face, ben:look, ben:face, red:pose)
 ### The Door Nobody Sees (videos/phone_dinner_door/): average % viewed: 58.32 vs channel 67.98; completion: 0.38 vs channel 0.46; rewatch (estimate): 0.25 vs channel 0.39
 - at 6.2 s it lost 6 % of the remaining viewers: beat 2 "I just scroll my phone." (set dining_room; shots close/chest; actions red:hold, red:face, mom:face)
 - at 2.1 s it lost 3 % of the remaining viewers: beat 0 "In this town, ignoring Mom opens a door only you can see." (set dining_room; shots medium/chest, close/chest; actions red:hold, red:face, mom:face, mom:point, red:jump, red:face)
@@ -74,7 +75,7 @@ Exact from YouTube: views, avg % viewed. Derived from the retention curve (audie
 | Don't Whisper | 1231 | 79 % | 55 % | 42 % | 1.41 | 0.54 | 0.65 | 5.7 s, beat 1: Ben whispered his lunch order. Click. Frozen mid-sentence. |
 | Heavy Hugs | 1717 | 76 % | 49 % | 44 % | 1.24 | 0.35 | 0.68 | 5.6 s, beat 2: Hug your dad? Thud. Another inch. |
 | In this town, laughing at a fall costs one second | 2338 | 61 % | 36 % | 59 % | 1.11 | 0.31 | 0.48 | 1.8 s, beat 0: In this town, laughing at a fall costs one second of life. |
-| Fading Out | 1099 | 60 % | 35 % | 42 % | 1.15 | 0.30 | 0.48 | 2.0 s, beat 0: In this town, every brag makes you a little see-through. |
+| Fading Out | 1099 | 60 % | 36 % | 42 % | 1.15 | 0.30 | 0.48 | 2.0 s, beat 0: In this town, every brag makes you a little see-through. |
 | The Door Nobody Sees | 1333 | 58 % | 38 % | 46 % | 1.14 | 0.25 | 0.62 | 6.2 s, beat 2: I just scroll my phone. |
 | Picked Last | 1304 | 56 % | 38 % | 40 % | 1.15 | 0.30 | 0.66 | 6.5 s, beat 3: Mia. Kai. Zoe. Nora. Everyone. Then me. Last. |
 | Stuck Feet | 1332 | 56 % | 38 % | 44 % | 1.10 | 0.27 | 0.52 | 7.2 s, beat 2: I'm Red, and I was starving, so I squeezed in ahead of Kai. |
