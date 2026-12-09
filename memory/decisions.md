@@ -1,5 +1,6 @@
 # Decisions (newest first; one line each; the user's words in quotes where it matters)
 
+- 2026-12-09 [ATW] Directives from the Height Thief review (predicted 7.4/10, not measured): premise once / one rule, no empty sky or ground, stakes + urgency, stronger comic twist, ending loops to the opening. On main (70072f9), in lessons.md + retention.py DIRECTIVES; tested against real analytics.
 - 2026-12-09 [ATW] Retention (user): references Complaint Elves, Gold Teeth, Don't Whisper; directives: no needless character intros, immediate physical consequences, no narrated stillness, escalating events; compare new videos to the frozen baseline 68 % viewed / 46 % completion (bot/retention_baseline.json); permanent rules only with repeated evidence (>=3 judged videos, 2 reports, >=12 judged, user agrees); analytics deterministic, no Claude pass; keep 2 public uploads a day.
 - 2026-12-08 [ATW] Draft pass: guides + inventories inlined by bot/prompts.py pack(), no engine edits, tools dropped: draft 22 turns/1.42M -> 5 turns/0.33M; whole writing 1.18M -> 0.76M, critic 58 (same range). On the branch; main awaits the user's OK.
 - 2026-12-08 [ATW] v3 merged to main after tests (render lie_hair: hook at frame 0; dry run: -18% tokens, same critic score).
