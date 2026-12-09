@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "analytics": true,
  "baseline": {
   "avg_view_pct": 67.981,
@@ -916,7 +916,7 @@
    "weaknesses": [
     "rewatch (estimate): 0.35 vs channel 0.39"
    ],
-   "score": 59.35
+   "score": 61.16
   },
   {
    "views": 1038,
@@ -1771,10 +1771,8 @@
     }
    ],
    "vs_similar": 0.72,
-   "weaknesses": [
-    "engaged share: 0.36 vs channel 0.46"
-   ],
-   "score": 72.74
+   "weaknesses": [],
+   "score": 76.93
   },
   {
    "views": 1099,
@@ -2632,10 +2630,9 @@
    "weaknesses": [
     "average % viewed: 60.11 vs channel 67.98",
     "completion: 0.35 vs channel 0.46",
-    "engaged share: 0.42 vs channel 0.46",
     "rewatch (estimate): 0.30 vs channel 0.39"
    ],
-   "score": 46.58
+   "score": 47.16
   },
   {
    "views": 1231,
@@ -3490,10 +3487,8 @@
     }
    ],
    "vs_similar": 0.65,
-   "weaknesses": [
-    "engaged share: 0.42 vs channel 0.46"
-   ],
-   "score": 64.49
+   "weaknesses": [],
+   "score": 66.96
   },
   {
    "views": 1304,
@@ -4351,10 +4346,9 @@
    "weaknesses": [
     "average % viewed: 55.64 vs channel 67.98",
     "completion: 0.38 vs channel 0.46",
-    "engaged share: 0.40 vs channel 0.46",
     "rewatch (estimate): 0.30 vs channel 0.39"
    ],
-   "score": 45.14
+   "score": 45.83
   },
   {
    "views": 1333,
@@ -5214,7 +5208,7 @@
     "completion: 0.38 vs channel 0.46",
     "rewatch (estimate): 0.25 vs channel 0.39"
    ],
-   "score": 46.47
+   "score": 46.67
   },
   {
    "views": 1332,
@@ -6072,10 +6066,9 @@
    "weaknesses": [
     "average % viewed: 55.53 vs channel 67.98",
     "completion: 0.38 vs channel 0.46",
-    "engaged share: 0.44 vs channel 0.46",
     "rewatch (estimate): 0.27 vs channel 0.39"
    ],
-   "score": 45.19
+   "score": 45.49
   },
   {
    "views": 0,
@@ -7016,7 +7009,7 @@
    ],
    "vs_similar": 0.68,
    "weaknesses": [],
-   "score": 67.49
+   "score": 68.35
   },
   {
    "views": 2338,
@@ -7876,7 +7869,7 @@
     "completion: 0.36 vs channel 0.46",
     "rewatch (estimate): 0.31 vs channel 0.39"
    ],
-   "score": 48.91
+   "score": 47.87
   }
  ]
 }

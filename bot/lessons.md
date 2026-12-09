@@ -1,4 +1,4 @@
-# What our real YouTube numbers say (2026-12-08)
+# What our real YouTube numbers say (2026-12-09)
 
 Built by code (bot/retention.py, no AI pass); read by pick.py, write_prompt.md and the critic. Goals: fewer swipe-aways, higher % viewed, completion, rewatches.
 ## Lessons for the next stories
@@ -26,7 +26,7 @@ Judged videos so far: 9 (>= 100 views, >= 2 days old). A pattern seen here becom
 
 ## Where recent videos lost viewers
 
-### Complaint Elves (videos/complain_cloud_snow/): engaged share: 0.36 vs channel 0.46
+### Complaint Elves (videos/complain_cloud_snow/): at or above the channel average
 - at 5.5 s it lost 5 % of the remaining viewers: beat 2 ""Brr, it's freezing!" Boing. My ears went pointy." (set north_pole; shots medium/chest, close/high; actions red:pose, red:face, redelf:show, red:vanish, redelf:face, None:sfx)
 - at 2.1 s it lost 3 % of the remaining viewers: beat 0 "In this town, complaining at Santa's workshop turns you into an elf." (set north_pole; shots wide/chest, close/chest, medium/chest, medium/chest; actions kai:run, kai:face, kaielf:show, kai:vanish, kaielf:face, head:face, kaielf:po)
 - at 9.6 s it lost 2 % of the remaining viewers: beat 3 ""These shoes are ugly!" Poof. Even my shoes turned green." (set north_pole; shots medium/ground, wide/ground; actions redelf:face, redelf:hop, redelf:face)
@@ -34,7 +34,7 @@ Judged videos so far: 9 (>= 100 views, >= 2 days old). A pattern seen here becom
 - at 1.8 s it lost 4 % of the remaining viewers: beat 0 "In this town, every broken promise turns one of your teeth gold." (set school_front; shots medium/chest, close/chest, medium/chest; actions red:run, red:face, nora:point, nora:face, red:turn)
 - at 5.3 s it lost 4 % of the remaining viewers: beat 1 "Break ten, and your whole smile glitters." (set school_hall; shots medium/chest, medium/chest; actions red:face, nora:face, nora:wave)
 - at 7.7 s it lost 4 % of the remaining viewers: beat 3 "I'm Red." (set school_front; shots medium/chest, close/chest; actions red:face, red:pose)
-### Don't Whisper (videos/whisper_statue/): engaged share: 0.42 vs channel 0.46
+### Don't Whisper (videos/whisper_statue/): at or above the channel average
 - at 5.7 s it lost 7 % of the remaining viewers: beat 1 "Ben whispered his lunch order. Click. Frozen mid-sentence." (set cafeteria; shots medium/chest, close/chest; actions ben:face, ben:pose, lady:face, lady:pose, ben:pose)
 - at 8.9 s it lost 6 % of the remaining viewers: beat 2 "The lunch lady, a stern giant named Mrs. Grumble, rolled him out like a decoration." (set cafeteria; shots medium/chest, close/chest, medium/ground; actions ben:pose, lady:face, lady:pose)
 - at 14.6 s it lost 4 % of the remaining viewers: beat 4 "Then my little sister Zoe tugged my sleeve." (set cafeteria; shots medium/chest, close/chest; actions zoe:walk, zoe:face, leo:face, leo:turn)
@@ -46,7 +46,7 @@ Judged videos so far: 9 (>= 100 views, >= 2 days old). A pattern seen here becom
 - at 1.8 s it lost 6 % of the remaining viewers: beat 0 "In this town, laughing at a fall costs one second of life." (set playground; shots wide/ground, medium/chest, wide/chest; actions ben:run, ben:face, ben:fall, zoe:face, zoe:point, kai:face)
 - at 8.9 s it lost 4 % of the remaining viewers: beat 4 "Me? I'm Red, the clumsiest kid in school." (set school_front; shots medium/chest, close/chest, wide/chest; actions red:wave, red:face, red:face, red:pose)
 - at 5.4 s it lost 4 % of the remaining viewers: beat 2 "Trip on the stairs? Ha. Minus one second." (set school_hall; shots wide/chest, medium/ground, wide/chest, wide/chest; actions ben:run, ben:face, ben:fall, zoe:face, zoe:point)
-### Fading Out (videos/brag_see_through/): average % viewed: 60.11 vs channel 67.98; completion: 0.35 vs channel 0.46; engaged share: 0.42 vs channel 0.46; rewatch (estimate): 0.30 vs channel 0.39
+### Fading Out (videos/brag_see_through/): average % viewed: 60.11 vs channel 67.98; completion: 0.35 vs channel 0.46; rewatch (estimate): 0.30 vs channel 0.39
 - at 2.0 s it lost 4 % of the remaining viewers: beat 0 "In this town, every brag makes you a little see-through." (set school_hall; shots wide/ground, medium/chest, close/chest; actions red:run, red:face, red:pose, red:turn, ben:face, mia:face)
 - at 2.7 s it lost 4 % of the remaining viewers: beat 1 "I'm Red, and I brag about everything." (set school_hall; shots medium/chest, close/chest; actions red:face, red:pose, mia:nod)
 - at 10.9 s it lost 4 % of the remaining viewers: beat 5 "By lunch, you could see the lockers right through my belly." (set school_hall; shots medium/chest, close/chest; actions red:hold, red:face, red:point, zoe:face)
@@ -54,20 +54,20 @@ Judged videos so far: 9 (>= 100 views, >= 2 days old). A pattern seen here becom
 - at 6.2 s it lost 6 % of the remaining viewers: beat 2 "I just scroll my phone." (set dining_room; shots close/chest; actions red:hold, red:face, mom:face)
 - at 2.1 s it lost 3 % of the remaining viewers: beat 0 "In this town, ignoring Mom opens a door only you can see." (set dining_room; shots medium/chest, close/chest; actions red:hold, red:face, mom:face, mom:point, red:jump, red:face)
 - at 13.7 s it lost 3 % of the remaining viewers: beat 6 "A door only closes when you answer the call it came from." (set dining_room; shots medium/chest, close/chest; actions red:face, red:point, mom:face)
-### Stuck Feet (videos/cut_line_baseplate/): average % viewed: 55.53 vs channel 67.98; completion: 0.38 vs channel 0.46; engaged share: 0.44 vs channel 0.46; rewatch (estimate): 0.27 vs channel 0.39
-- at 7.2 s it lost 6 % of the remaining viewers: beat 2 "I'm Red, and I was starving, so I squeezed in ahead of Kai." (set cafeteria; shots medium/chest, medium/chest, medium/chest; actions red:face, red:walk, red:turn, kai:face, kai:pose)
-- at 2.2 s it lost 5 % of the remaining viewers: beat 0 "In this town, cutting in line glues your feet down forever." (set cafeteria; shots medium/ground, medium/ground, close/ground; actions red:run, red:face, red:turn, red:sink, red:face, kai:face, zoe:face, lady:hold)
-- at 5.0 s it lost 4 % of the remaining viewers: beat 1 "Friday lunch. The cafeteria line was a mile long." (set cafeteria; shots wide/chest, medium/chest, wide/chest; actions lady:hold)
-### Picked Last (videos/reflection_pick/): average % viewed: 55.64 vs channel 67.98; completion: 0.38 vs channel 0.46; engaged share: 0.40 vs channel 0.46; rewatch (estimate): 0.30 vs channel 0.39
+### Picked Last (videos/reflection_pick/): average % viewed: 55.64 vs channel 67.98; completion: 0.38 vs channel 0.46; rewatch (estimate): 0.30 vs channel 0.39
 - at 6.5 s it lost 7 % of the remaining viewers: beat 3 "Mia. Kai. Zoe. Nora. Everyone. Then me. Last." (set playground; shots wide/chest, medium/chest, close/chest; actions mia:walk, kai:walk, zoe:walk, nora:walk, red:face, red:pose)
 - at 5.7 s it lost 6 % of the remaining viewers: beat 2 "At recess, two captains picked teams." (set playground; shots medium/chest, medium/chest; actions ben:face, dex:face, ben:point, dex:point, red:face)
 - at 8.9 s it lost 5 % of the remaining viewers: beat 4 "I looked down at the puddle. My reflection waved. I never waved." (set playground; shots medium/high, medium/chest, close/chest; actions red:face, red:pose, refl:show, refl:face, refl:wave, red:face)
+### Stuck Feet (videos/cut_line_baseplate/): average % viewed: 55.53 vs channel 67.98; completion: 0.38 vs channel 0.46; rewatch (estimate): 0.27 vs channel 0.39
+- at 7.2 s it lost 6 % of the remaining viewers: beat 2 "I'm Red, and I was starving, so I squeezed in ahead of Kai." (set cafeteria; shots medium/chest, medium/chest, medium/chest; actions red:face, red:walk, red:turn, kai:face, kai:pose)
+- at 2.2 s it lost 5 % of the remaining viewers: beat 0 "In this town, cutting in line glues your feet down forever." (set cafeteria; shots medium/ground, medium/ground, close/ground; actions red:run, red:face, red:turn, red:sink, red:face, kai:face, zoe:face, lady:hold)
+- at 5.0 s it lost 4 % of the remaining viewers: beat 1 "Friday lunch. The cafeteria line was a mile long." (set cafeteria; shots wide/chest, medium/chest, wide/chest; actions lady:hold)
 
 ## The numbers (best first)
 
-Exact from YouTube: views, avg % viewed. Derived from the retention curve (audienceWatchRatio, which counts replays, so it starts above 100 % on Shorts): completion ~ share reaching the end; watch ratio at 3 s is NOT the swipe-away rate. Engaged share = engagedViews / views, the API's nearest proxy for Studio's stayed-to-watch (n/a = the API refused the metric). Rewatch = an ESTIMATE (opening plays above 1 per view); YouTube reports no rewatch metric.
+Exact from YouTube: views, avg % viewed. Derived from the retention curve (audienceWatchRatio, which counts replays, so it starts above 100 % on Shorts): completion ~ share reaching the end; watch ratio at 3 s is NOT the swipe-away rate. Engaged share = engagedViews / views: NOT Studio's stayed-to-watch (that has no API metric); loops lower it, so it is shown for reference only. Rewatch = an ESTIMATE (opening plays above 1 per view); YouTube reports no rewatch metric.
 
-| video | views | avg % viewed | completion | engaged share (API proxy for stayed-to-watch) | watch ratio at 3 s (incl. replays) | rewatch (estimate) | vs similar videos | biggest loss (beat: line) |
+| video | views | avg % viewed | completion | engaged share (loops lower it; not swipe-away) | watch ratio at 3 s (incl. replays) | rewatch (estimate) | vs similar videos | biggest loss (beat: line) |
 |---|---|---|---|---|---|---|---|---|
 | Complaint Elves | 1038 | 87 % | 68 % | 36 % | 1.46 | 0.61 | 0.72 | 5.5 s, beat 2: "Brr, it's freezing!" Boing. My ears went pointy. |
 | Gold Teeth | 1642 | 80 % | 58 % | 60 % | 1.37 | 0.54 | 0.68 | 1.8 s, beat 0: In this town, every broken promise turns one of your teeth gold. |
@@ -76,5 +76,5 @@ Exact from YouTube: views, avg % viewed. Derived from the retention curve (audie
 | In this town, laughing at a fall costs one second | 2338 | 61 % | 36 % | 59 % | 1.11 | 0.31 | 0.48 | 1.8 s, beat 0: In this town, laughing at a fall costs one second of life. |
 | Fading Out | 1099 | 60 % | 35 % | 42 % | 1.15 | 0.30 | 0.48 | 2.0 s, beat 0: In this town, every brag makes you a little see-through. |
 | The Door Nobody Sees | 1333 | 58 % | 38 % | 46 % | 1.14 | 0.25 | 0.62 | 6.2 s, beat 2: I just scroll my phone. |
-| Stuck Feet | 1332 | 56 % | 38 % | 44 % | 1.10 | 0.27 | 0.52 | 7.2 s, beat 2: I'm Red, and I was starving, so I squeezed in ahead of Kai. |
 | Picked Last | 1304 | 56 % | 38 % | 40 % | 1.15 | 0.30 | 0.66 | 6.5 s, beat 3: Mia. Kai. Zoe. Nora. Everyone. Then me. Last. |
+| Stuck Feet | 1332 | 56 % | 38 % | 44 % | 1.10 | 0.27 | 0.52 | 7.2 s, beat 2: I'm Red, and I was starving, so I squeezed in ahead of Kai. |
