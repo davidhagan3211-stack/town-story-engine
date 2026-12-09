@@ -1,0 +1,33 @@
+{
+  "title": "Golden Compliments",
+  "youtube_title": "In this town, every compliment turns you into solid gold",
+  "youtube_description": "In this town, every compliment turns you into solid gold.\n\n#roblox #robloxstory #shorts #robloxanimation #funny",
+  "youtube_tags": [
+    "roblox",
+    "roblox story",
+    "in this town",
+    "gold",
+    "compliment",
+    "shorts",
+    "roblox animation"
+  ],
+  "tiktok_caption": "One nice compliment and your best friend turns to solid gold. Then the mayor starts buying statues... #roblox #robloxstory #inthistown #fyp #funny",
+  "review": {
+    "draft": 56,
+    "final": 60,
+    "verdict": "A stranger would likely stay through the first 20 s on the gold-statue gag, but the 20-35 s chase is the weakest stretch: it is mostly talking and tiny wide shots, and the insult attempts are a list rather than an escalation. Many would swipe before the payoff, and the loop only partly lands because"
+  },
+  "claude": {
+    "passes": [
+      "draft",
+      "critic",
+      "final",
+      "score"
+    ],
+    "turns": 33,
+    "minutes": 11.8,
+    "tokens": 2808336,
+    "output_tokens": 66396,
+    "cost_equiv_usd": 1.61
+  }
+}

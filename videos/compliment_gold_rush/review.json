@@ -1,0 +1,32 @@
+{
+ "scores": {
+  "hook": 6,
+  "problem": 6,
+  "escalation": 6,
+  "complication": 6,
+  "climax": 5,
+  "reward": 6,
+  "rewatch": 8,
+  "camera": 6,
+  "acting": 6,
+  "comedy_pace": 5
+ },
+ "total": 60,
+ "verdict": "A stranger would likely stay through the first 20 s on the gold-statue gag, but the 20-35 s chase is the weakest stretch: it is mostly talking and tiny wide shots, and the insult attempts are a list rather than an escalation. Many would swipe before the payoff, and the loop only partly lands because the story rests on narrated stillness (the mid-clock beats 8-11 with Mia frozen) instead of physical action.",
+ "fixes": [
+  "beat 0: Frame 0 is a close ground shot of Leo and Mia with a whoosh, so the gold lands at w3 rather than at peak. Open on Mia already solid gold mid-pose with a GOLD sign and a clunk sfx at 0.0, xclose low, with Leo screaming in the foreground and the statue pile already behind them. Make the first spoken words the clunk, so the viewer sees the consequence before the rule is spoken.",
+  "beat 0: The wide-high shot at w8 shows tiny people. Replace it with a low shot up at Mia that fills the frame with her gold body, the pile and Nora's reaction, so there is no empty ground.",
+  "beat 1: The premise is stated (\"Mia was my best friend\") but the stakes are weak: Mia is already gold in beat 0, so there is no loss to feel yet. Show Mia cheering a compliment and freezing in front of Leo here, or open with her already gold and add a line like \"I had until noon to save her\" by 8 s. The mayor's bag of cash then reads as a threat rather than a price list.",
+  "beat 2-3: The escalation is the same gag four times (point, compliment, clunk, repeat). Vary it: a compliment that freezes someone mid-air and they crash onto a car, a gold kid toppling a slide, a statue falling on the mayor's limo. Show a stack of gold growing past the frame in a low shot, and have kids fling compliments across the whole park in a chain reaction, so each trigger is physically bigger than the last.",
+  "beat 4: Wide top shot of a mostly empty park breaks the \"frame the action\" directive. Use a low shot up through the gold statues that fill the frame, with Leo small among them; cut to Leo's face only once the statues have towered over him.",
+  "beat 6-7: The 11:50 clock is a good threat, but the chase is two guards running at Leo from wide shots, then a pratfall. Add a physical obstacle: Leo slides under a gold statue, knocks a trophy case into the guards, and a guard gets stuck in the door. Put the camera low and close on the feet and the crash so the viewer feels the chase, not just a diagram of it.",
+  "beat 8: This is pure explanation (\"Compliments freeze you, so an insult must crack you free\") with Leo standing still thinking, which breaks the no-narrated-stillness rule. Fold the idea into action: Leo trips, mutters an accidental insult, and a gold guard cracks in front of him. Then the plan is discovered rather than explained, and it saves about 3 s.",
+  "beat 9-11: Two failed insults are a repeated gag with the same staging (Leo points, a guard reacts), and the guard hugging Leo is a good laugh but is shot medium. Make the failures escalate: a guard sobs and hugs Leo, then four guards queue up to cry and hug, and the clock keeps hitting 11:57, 11:58, 11:59 with a close on the clock face. Shoot the hug as a close two-shot and keep the clock visible so the suspense survives the jokes.",
+  "beat 11: The winning insult (\"Your shoes smell like old soup\") is the biggest moment but is staged with Leo alone in xclose. Add a physical reaction: the shout visibly blasts a shockwave, sound lines and a cracking sfx, and the guards stagger back before Mia cracks out. A sound effect (crack) should hit exactly on 'soup'.",
+  "beat 12: Strong, but Mia bursts out and then only points, so the release has no payoff for the viewer. Have Mia punch or kick a falling gold chunk into a guard's face, with a close low shot, a clank sfx and a physical hit, so the rescue lands with action rather than posing.",
+  "beat 13-14: \"Every guard turned solid gold\" is the best twist, but the setup is thin: the mayor's \"Great work, boys!\" is not planted earlier. Plant it at beat 5 (the mayor praises Mia and she freezes, so the viewer learns he cannot stop himself complimenting), and in beat 13 add a close on his mouth, the tell, before the wide. Add a dramatic beat of delay before the third clunk so the guards' realisation is the laugh.",
+  "beat 15-16: The ending has two payoffs, the sale and then the sorry/clunk, and 'Mia grinned and sold them back' is a summary rather than a shown action. Cut or trim the sale to a quick money-bag swap, and make the last beat land at the final word: 'Nice shoes, though. Clunk.' ends on Mia freezing, so keep it and cut any frames after the clunk. Also plant 'Say sorry' as a visual: Leo's shoes are already muddy in beat 0 so the closing 'Nice shoes' is a callback.",
+  "beat 16: The loop is the best element, but it only works if frame 0 is the same gold pose. Make the last frame of Mia gold with the same pose, sign and sparkle as the first frame of beat 0 so the video replays seamlessly. Match the camera angle (xclose ground, az=0) for both frames.",
+  "pace overall: The count of 17 beats at ~270 words is fine, but beats 6, 8, 9 and 10 each hold 3-4 shots of a static hall with the same Leo/Mia pair. Move one of them to a different set (the museum with golden statues in a row) to refresh the picture, and make sure every beat has at least one prop that moves or breaks."
+ ]
+}

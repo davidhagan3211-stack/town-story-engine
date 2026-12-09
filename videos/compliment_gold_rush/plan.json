@@ -1,0 +1,2975 @@
+{
+ "standard": 2,
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "nora": "nora",
+  "kai": "kai",
+  "lily": "lily",
+  "theo": "theo",
+  "mayor": "mayor",
+  "g1": "fogg",
+  "g2": "pizza_guy",
+  "g3": "dad"
+ },
+ "cover": {
+  "text": "COMPLIMENT = GOLD \ud83d\ude31",
+  "chars": [
+   {
+    "who": "mia",
+    "face": "blank",
+    "pose": "both_arms_up"
+   },
+   {
+    "who": "leo",
+    "face": "scream",
+    "pose": "hands_on_head"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, every compliment turns you into solid gold.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -4,
+     0.5,
+     -25
+    ],
+    "mia": [
+     2,
+     0.5,
+     0
+    ],
+    "nora": [
+     9,
+     -1,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "drop",
+     "at": "w3",
+     "height": 5
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "kick": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "mia",
+     "size": "xclose",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w8",
+     "on": [
+      "leo",
+      "mia",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 35
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "thud",
+     "w3",
+     0.9
+    ],
+    [
+     "sparkle",
+     "w3",
+     0.8
+    ]
+   ],
+   "life": [
+    3,
+    2
+   ],
+   "props": [
+    {
+     "pos": [
+      -1.0,
+      -3.0,
+      0.0
+     ],
+     "size": [
+      1.6,
+      0.8,
+      0.5
+     ],
+     "color": "#facc15",
+     "yaw": 0
+    },
+    {
+     "pos": [
+      -0.5,
+      -3.3,
+      0.0
+     ],
+     "size": [
+      1.6,
+      0.8,
+      0.5
+     ],
+     "color": "#facc15",
+     "yaw": 15
+    }
+   ]
+  },
+  {
+   "text": "Mia was my best friend. Now Mayor Greed slammed down a bag of cash. Ten thousand per statue!",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -9,
+     0.5,
+     -25
+    ],
+    "mia": [
+     -3,
+     0.5,
+     0
+    ],
+    "mayor": [
+     11,
+     0.5,
+     60
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag",
+     "until": "end"
+    },
+    {
+     "who": "mayor",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6,
+      0.5
+     ]
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "evil",
+     "at": "w6"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w8",
+     "face": "grin"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w14",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "kick": "w8"
+    },
+    {
+     "at": "w14",
+     "on": "mayor",
+     "size": "xclose",
+     "height": "chest",
+     "az": 12
+    }
+   ],
+   "not_shown": {
+    "statue": "Mia herself is the gold statue; no separate statue prop exists"
+   },
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "$10,000",
+     "over": "mayor",
+     "show": "w14",
+     "color": "#22c55e",
+     "size": 0.9
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      8,
+      -3,
+      0
+     ],
+     "size": [
+      1.5,
+      1,
+      1
+     ],
+     "color": "#22c55e",
+     "yaw": 10
+    },
+    {
+     "pos": [
+      10,
+      -3,
+      0
+     ],
+     "size": [
+      1.5,
+      1,
+      1
+     ],
+     "color": "#22c55e",
+     "yaw": -20
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w8",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Suddenly everyone complimented everyone. Nice hat! Clunk. Great shirt! Clunk.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -6,
+     0.5,
+     -20
+    ],
+    "lily": [
+     0,
+     0.5,
+     0
+    ],
+    "theo": [
+     6,
+     0.5,
+     20
+    ],
+    "leo": [
+     -3,
+     4,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "point",
+     "at": "w4",
+     "face": "joy",
+     "xy": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "point",
+     "at": "w7",
+     "xy": [
+      6,
+      0.5
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w9",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w7",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": -20
+    },
+    {
+     "at": "w5",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "kick": "w6"
+    },
+    {
+     "at": "w7",
+     "on": "theo",
+     "size": "close",
+     "height": "ground",
+     "az": -12
+    },
+    {
+     "at": "w8",
+     "on": "theo",
+     "size": "xclose",
+     "height": "chest",
+     "az": 15,
+     "kick": "w9"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "lily",
+     "show": "w6",
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "GOLD",
+     "over": "theo",
+     "show": "w9",
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w6",
+     0.7
+    ],
+    [
+     "thud",
+     "w6",
+     0.7
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.7
+    ],
+    [
+     "thud",
+     "w9",
+     0.7
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Kids threw compliments like grenades. Gold piled up higher and higher.",
+   "set": "park",
+   "place": {
+    "kai": [
+     -10,
+     0.5,
+     -30
+    ],
+    "theo": [
+     7,
+     0.5,
+     30
+    ],
+    "lily": [
+     0,
+     0,
+     0
+    ],
+    "leo": [
+     -9,
+     -3,
+     0
+    ],
+    "mia": [
+     10,
+     -5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": "w1",
+     "dx": 2,
+     "dy": 0,
+     "height": 2
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1",
+     "face": "evil"
+    },
+    {
+     "who": "theo",
+     "do": "run",
+     "at": "w5",
+     "to": [
+      4,
+      3
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "face": "terror",
+     "at": "w1"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w6",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "kai",
+     "size": "medium",
+     "height": "ground",
+     "az": -30
+    },
+    {
+     "at": "w3",
+     "on": [
+      "kai",
+      "theo"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 20,
+     "kick": "w3"
+    },
+    {
+     "at": "w6",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w8",
+     "on": [
+      "lily",
+      "mia",
+      "leo"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "lily",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -12,
+      -5,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 10
+    },
+    {
+     "pos": [
+      -8.8,
+      -5,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": -8
+    },
+    {
+     "pos": [
+      -10.7,
+      -5,
+      1.4
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 20
+    },
+    {
+     "pos": [
+      -11.4,
+      -5.2,
+      2.8
+     ],
+     "size": [
+      2.4,
+      1.6,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": -15
+    },
+    {
+     "pos": [
+      8,
+      -6,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 10
+    },
+    {
+     "pos": [
+      11.2,
+      -6,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": -8
+    },
+    {
+     "pos": [
+      9.3,
+      -6,
+      1.4
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 20
+    },
+    {
+     "pos": [
+      8.6,
+      -6.2,
+      2.8
+     ],
+     "size": [
+      2.4,
+      1.6,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": -15
+    },
+    {
+     "pos": [
+      -3.0,
+      -4.0,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 0
+    },
+    {
+     "pos": [
+      -2.5,
+      -4.3,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 15
+    },
+    {
+     "pos": [
+      -2.0,
+      -4.6,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 30
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w1",
+     0.7
+    ],
+    [
+     "thud",
+     "w6",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Soon the whole park was gold. I was the last one standing.",
+   "set": "park",
+   "place": {
+    "leo": [
+     0,
+     1,
+     0
+    ],
+    "kai": [
+     -8,
+     0.5,
+     0
+    ],
+    "lily": [
+     8,
+     0.5,
+     0
+    ],
+    "theo": [
+     -4,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w9",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w9",
+     "turn": 40
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "kai",
+      "lily",
+      "theo"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "xclose",
+     "height": "ground",
+     "az": 8
+    },
+    {
+     "at": "w11",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -18
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "kai",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "GOLD",
+     "over": "lily",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "GOLD",
+     "over": "theo",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "props": [
+    {
+     "pos": [
+      -13,
+      -6,
+      0
+     ],
+     "size": [
+      2.2,
+      2.2,
+      6
+     ],
+     "color": "#facc15",
+     "yaw": 12
+    },
+    {
+     "pos": [
+      13,
+      -6,
+      0
+     ],
+     "size": [
+      2.2,
+      2.2,
+      6
+     ],
+     "color": "#facc15",
+     "yaw": 12
+    },
+    {
+     "pos": [
+      -11,
+      -9,
+      0
+     ],
+     "size": [
+      2.2,
+      2.2,
+      6
+     ],
+     "color": "#facc15",
+     "yaw": 12
+    },
+    {
+     "pos": [
+      11,
+      -9,
+      0
+     ],
+     "size": [
+      2.2,
+      2.2,
+      6
+     ],
+     "color": "#facc15",
+     "yaw": 12
+    },
+    {
+     "pos": [
+      0,
+      -10,
+      0
+     ],
+     "size": [
+      2.2,
+      2.2,
+      6
+     ],
+     "color": "#facc15",
+     "yaw": 12
+    },
+    {
+     "pos": [
+      -18,
+      -3,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 10
+    },
+    {
+     "pos": [
+      -14.8,
+      -3,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": -8
+    },
+    {
+     "pos": [
+      -16.7,
+      -3,
+      1.4
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 20
+    },
+    {
+     "pos": [
+      -17.4,
+      -3.2,
+      2.8
+     ],
+     "size": [
+      2.4,
+      1.6,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": -15
+    },
+    {
+     "pos": [
+      14,
+      -3,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 10
+    },
+    {
+     "pos": [
+      17.2,
+      -3,
+      0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": -8
+    },
+    {
+     "pos": [
+      15.3,
+      -3,
+      1.4
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 20
+    },
+    {
+     "pos": [
+      14.6,
+      -3.2,
+      2.8
+     ],
+     "size": [
+      2.4,
+      1.6,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": -15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mayor Greed patted golden Mia. Beautiful! His guards hauled her to the museum.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -10,
+     -3,
+     -20
+    ],
+    "mia": [
+     1,
+     0.5,
+     0
+    ],
+    "mayor": [
+     -4,
+     0.5,
+     30
+    ],
+    "g1": [
+     5,
+     3,
+     30
+    ],
+    "g2": [
+     9,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w2",
+     "face": "grin"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "joy",
+     "at": "w5"
+    },
+    {
+     "who": "g1",
+     "do": "scoop",
+     "at": "w8",
+     "target": "mia"
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": "w8"
+    },
+    {
+     "who": "leo",
+     "do": "run",
+     "at": "w12",
+     "to": [
+      -10,
+      1
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mayor",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": "w5",
+     "on": "mayor",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w8",
+     "on": [
+      "g1",
+      "mia"
+     ],
+     "size": "close",
+     "height": "ground",
+     "az": -20
+    },
+    {
+     "at": "w12",
+     "on": "leo",
+     "size": "wide",
+     "height": "chest",
+     "az": 30
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w8",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "It opened at noon. Then she'd be his forever. Ten minutes left.",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     -10,
+     3,
+     -30
+    ],
+    "mia": [
+     3,
+     0.5,
+     0
+    ],
+    "mayor": [
+     -5,
+     0.5,
+     -30
+    ],
+    "g1": [
+     10,
+     -1,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag",
+     "until": "end"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w8",
+     "face": "smug"
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "sus",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "look",
+     "at": "w9",
+     "turn": -25
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w9",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 15
+    },
+    {
+     "at": "w3",
+     "on": [
+      "mayor",
+      "mia",
+      "leo"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "leo",
+     "size": "xclose",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "11:50",
+     "pos": [
+      0,
+      -5,
+      9
+     ],
+     "show": 0,
+     "color": "#ef4444",
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Guards chased me down the hall. I crashed into everything.",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     0,
+     -8,
+     0
+    ],
+    "g1": [
+     -12,
+     -10,
+     0
+    ],
+    "g2": [
+     12,
+     -10,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      0,
+      2
+     ],
+     "dur": 1.5
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "g1",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -9,
+      1
+     ],
+     "dur": 2
+    },
+    {
+     "who": "g2",
+     "do": "run",
+     "at": 0,
+     "to": [
+      9,
+      1
+     ],
+     "dur": 2
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "pain",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "g1",
+      "g2"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "height": "ground",
+     "az": 12,
+     "kick": "w7"
+    },
+    {
+     "at": "w9",
+     "on": [
+      "leo",
+      "g1",
+      "g2"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "11:52",
+     "pos": [
+      0,
+      -5,
+      9
+     ],
+     "show": 0,
+     "color": "#ef4444",
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w7",
+     0.9
+    ],
+    [
+     "boing",
+     "w7",
+     0.6
+    ],
+    [
+     "whoosh",
+     0,
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "pos": [
+      -4.0,
+      -6.0,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 0
+    },
+    {
+     "pos": [
+      -3.5,
+      -6.3,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 15
+    },
+    {
+     "pos": [
+      -3.0,
+      -6.6,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 30
+    },
+    {
+     "pos": [
+      5.0,
+      -7.0,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 0
+    },
+    {
+     "pos": [
+      5.5,
+      -7.3,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 15
+    },
+    {
+     "pos": [
+      6.0,
+      -7.6,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 30
+    }
+   ]
+  },
+  {
+   "text": "Compliments freeze you, so an insult must crack you free.",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     -3,
+     0.5,
+     -20
+    ],
+    "mia": [
+     3,
+     0.5,
+     0
+    ],
+    "g1": [
+     -11,
+     0.5,
+     -20
+    ],
+    "g2": [
+     11,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "think",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "g1",
+     "do": "walk",
+     "at": "w3",
+     "to": [
+      -8,
+      0.5
+     ]
+    },
+    {
+     "who": "g2",
+     "do": "walk",
+     "at": "w3",
+     "to": [
+      8,
+      0.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "evil",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w5"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "grin",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "xclose",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w3",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 25
+    },
+    {
+     "at": "w7",
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": -15
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "11:55",
+     "pos": [
+      0,
+      -5,
+      9
+     ],
+     "show": 0,
+     "color": "#ef4444",
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I tried one. Your socks are okay. A guard giggled.",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     -3,
+     0.5,
+     -20
+    ],
+    "mia": [
+     3,
+     0.5,
+     0
+    ],
+    "g1": [
+     -9,
+     0.5,
+     20
+    ],
+    "g2": [
+     10,
+     -3,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "happy",
+     "at": 0
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "grin",
+     "at": "w8"
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "joy",
+     "at": "w9"
+    },
+    {
+     "who": "g1",
+     "do": "hop",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w4",
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 12
+    },
+    {
+     "at": "w8",
+     "on": "g1",
+     "size": "medium",
+     "height": "ground",
+     "az": -5
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "11:57",
+     "pos": [
+      0,
+      -5,
+      9
+     ],
+     "show": 0,
+     "color": "#ef4444",
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Your jokes are boring. A guard cried and hugged me.",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     -10
+    ],
+    "mia": [
+     6,
+     -1,
+     0
+    ],
+    "g2": [
+     -8,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w0",
+     "xy": [
+      6,
+      -1
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": 0
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "cry",
+     "at": "w5"
+    },
+    {
+     "who": "g2",
+     "do": "hug",
+     "at": "w8",
+     "to": "leo"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "g2",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w8",
+     "on": "g2",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "kick": "w8"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "11:58",
+     "pos": [
+      0,
+      -5,
+      9
+     ],
+     "show": 0,
+     "color": "#ef4444",
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nothing worked. Eleven fifty-nine. I took a huge breath and yelled, Your shoes smell like old soup!",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     -2,
+     0.5,
+     -10
+    ],
+    "mia": [
+     3,
+     0.5,
+     0
+    ],
+    "g1": [
+     -11,
+     0.5,
+     -30
+    ],
+    "g2": [
+     12,
+     0.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "pain",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w0",
+     "face": "worried"
+    },
+    {
+     "who": "g1",
+     "do": "walk",
+     "at": "w1",
+     "to": [
+      -8,
+      0.5
+     ]
+    },
+    {
+     "who": "g2",
+     "do": "walk",
+     "at": "w1",
+     "to": [
+      9,
+      0.5
+     ]
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w5",
+     "face": "terror"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w10",
+     "face": "scream",
+     "hold": 2.0
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w2",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 30
+    },
+    {
+     "at": "w5",
+     "on": "leo",
+     "size": "close",
+     "height": "ground",
+     "az": -10
+    },
+    {
+     "at": "w10",
+     "on": "leo",
+     "size": "xclose",
+     "height": "ground",
+     "az": 8,
+     "kick": "w10"
+    },
+    {
+     "at": "w16",
+     "on": "mia",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "11:59",
+     "pos": [
+      0,
+      -5,
+      9
+     ],
+     "show": 0,
+     "color": "#ef4444",
+     "size": 1.4
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w10",
+     0.5
+    ]
+   ]
+  },
+  {
+   "text": "Crack! Gold chunks rained down. Mia burst out, furious.",
+   "set": "school_hall_night",
+   "place": {
+    "leo": [
+     -5,
+     0.5,
+     -30
+    ],
+    "mia": [
+     2,
+     0.5,
+     0
+    ],
+    "g1": [
+     -11,
+     0.5,
+     -20
+    ],
+    "g2": [
+     11,
+     0.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "tada",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "mia",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "shock",
+     "at": "w0"
+    },
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w2"
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "scream",
+     "at": "w0"
+    },
+    {
+     "who": "g1",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "g2",
+     "do": "hop",
+     "at": "w0"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w8",
+     "xy": [
+      -5,
+      0.5
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "furious",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "xclose",
+     "height": "ground",
+     "az": 0,
+     "kick": 0.1
+    },
+    {
+     "at": "w2",
+     "on": [
+      "mia",
+      "leo",
+      "g1",
+      "g2"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 30
+    },
+    {
+     "at": "w6",
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -10,
+     "kick": "w8"
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.9
+    ],
+    [
+     "sparkle",
+     0,
+     0.8
+    ],
+    [
+     "boing",
+     "w2",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "props": [
+    {
+     "pos": [
+      -1.0,
+      -4.0,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 0
+    },
+    {
+     "pos": [
+      -0.5,
+      -4.3,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 15
+    },
+    {
+     "pos": [
+      0.0,
+      -4.6,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 30
+    },
+    {
+     "pos": [
+      5.0,
+      -5.0,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 0
+    },
+    {
+     "pos": [
+      5.5,
+      -5.3,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 15
+    },
+    {
+     "pos": [
+      6.0,
+      -5.6,
+      0.0
+     ],
+     "size": [
+      3,
+      2,
+      1.4
+     ],
+     "color": "#facc15",
+     "yaw": 30
+    }
+   ]
+  },
+  {
+   "text": "Mayor Greed stormed in. Great work, boys!",
+   "set": "school_hall_night",
+   "place": {
+    "mia": [
+     -10,
+     0.5,
+     30
+    ],
+    "leo": [
+     -14,
+     2,
+     -20
+    ],
+    "g1": [
+     -8,
+     -3,
+     0
+    ],
+    "g2": [
+     -2,
+     -3,
+     0
+    ],
+    "g3": [
+     9,
+     -3,
+     0
+    ],
+    "mayor": [
+     3,
+     -12,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "g3",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3,
+      5
+     ],
+     "dur": 1.6
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "g1",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    },
+    {
+     "who": "g2",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    },
+    {
+     "who": "g3",
+     "do": "face",
+     "face": "happy",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "g1",
+      "g2",
+      "g3"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w4",
+     "on": "mayor",
+     "size": "xclose",
+     "height": "ground",
+     "az": 0,
+     "kick": "w5"
+    },
+    {
+     "at": "w6",
+     "on": "g2",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Clunk. Clunk. Clunk. Every guard turned solid gold.",
+   "set": "school_hall_night",
+   "place": {
+    "g1": [
+     -6,
+     0.5,
+     15
+    ],
+    "g2": [
+     0,
+     0.5,
+     0
+    ],
+    "g3": [
+     6,
+     0.5,
+     -15
+    ],
+    "mayor": [
+     0,
+     -4,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "g1",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w0",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "g2",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w1",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "g3",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2",
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "mayor",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w3",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "g1",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "kick": "w0"
+    },
+    {
+     "at": "w1",
+     "on": "g2",
+     "size": "close",
+     "height": "ground",
+     "az": -10,
+     "kick": "w1"
+    },
+    {
+     "at": "w2",
+     "on": "g3",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "kick": "w2"
+    },
+    {
+     "at": "w3",
+     "on": [
+      "g1",
+      "g2",
+      "g3",
+      "mayor"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 30
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "g1",
+     "show": "w0",
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "GOLD",
+     "over": "g2",
+     "show": "w1",
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "GOLD",
+     "over": "g3",
+     "show": "w2",
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w0",
+     0.7
+    ],
+    [
+     "thud",
+     "w0",
+     0.8
+    ],
+    [
+     "thud",
+     "w1",
+     0.8
+    ],
+    [
+     "thud",
+     "w2",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia grinned and sold them back to the mayor. Ten thousand each.",
+   "set": "school_front",
+   "place": {
+    "mia": [
+     -2,
+     0.5,
+     -10
+    ],
+    "mayor": [
+     6,
+     0.5,
+     60
+    ],
+    "g1": [
+     0,
+     -3,
+     0
+    ],
+    "g2": [
+     8,
+     -3,
+     0
+    ],
+    "g3": [
+     -8,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "grin",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "mayor",
+     "do": "face",
+     "face": "cry",
+     "at": "w3"
+    },
+    {
+     "who": "mayor",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag",
+     "until": "end"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      0,
+      -3
+     ]
+    },
+    {
+     "who": "g1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "g2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    },
+    {
+     "who": "g3",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "blank",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w3",
+     "on": [
+      "g1",
+      "g2",
+      "g3"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 30
+    },
+    {
+     "at": "w9",
+     "on": "mayor",
+     "size": "close",
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "g1",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "GOLD",
+     "over": "g2",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "GOLD",
+     "over": "g3",
+     "show": 0,
+     "color": "#facc15",
+     "size": 1.0
+    },
+    {
+     "text": "$10,000",
+     "over": "mayor",
+     "show": "w9",
+     "hide": "w11",
+     "color": "#22c55e",
+     "size": 0.9
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Mia crossed her arms. Say sorry. Sorry. Nice shoes, though. Clunk.",
+   "set": "school_front",
+   "place": {
+    "leo": [
+     -6,
+     0.5,
+     -15
+    ],
+    "mia": [
+     3,
+     0.5,
+     15
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "furious",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "nod",
+     "at": "w6"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "blushing",
+     "at": "w8"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w10",
+     "face": "blank",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    },
+    {
+     "at": "w7",
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w10",
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "kick": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GOLD",
+     "over": "mia",
+     "show": "w10",
+     "color": "#facc15",
+     "size": 1.0
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w10",
+     0.8
+    ],
+    [
+     "thud",
+     "w10",
+     0.9
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  }
+ ]
+}

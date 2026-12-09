@@ -1,0 +1,33 @@
+{
+ "scores": {
+  "hook": 5,
+  "problem": 5,
+  "escalation": 6,
+  "complication": 6,
+  "climax": 5,
+  "reward": 6,
+  "rewatch": 7,
+  "camera": 6,
+  "acting": 5,
+  "comedy_pace": 5
+ },
+ "total": 56,
+ "verdict": "A stranger would likely stay for the first gold-statue gags but leak out during the long, static museum middle (beats 9-16) and the repeated clunk-and-freeze gag; the Clunk loop ending is good, but the video won't hold most viewers to it because the stakes arrive late and the hero's fix is just talking.",
+ "fixes": [
+  "beat 0: Frame 0 is a wide ground shot of tiny kids at school_front; replace it with an xclose low shot of Mia mid-clunk, already solid gold with sparkle and thud sfx at 0, and keep Leo's scream in frame. Spoken line starts at 0 with 'In this town, every compliment turns you into solid gold' over the already-gold peak, not the setup.",
+  "beat 0-1: The premise is shown twice (beat 0 drops Mia gold, beat 1 'I told Mia nice shoes. Clunk. Gold.' re-does it). Cut beat 1's re-demonstration or fold it so it only happens once. Better: beat 0 opens on Leo's own compliment landing on Mia, and the beat 1 text becomes the stakes ('She was my best friend and the mayor wanted her') so the 8 s problem arrives sooner.",
+  "beat 2: Mayor Greed and $10,000 is the actual problem, but it arrives at ~10 s and with a medium follow shot of a man walking. Open on a low close-up of the bag of cash hitting the ground and the mayor's evil grin, with the golden Mia in the frame, and say the stake line ('he wants Mia for his museum') here so the viewer knows what the hero will lose by ~8 s.",
+  "beats 3-5: Three beats of kids complimenting each other with the same gag (point, clunk, gold) and a pile of identical gold bricks. Merge into ONE escalating beat: compliment 1 gold a kid, compliment 2 gold a crowd, then a wide high shot where the whole park is gold statues and Leo is the last one standing. Make the pile grow on screen with props that fill the lower third, not 3 to 5 small bricks.",
+  "beat 6-7: The lunch lady and principal gags repeat the same clunk with no new twist. Cut beat 7 entirely or make the principal's compliment backfire (he praises the tie, the whole school's trophy case turns gold and tips over onto him). Add a visible consequence, such as gold weight cracking the floor or a golden kid rolling down the hall.",
+  "beats 9-12: Four-plus beats in school_hall_night where Mia stands frozen and Leo thinks; narration here only explains ('closed at noon', 'how do you unfreeze gold?') and the shots are mostly static close-ups. Compress to two beats and add motion: guards chase Leo through the museum, he crashes into display cases, a clock above Mia visibly ticks to noon. Show the countdown sign on screen the whole time for urgency.",
+  "beats 14-15: 'Your socks are okay. Nothing. Your jokes are boring. Still nothing.' is a repeated explanatory gag with Leo standing still pointing. Make each failed insult cost something visible: the first makes a guard laugh, the second makes a guard cry and hug him, and the third (the soup line) then lands as the payoff. Add a guard reaction cutaway per insult.",
+  "beat 16-17: The climax is Leo yelling while Mia stands still. Give it physical action: low xclose on Leo's mouth, shockwave rings, guards blown back across the hall, the gold cracks in slow motion and chunks bounce off the camera, then cut to Mia bursting out. Beat 17 sets 'crack' with 'hold' on a pose; add a visible dust cloud or screen shake via a kick on every chunk.",
+  "beat 18-19: The park chase and the mayor 'cut us off' are plain wide shots of people running with nothing at stake. Skip the park detour and have the mayor and guards arrive in the same museum hall, so the complication (mayor's order backfires) comes at ~35 s as a single punchy beat. Seed it earlier: in beat 2 have the mayor say 'Great work, boys!' to his men for the first grab so the callback is planted.",
+  "beat 21-22: 'Clunk. Clunk. Clunk.' on three guards works but beat 22 then lingers ('mouth hung open') on a close of the mayor with nothing moving, which is narrated stillness. Cut beat 22 into the end of beat 21 and replace with Mia pushing the gold guards onto a handcart and rolling them off with Leo as a jump cut.",
+  "beats 23-24: After the punchline (guards sold back, mayor cries) there is still 'Mia sighed... Say sorry' and the last gag; that is a good loop but it starts a new mini-story after the climax and gives viewers a leave point. Cut beat 23's 'Ten thousand each' to a 1-second sign flash, and make 24-25 one beat: Mia says 'Say sorry', Leo says 'Sorry. Nice shoes, though.' Clunk. Keep the last word as the landing and end on a hard cut to gold Mia with the first-frame sfx so it loops back into beat 0.",
+  "beat 25: Plant the loop earlier. In beat 0 make Mia's first reaction the same face and pose as the final frame, and have the sparkle/thud sfx land on the exact same timing in both so the replay feels seamless.",
+  "camera: Too many medium/chest and close/chest shots at beat starts and almost no true low angles (the plan uses 'ground' as the lowest, with none showing power from below), which breaks the 3 low shots requirement for the mayor and the 'Clunk' payoff. Add at least 3 low shots: mayor at beat 2, mayor at beat 19, and the guards running at beat 16. Add overhead on the gold pile in beat 5 and the museum floor in beat 11, and avoid mid-frame standing people.",
+  "acting: Characters in beats 9-15 hold 'hands_on_face blank' keep=true on Mia and nothing else moves. Give secondary characters reactions: guard 2 yawns, guard 1 checks his watch, a visitor takes a selfie with golden Mia, a kid tries to lick her. Add idle bounce to every frozen character and a different reaction face per line so no beat is a single static pose.",
+  "comedy/pace: Raise the real laughs. Put the best jokes in the last 20 s: the guards turning gold from the mayor's own compliment, Mia selling them back, and the final 'Nice shoes' clunk. Cut roughly a third of the script (beats 3-7 and 9-12 explanation) so a new picture lands every 1-2 s and the whole story stays under about 50 s."
+ ]
+}
