@@ -1,5 +1,6 @@
 # Known problems and fixes (symptom -> cause -> fix -> where)
 
+- [ATW] "Hook hold at 3 s" 124 % / misread as swipe-aways -> audienceWatchRatio counts loops (starts 1.25-1.6 on Shorts); engagedViews/views is lowered by loops too; Studio's swiped-away vs stayed has no API metric -> watch_3s + engaged_share reported as reference only, ranking = % viewed + completion + rewatch estimate -> bot/retention.py.
 - [all] Bot production fails with usage_limit_reached -> the shared Claude 5-hour limit (user sessions, tests, three
   channels) -> run heavy tests away from 08:00/09:00/14:00/16:00; MM pauses and resumes (`claude_run.py`); ATW fails the slot.
 - [all] Workflow file unparseable ("No jobs were run") -> unquoted `: ` in a one-line `run:` -> use `run: |`; run actionlint.

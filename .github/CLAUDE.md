@@ -75,8 +75,8 @@ test.
 - Real retention (`retention.yml`, Mondays + Thursdays + by hand; `bot/retention.py`, **deterministic, no Claude
   pass**; user 2026-12-08): per video avg % viewed (exact), completion and watch ratio at 3 s (from
   audienceWatchRatio, which counts replays, so it starts above 1 on Shorts: the 3 s value is NOT the swipe-away
-  rate), engaged share = engagedViews/views (the API's nearest proxy for Studio's stayed-to-watch; null when the API
-  refuses it), rewatch = an ESTIMATE (opening plays above 1 per view), and the sharpest losses mapped to the beat on
+  rate), engaged share = engagedViews/views (reference only: loops lower it; Studio's swiped-away vs
+  stayed has no API metric), rewatch = an ESTIMATE (opening plays above 1 per view), and the sharpest losses mapped to the beat on
   screen -> `bot/lessons.md` (user's directives + reference videos + new videos vs the frozen baseline
   `bot/retention_baseline.json` 68 % viewed / 46 % completion + rule-evidence gate + weak spots + table) +
   `bot/retention.json` + Telegram. Read by the picker, writer and critic. Permanent creative rules only with

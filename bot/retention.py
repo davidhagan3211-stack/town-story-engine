@@ -19,8 +19,9 @@ each moment, loops and replays included, so on Shorts it starts ABOVE 1 (1.25-1.
 viewers still there" and says nothing about swipe-aways.
 - watch_3s: audienceWatchRatio at 3 s (replays included). NOT 3-second retention, NOT the swipe-away rate.
 - swipe-away: Studio's "viewed vs swiped away" has no documented Analytics API metric. The closest the API gives is
-  engagedViews (plays past YouTube's short threshold) / views (every play start): `engaged_share`, probed on each
-  run and stored as null with the API's answer when the metric is refused. It is a proxy, not Studio's figure.
+  engagedViews / views: `engaged_share` (confirmed available 2026-12-08). It is NOT stayed-to-watch: views count
+  every loop, so looping videos score LOWER (Complaint Elves, the best-retained, had the lowest share, 36 %).
+  Reported for reference only, never ranked.
 - avg_view_pct: YouTube's averageViewPercentage (exact, as reported).
 - completion: mean audienceWatchRatio over the last 10 % of the video (approximately the share reaching the end;
   a viewer on a second loop can add to it).
@@ -195,12 +196,12 @@ def summarise(rec, r, dur):
 
 def score(r):
     """One ranking number (higher = better), from the exact or near-exact numbers: % viewed and completion (the
-    user's baseline metrics), the engaged share when the API gives it, the rewatch estimate least. watch_3s is not
-    used: replays inflate it."""
+    user's baseline metrics), the rewatch estimate least. watch_3s and engaged_share are not used: replays inflate
+    the first and deflate the second (2026-12-08 data: the most-looped video had the lowest engaged share)."""
     if r.get("completion") is None:
         return float(r.get("views") or 0)
-    s = 45 * min(1.5, (r.get("avg_view_pct") or 0) / 100) + 35 * r["completion"] + 10 * min(1.0, r.get("rewatch_est") or 0)
-    return round(s + 10 * (r["engaged_share"] if r.get("engaged_share") is not None else r["completion"]), 2)
+    return round(50 * min(1.5, (r.get("avg_view_pct") or 0) / 100) + 40 * r["completion"] +
+                 10 * min(1.0, r.get("rewatch_est") or 0), 2)
 
 
 MIN_VIEWS = 100          # fewer views: the curve is noise, so the video is listed but not judged
@@ -209,7 +210,7 @@ MIN_AGE_DAYS = 2         # YouTube Analytics lags ~2 days
 
 def table(rows, have_analytics):
     if have_analytics:
-        h = ("| video | views | avg % viewed | completion | engaged share (API proxy for stayed-to-watch) | "
+        h = ("| video | views | avg % viewed | completion | engaged share (loops lower it; not swipe-away) | "
              "watch ratio at 3 s (incl. replays) | rewatch (estimate) | vs similar videos | biggest loss (beat: line) |"
              "\n|---|---|---|---|---|---|---|---|---|\n")
 
@@ -250,7 +251,7 @@ def weaknesses(r, base):
     """Where this video is below the channel's own average, in the user's priority order."""
     w = []
     for k, label in (("avg_view_pct", "average % viewed"), ("completion", "completion"),
-                     ("engaged_share", "engaged share"), ("rewatch_est", "rewatch (estimate)")):
+                     ("rewatch_est", "rewatch (estimate)")):
         if base.get(k) is not None and isinstance(r.get(k), (int, float)) and r[k] < base[k] * 0.95:
             w.append(f"{label}: {r[k]:.2f} vs channel {base[k]:.2f}")
     return w
@@ -280,8 +281,8 @@ DIRECTIVES = """User's directives (2026-12-08), apply to every new story:
 
 METRIC_NOTE = ("Exact from YouTube: views, avg % viewed. Derived from the retention curve (audienceWatchRatio, which "
                "counts replays, so it starts above 100 % on Shorts): completion ~ share reaching the end; watch ratio "
-               "at 3 s is NOT the swipe-away rate. Engaged share = engagedViews / views, the API's nearest proxy for "
-               "Studio's stayed-to-watch (n/a = the API refused the metric). Rewatch = an ESTIMATE (opening plays "
+               "at 3 s is NOT the swipe-away rate. Engaged share = engagedViews / views: NOT Studio's "
+               "stayed-to-watch (that has no API metric); loops lower it, so it is shown for reference only. Rewatch = an ESTIMATE (opening plays "
                "above 1 per view); YouTube reports no rewatch metric.")
 
 MIN_EVIDENCE = 3          # a pattern must hold in at least this many judged videos ...
@@ -420,9 +421,10 @@ def main():
         if have and judged:
             es = base.get("engaged_share")
             msg.append(f"Channel average ({len(judged)} videos): {base.get('avg_view_pct') or 0:.0f} % viewed, "
-                       f"{_pct(base.get('completion'))} completion, engaged share "
-                       f"{_pct(es) if es is not None else 'not available from the API'}, "
-                       f"rewatch estimate {_x(base.get('rewatch_est'))}")
+                       f"{_pct(base.get('completion'))} completion, rewatch estimate {_x(base.get('rewatch_est'))}. "
+                       f"Swiped-away vs stayed: not in the YouTube API (Studio only); engaged share "
+                       f"{_pct(es) if es is not None else 'n/a'} is not a substitute, "
+                       f"loops lower it")
         msg.append(f"\nNew videos vs the baseline ({fixed['avg_view_pct']:.0f} % viewed / "
                    f"{fixed['completion'] * 100:.0f} % completion):\n{vs}")
         for r in good[:3]:
