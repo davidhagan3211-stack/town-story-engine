@@ -277,7 +277,21 @@ DIRECTIVES = """User's directives (2026-12-08), apply to every new story:
 - No unnecessary character introductions: a character appears doing something, never presented ("This is Max...").
 - Immediate physical consequences: the rule's effect is on screen, big, in the first seconds and after every trigger.
 - No narrated stillness: never a beat where the narrator explains while nobody on screen moves or anything changes.
-- Increasingly entertaining events throughout: each event bigger or funnier than the one before, to the last second."""
+- Increasingly entertaining events throughout: each event bigger or funnier than the one before, to the last second.
+User's directives (2026-12-09, from the Height Thief review), keep every earlier improvement:
+- Say the premise ONCE in the opening: one clear, consistent rule, stated immediately and never re-explained.
+- Frame the action: no compositions that are mostly empty sky or empty ground; low and high shots still fill the
+  frame with characters, props or set.
+- Raise emotional stakes and urgency all the way through: what the hero stands to lose, and a clock or a threat.
+- End on a stronger comedic twist, set up earlier in the story.
+- Connect the ending to the opening (the last line or picture leads back into the first) so the video loops."""
+
+HYPOTHESES = """### Predictions under test (frame reviews, NOT measured viewer behaviour)
+- 2026-12-09 Height Thief (bragging_height_swap) scored 7.4/10 PREDICTED: better physical comedy, camera, captions,
+  reactions and set interaction; weak points: premise explained twice, empty sky/ground, low stakes, weak final
+  twist, no loop. Test: its avg % viewed and completion vs the baseline once judged, then the next 3+ videos made
+  with the 2026-12-09 directives vs the baseline; loop/twist via the rewatch estimate. Never cite as a result."""
+
 
 METRIC_NOTE = ("Exact from YouTube: views, avg % viewed. Derived from the retention curve (audienceWatchRatio, which "
                "counts replays, so it starts above 100 % on Shorts): completion ~ share reaching the end; watch ratio "
@@ -407,7 +421,7 @@ def main():
     md = (f"# What our real YouTube numbers say ({date.today().isoformat()})\n\nBuilt by code (bot/retention.py, no AI "
           f"pass); read by pick.py, write_prompt.md and the critic. Goals: fewer swipe-aways, higher % viewed, "
           f"completion, rewatches.{note}\n## Lessons for the next stories\n\n{DIRECTIVES}\n\n"
-          f"{references(rows, fixed)}\n\n{evidence_status(judged)}\n\n## New videos vs the baseline "
+          f"{references(rows, fixed)}\n\n{HYPOTHESES}\n\n{evidence_status(judged)}\n\n## New videos vs the baseline "
           f"({fixed['avg_view_pct']:.0f} % viewed, {fixed['completion'] * 100:.0f} % completion; "
           f"set {fixed['set_on']})\n\n{vs}\n\n"
           + (f"## Hypotheses drawn by Claude (manual --claude run; NOT rules)\n\n{hyp}\n\n" if hyp else "")
