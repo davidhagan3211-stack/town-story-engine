@@ -1,0 +1,33 @@
+{
+  "title": "Height Thief",
+  "youtube_title": "In this town, every brag steals an inch from someone you hurt",
+  "youtube_description": "In this town, every brag steals an inch from someone you hurt.\n\n#roblox #robloxstory #shorts #brag #story",
+  "youtube_tags": [
+    "roblox",
+    "roblox story",
+    "in this town",
+    "shorts",
+    "brag",
+    "giant",
+    "story time"
+  ],
+  "tiktok_caption": "Every brag shrinks someone I love... and Nora was next 😳 #roblox #robloxstory #inthistown #storytime #shorts",
+  "review": {
+    "draft": 55,
+    "final": 62,
+    "verdict": "A stranger would likely stop at the opening brag-shrink gag, but the middle is a long run of shrinking and stomping with a rule-explanation in the middle, and the ending trails off into an abstaining 'let someone else brag' and a quiet moral, so many would drift before the end and few would replay."
+  },
+  "claude": {
+    "passes": [
+      "draft",
+      "critic",
+      "final",
+      "score"
+    ],
+    "turns": 36,
+    "minutes": 10.8,
+    "tokens": 3344413,
+    "output_tokens": 63982,
+    "cost_equiv_usd": 1.64
+  }
+}

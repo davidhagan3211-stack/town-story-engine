@@ -1,0 +1,2620 @@
+{
+ "standard": 2,
+ "cover": {
+  "text": "EVERY BRAG SHRINKS A FRIEND 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "smug",
+    "pose": "flex_r"
+   },
+   {
+    "who": "nora",
+    "face": "worried",
+    "pose": "cover"
+   }
+  ]
+ },
+ "cast": {
+  "red": "red",
+  "nora": "nora",
+  "pip": "pip",
+  "holly": "holly",
+  "mrsclaus": "mrsclaus",
+  "santa": "santa",
+  "kai": "kai",
+  "zoe": "zoe",
+  "mia": "mia"
+ },
+ "beats": [
+  {
+   "text": "Every brag shrinks someone I love.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "pip": [
+     -3.5,
+     2.5,
+     4
+    ],
+    "holly": [
+     6,
+     1.5,
+     -10
+    ],
+    "santa": [
+     -11,
+     -1.5,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "fly",
+     "at": 0,
+     "h": 7,
+     "dur": 0.5
+    },
+    {
+     "who": "pip",
+     "do": "sink",
+     "at": 0,
+     "to": 2.2,
+     "dur": 0.5
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w1",
+     "pose": "flex_r"
+    },
+    {
+     "who": "holly",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    },
+    {
+     "who": "holly",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "pip",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "ground",
+     "az": 8,
+     "kick": "w1"
+    },
+    {
+     "at": "w2",
+     "on": "pip",
+     "size": "close",
+     "height": "ground",
+     "az": -10
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "pip"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 6
+    }
+   ],
+   "flying": {
+    "red": 2
+   },
+   "sfx": [
+    [
+     "thud",
+     0,
+     0.9
+    ],
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "boing",
+     "w2",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "In this town, every brag steals an inch from someone you hurt.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "pip": [
+     -4.5,
+     2.5,
+     4,
+     2.2
+    ],
+    "holly": [
+     6,
+     1.5,
+     -10
+    ],
+    "santa": [
+     -11,
+     -1.5,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w3",
+     "pose": "flex_l"
+    },
+    {
+     "who": "pip",
+     "do": "sink",
+     "at": "w5",
+     "to": 2.8,
+     "dur": 0.4
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "at": "w5",
+     "face": "pain"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": "w9",
+     "face": "sus"
+    },
+    {
+     "who": "holly",
+     "do": "face",
+     "at": "w11",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "pip"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "pip",
+     "size": "close",
+     "height": "ground",
+     "az": -15,
+     "kick": "w5"
+    },
+    {
+     "at": "w9",
+     "on": "holly",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "flying": {
+    "red": 7
+   },
+   "sfx": [
+    [
+     "boing",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I bragged about the sleigh contest. Pip shrank to my boot.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "pip": [
+     -3.5,
+     2.5,
+     4,
+     2.8
+    ],
+    "holly": [
+     6,
+     1.5,
+     -10
+    ],
+    "santa": [
+     -11,
+     -1.5,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "hips"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "pip",
+     "do": "sink",
+     "at": "w7",
+     "to": 3.5,
+     "dur": 0.4
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w6",
+     "on": "pip",
+     "size": "xclose",
+     "height": "ground",
+     "az": -10,
+     "kick": "w7"
+    }
+   ],
+   "flying": {
+    "red": 7
+   },
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.5
+    ],
+    [
+     "boing",
+     "w7",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Nora gasped. She was next. Please stop, she whispered.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     0
+    ],
+    "nora": [
+     5,
+     2.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w4",
+     "pose": "cover"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "teary"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "flex_r"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "nora",
+     "size": "xclose",
+     "height": "chest",
+     "az": -8
+    }
+   ],
+   "flying": {
+    "red": 7
+   },
+   "sfx": [
+    [
+     "rise",
+     0.5,
+     0.4
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "I bragged again. Holly shrank into a snowball.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "holly": [
+     -3.5,
+     2.0,
+     0
+    ],
+    "pip": [
+     -8,
+     2.5,
+     4,
+     3.5
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "pose",
+     "at": 0,
+     "pose": "flex_l"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "grin"
+    },
+    {
+     "who": "holly",
+     "do": "sink",
+     "at": "w3",
+     "to": 3.2,
+     "dur": 0.4
+    },
+    {
+     "who": "holly",
+     "do": "face",
+     "at": "w3",
+     "face": "worried"
+    },
+    {
+     "who": "holly",
+     "do": "hop",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w3",
+     "on": "holly",
+     "size": "close",
+     "height": "high",
+     "az": -10
+    },
+    {
+     "at": "w7",
+     "on": "holly",
+     "size": "wide",
+     "height": "ground",
+     "az": 30
+    }
+   ],
+   "flying": {
+    "red": 7
+   },
+   "sfx": [
+    [
+     "boing",
+     "w3",
+     0.6
+    ]
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "snowman",
+     "pos": [
+      -7,
+      -1.5,
+      0
+     ],
+     "yaw": 0,
+     "scale": 3.0
+    }
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Mrs. Claus slid into a boot.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "mrsclaus": [
+     4.5,
+     2.0,
+     0
+    ],
+    "holly": [
+     -6,
+     2.0,
+     4,
+     3.2
+    ]
+   },
+   "do": [
+    {
+     "who": "mrsclaus",
+     "do": "sink",
+     "at": 0,
+     "to": 3.4,
+     "dur": 0.5
+    },
+    {
+     "who": "mrsclaus",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mrsclaus",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "red",
+     "do": "fly",
+     "at": "w5",
+     "h": 9,
+     "dur": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mrsclaus",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "kick": "w2"
+    },
+    {
+     "at": "w5",
+     "on": [
+      "red",
+      "mrsclaus"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 8
+    }
+   ],
+   "flying": {
+    "red": 7
+   },
+   "sfx": [
+    [
+     "hit_soft_light",
+     0,
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "My head hit the roof. The roof blew off.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "mrsclaus": [
+     6,
+     2,
+     0,
+     3.4
+    ],
+    "holly": [
+     -6,
+     2.0,
+     4,
+     3.2
+    ],
+    "santa": [
+     -10,
+     -1.5,
+     18
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "fly",
+     "at": 0,
+     "h": 12,
+     "dur": 0.4
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "pain"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w7",
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": "w7",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "kick": "w2"
+    },
+    {
+     "at": "w7",
+     "on": [
+      "red",
+      "santa"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "red": 9
+   },
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.9
+    ],
+    [
+     "whoosh",
+     "w7",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Toys buried the workshop. Santa shrank into a toy soldier.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "santa": [
+     -6,
+     2.0,
+     0
+    ],
+    "holly": [
+     -10,
+     0.5,
+     4,
+     3.2
+    ],
+    "mrsclaus": [
+     8,
+     2,
+     0,
+     3.4
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "sink",
+     "at": "w4",
+     "to": 3.7,
+     "dur": 0.4
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": "w4",
+     "face": "scream"
+    },
+    {
+     "who": "santa",
+     "do": "pose",
+     "at": "w4",
+     "pose": "cover"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w0",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:toy",
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "santa",
+     "size": "medium",
+     "height": "ground",
+     "az": -10,
+     "kick": "w4"
+    },
+    {
+     "at": "w9",
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 30
+    }
+   ],
+   "flying": {
+    "red": 12
+   },
+   "sfx": [
+    [
+     "thud",
+     "w1",
+     0.9
+    ],
+    [
+     "boing",
+     "w4",
+     0.7
+    ]
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "toy",
+     "pos": [
+      -4,
+      1,
+      14
+     ],
+     "yaw": 0,
+     "scale": 2.0,
+     "path": [
+      [
+       0,
+       -4,
+       1,
+       0,
+       14,
+       0
+      ],
+      [
+       "w1",
+       -4,
+       2.5,
+       0,
+       1.4,
+       360
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "toy2",
+     "pos": [
+      3,
+      3,
+      15
+     ],
+     "yaw": 0,
+     "scale": 2.0,
+     "path": [
+      [
+       "w0+0.2",
+       3,
+       3,
+       0,
+       15,
+       0
+      ],
+      [
+       "w3",
+       3.5,
+       3.5,
+       0,
+       1.4,
+       360
+      ]
+     ]
+    },
+    {
+     "prop": "soccer_ball",
+     "name": "toy3",
+     "pos": [
+      -9,
+      3,
+      12
+     ],
+     "yaw": 0,
+     "scale": 1.6,
+     "path": [
+      [
+       "w1",
+       -9,
+       3,
+       0,
+       12,
+       0
+      ],
+      [
+       "w4",
+       -9,
+       3,
+       0,
+       1.1199999999999999,
+       360
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Left, right, left.",
+   "set": "north_pole",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "santa": [
+     -10,
+     2.0,
+     -21,
+     3.7
+    ]
+   },
+   "do": [
+    {
+     "who": "santa",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -3,
+      2.0
+     ],
+     "plow": true
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "santa",
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "follow": true
+    },
+    {
+     "at": "w1",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "flying": {
+    "red": 12
+   },
+   "sfx": [
+    [
+     "thud",
+     0.2,
+     0.5
+    ],
+    [
+     "thud",
+     0.9,
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "I stomped to school. A bus honked. I stepped over it.",
+   "set": "school_front",
+   "place": {
+    "red": [
+     -14,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      4,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w3",
+     "pose": "flex_r"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w8",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": -35,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "wide",
+     "height": "high",
+     "az": 40,
+     "follow": true
+    }
+   ],
+   "flying": {
+    "red": 6
+   },
+   "bus": "@bus",
+   "life": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "thud",
+     0.3,
+     0.7
+    ],
+    [
+     "thud",
+     1.0,
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Every step flattened a bench. Kids launched like confetti.",
+   "set": "park",
+   "place": {
+    "red": [
+     -4,
+     0.5,
+     0
+    ],
+    "kai": [
+     2.5,
+     1.0,
+     0
+    ],
+    "zoe": [
+     7,
+     1.5,
+     0
+    ],
+    "mia": [
+     -9,
+     1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "kai",
+     "do": "fall_back",
+     "at": "w5"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "fall_back",
+     "at": "w6"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "jump",
+     "at": "w8",
+     "height": 2.0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "high",
+     "az": -50,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": [
+      "kai",
+      "zoe"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 4,
+     "kick": "w5"
+    },
+    {
+     "at": "w8",
+     "on": "mia",
+     "size": "close",
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "flying": {
+    "red": 6
+   },
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w0",
+     0.9
+    ],
+    [
+     "whoosh",
+     "w6",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Nora ran after me. Knee-high. Furious.",
+   "set": "park",
+   "place": {
+    "red": [
+     -3,
+     0.5,
+     0
+    ],
+    "nora": [
+     -12,
+     3.0,
+     0,
+     3.3
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      6,
+      0.5
+     ],
+     "stop": false
+    },
+    {
+     "who": "nora",
+     "do": "run",
+     "at": 0,
+     "to": [
+      4,
+      3.0
+     ],
+     "plow": true
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w4",
+     "face": "furious"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "wide",
+     "height": "ground",
+     "az": -60,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "nora",
+     "size": "medium",
+     "height": "chest",
+     "az": -45,
+     "follow": true
+    }
+   ],
+   "flying": {
+    "red": 5
+   },
+   "life": [
+    0,
+    1
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0.2,
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "I yelled, Nora! My foot came down. She dove. Barely.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     3,
+     -2.5,
+     0,
+     3.5
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w1",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "red",
+     "do": "land",
+     "at": "w4",
+     "dur": 0.3
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "nora",
+     "do": "run",
+     "at": "w8",
+     "to": [
+      4.5,
+      3.8
+     ],
+     "plow": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w9",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 8
+    },
+    {
+     "at": "w4",
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "kick": "w8"
+    }
+   ],
+   "flying": {
+    "red": 4
+   },
+   "sfx": [
+    [
+     "thud",
+     "w6",
+     0.9
+    ],
+    [
+     "whoosh",
+     "w8",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Then every elf I'd shrunk tied my shoelaces together.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     -8,
+     3.5,
+     0,
+     3.0
+    ],
+    "pip": [
+     10,
+     3,
+     0,
+     3.3
+    ],
+    "holly": [
+     -10,
+     -2,
+     0,
+     3.2
+    ],
+    "mrsclaus": [
+     12,
+     -2.5,
+     0,
+     3.4
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "run",
+     "at": 0,
+     "to": [
+      3.5,
+      2.0
+     ],
+     "plow": true
+    },
+    {
+     "who": "holly",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -3.5,
+      -2.5
+     ],
+     "plow": true
+    },
+    {
+     "who": "mrsclaus",
+     "do": "run",
+     "at": "w1",
+     "to": [
+      3.5,
+      -2.8
+     ],
+     "plow": true
+    },
+    {
+     "who": "nora",
+     "do": "run",
+     "at": "w2",
+     "to": [
+      -3.5,
+      2.0
+     ],
+     "plow": true
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w7",
+     "turn": 60
+    },
+    {
+     "who": "red",
+     "do": "land",
+     "at": "w5",
+     "dur": 0.4
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "pip",
+     "size": "close",
+     "height": "ground",
+     "az": -20,
+     "follow": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "medium",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "flying": {
+    "red": 3
+   },
+   "sfx": [
+    [
+     "whoosh",
+     0.2,
+     0.5
+    ],
+    [
+     "rise",
+     "w5",
+     0.6
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Stop! she shouted. Then act like a friend.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     4.8,
+     2.0,
+     -4,
+     3.0
+    ],
+    "pip": [
+     -4.5,
+     2.0,
+     4,
+     3.3
+    ],
+    "holly": [
+     -2,
+     -3.5,
+     0,
+     3.2
+    ],
+    "mrsclaus": [
+     7,
+     -3,
+     0,
+     3.4
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w0",
+     "pose": "cover"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w1",
+     "face": "furious"
+    },
+    {
+     "who": "nora",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "holly",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "xclose",
+     "height": "ground",
+     "az": 10,
+     "kick": "w1"
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.3
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I took one step. And tripped. The whole park shook.",
+   "set": "park",
+   "place": {
+    "red": [
+     0,
+     0.5,
+     0
+    ],
+    "nora": [
+     4,
+     -3,
+     0,
+     3.0
+    ],
+    "pip": [
+     -6.5,
+     2.5,
+     0,
+     3.3
+    ],
+    "holly": [
+     -7,
+     -3,
+     0,
+     3.2
+    ],
+    "mrsclaus": [
+     8,
+     2.5,
+     0,
+     3.4
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      1,
+      0.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "fall",
+     "at": "w5"
+    },
+    {
+     "who": "holly",
+     "do": "hop",
+     "at": "w9"
+    },
+    {
+     "who": "pip",
+     "do": "hop",
+     "at": "w9"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "worried"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "ground",
+     "az": -30
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "ground",
+     "az": -20,
+     "kick": "w5"
+    },
+    {
+     "at": "w9",
+     "on": [
+      "red",
+      "pip",
+      "holly"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5+0.2",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Nora climbed my nose. You never noticed me, she said.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -1.5,
+     0.5,
+     0
+    ],
+    "nora": [
+     4.6,
+     0.8,
+     0,
+     3.0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "sit",
+     "at": 0,
+     "on": "floor"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3.6,
+      1.4
+     ],
+     "plow": true
+    },
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": "w1"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w3",
+     "face": "furious"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "teary"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "sad"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "ground",
+     "az": 25
+    },
+    {
+     "at": "w3",
+     "on": "nora",
+     "size": "close",
+     "height": "ground",
+     "az": 3
+    },
+    {
+     "at": "w6",
+     "on": "nora",
+     "size": "xclose",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "I said sorry. She grabbed the microphone anyway.",
+   "set": "playground",
+   "place": {
+    "red": [
+     -1.5,
+     0.5,
+     0
+    ],
+    "nora": [
+     4.6,
+     0.8,
+     0,
+     3.0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "stand",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "sob"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "nora",
+     "do": "walk",
+     "at": "w4",
+     "to": [
+      7.2,
+      1.2
+     ],
+     "plow": true
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "nora",
+     "size": "medium",
+     "height": "ground",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w6",
+     "on": "prop:microphone",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      9,
+      1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w4",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "A brag about someone else gives height back. Brag about me!",
+   "set": "playground",
+   "place": {
+    "red": [
+     -1.5,
+     0.5,
+     0
+    ],
+    "nora": [
+     7.2,
+     1.2,
+     -7,
+     3.0
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w1",
+     "pose": "think"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w5",
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "nod",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w10",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    },
+    {
+     "who": "nora",
+     "do": "shock",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "xclose",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": "w3",
+     "on": "nora",
+     "size": "close",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": "w10",
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      9.8,
+      1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w5",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "He shared his sleigh! He's loud, but he's kind!",
+   "set": "playground",
+   "place": {
+    "red": [
+     -1.5,
+     0.5,
+     0
+    ],
+    "nora": [
+     7.2,
+     1.2,
+     0,
+     3.0
+    ],
+    "pip": [
+     11,
+     -2.5,
+     0,
+     3.3
+    ],
+    "kai": [
+     -8,
+     3,
+     0
+    ],
+    "zoe": [
+     14,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w0",
+     "pose": "wave"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w5",
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w1",
+     "face": "blushing"
+    },
+    {
+     "who": "red",
+     "do": "look",
+     "at": "w1",
+     "turn": -45
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "at": "w5",
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "close",
+     "height": "ground",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone",
+     "name": "microphone",
+     "pos": [
+      9.8,
+      1.2,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The elves roared. Santa dropped his sack.",
+   "set": "playground",
+   "place": {
+    "nora": [
+     1.0,
+     0.5,
+     0,
+     3.0
+    ],
+    "red": [
+     -4,
+     3.0,
+     0
+    ],
+    "pip": [
+     -8,
+     0.5,
+     0,
+     3.3
+    ],
+    "holly": [
+     7,
+     1.0,
+     0,
+     3.2
+    ],
+    "santa": [
+     4,
+     -2.5,
+     0,
+     3.7
+    ],
+    "mrsclaus": [
+     -1.5,
+     -4,
+     0,
+     3.4
+    ]
+   },
+   "do": [
+    {
+     "who": "pip",
+     "do": "jump",
+     "at": "w2",
+     "height": 2.0
+    },
+    {
+     "who": "holly",
+     "do": "jump",
+     "at": "w2",
+     "height": 2.0
+    },
+    {
+     "who": "mrsclaus",
+     "do": "jump",
+     "at": "w1",
+     "height": 2.0
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "holly",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "mrsclaus",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "santa",
+     "do": "face",
+     "at": "w3",
+     "face": "shock"
+    },
+    {
+     "who": "santa",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "pip",
+      "holly",
+      "mrsclaus",
+      "santa"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "santa",
+     "size": "close",
+     "height": "ground",
+     "az": -15,
+     "kick": "w4"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0.2,
+     0.7
+    ],
+    [
+     "thud",
+     "w4",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Every inch flowed back to her.",
+   "set": "playground",
+   "place": {
+    "nora": [
+     1.0,
+     0.5,
+     0,
+     3.0
+    ],
+    "red": [
+     -4,
+     1.0,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "pop",
+     "at": "w0"
+    },
+    {
+     "who": "nora",
+     "do": "fly",
+     "at": "w1",
+     "h": 5,
+     "dur": 0.8
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": "w1",
+     "face": "joy"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w2",
+     "to": 1.6,
+     "dur": 0.6
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "shock"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "kick": "w0"
+    },
+    {
+     "at": "w2",
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": -8
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w1",
+     0.8
+    ],
+    [
+     "rise",
+     "w2",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "Then I kept shrinking. I had bragged a lot.",
+   "set": "playground",
+   "place": {
+    "nora": [
+     1.0,
+     0.5,
+     0
+    ],
+    "red": [
+     -4,
+     1.0,
+     0,
+     1.6
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "sink",
+     "at": "w2",
+     "to": 3.6,
+     "dur": 0.9
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w2",
+     "face": "worried"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w8",
+     "pose": "shrug"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "medium",
+     "height": "ground",
+     "az": -4
+    }
+   ],
+   "flying": {
+    "nora": 5
+   },
+   "sfx": [
+    [
+     "boing",
+     "w2",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    1
+   ]
+  },
+  {
+   "text": "In this town, I let someone else do the bragging.",
+   "set": "north_pole",
+   "place": {
+    "nora": [
+     0,
+     0.5,
+     0
+    ],
+    "red": [
+     -3.5,
+     2.5,
+     0,
+     3.5
+    ],
+    "pip": [
+     5,
+     2.5,
+     0,
+     3.3
+    ],
+    "santa": [
+     -11,
+     -1.5,
+     18,
+     3.7
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "at": "w9",
+     "pose": "flex_r"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "pip",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "nora",
+     "size": "xclose",
+     "height": "ground",
+     "az": 8
+    },
+    {
+     "at": "w5",
+     "on": [
+      "nora",
+      "red"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": -6
+    }
+   ],
+   "flying": {
+    "nora": 5
+   },
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ],
+    [
+     "boing",
+     "w9",
+     0.5
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "scores": {
+  "hook": 5,
+  "problem": 6,
+  "escalation": 6,
+  "complication": 5,
+  "climax": 4,
+  "reward": 5,
+  "rewatch": 7,
+  "camera": 6,
+  "acting": 6,
+  "comedy_pace": 5
+ },
+ "total": 55,
+ "verdict": "A stranger would likely swipe in the first 20 seconds because the hook line is an abstract rule read aloud over tiny people and the opening shrinking gags don't land clearly. Those who stay hit a sad, talky, mostly seated middle (beats 17-25), and the ending is a quiet, wholesome reversal rather than a twist.",
+ "fixes": [
+  "beat 0: Don't open on the rule sentence. Open on frame 0 as an xclose low ground shot of red's giant smug face and flexing arm filling the frame, with Pip a tiny scream-faced speck on his boot and a crash sfx at 0. Cut the 'In this town, every brag steals an inch...' line to a short, punchy 'Every brag shrinks someone I love.' (a cost the viewer feels), and cut the 4-second wide that shows tiny people.",
+  "beat 0-1: Merge 'I won the sleigh contest and told everyone. Loudly.' into beat 0 or cut it. It only explains and delays the first consequence. The problem (a friend you love shrinks, Nora is next) must be clear by 8 s: add a one-line stake at beat 2, such as 'And Nora was next.', with a cutaway to Nora worried on the sidelines.",
+  "beats 2-7: Seven beats of the same gag (brag, someone sinks, hop). Make each shrink physically different and bigger: Holly gets stuck in a snowball, Mrs. Claus slides into a boot, and the roof blowing off should bury the workshop in toys. Cut beat 7 'Elves scrambled' (pure filler) and beat 4's lamp and beat 5's rocking chair, which don't match the lines. Show red growing taller each time (xclose on his shoes, then the camera tilting up) so the escalation fills the frame.",
+  "beat 6: Santa shrinking to a toy soldier is the funniest image, and the beat shows no toy soldier, only soccer balls. Put a real toy soldier prop or Santa in a soldier hat, with a low shot looking up at red's boot above him. Give it a punchline line, not 'He shrank to a toy soldier.'",
+  "beats 8-10: Kids scattering and benches flattened are shown only as faces. Show an actual bench flattened under red's foot (prop with a squash path), kids flung into the air, and a wide overhead shot of the footprint. Add a new set (e.g. a street or the playground) here so beats 8-16 don't all sit in school_front (9 of 30 beats).",
+  "beats 11-16: Mrs. Claus, Pip and Holly running at red's ankles is the strongest physical sequence, but the beats are short close-ups with no payoff. Make the climax a real chase: red's giant foot nearly stamping Nora, a bench or car sent flying, the elves tying his shoelaces together (a visible gag) so that he trips. Right now 'I tripped' is just a fall with a hop, so the biggest moment of the story gets the smallest action.",
+  "beats 17-23: Eight beats with red sitting on the floor and nearly static, all in the playground, with narration that explains ('Then I understood. A brag takes height...'). This is where retention dies. Cut beats 18-19 to one line, and cut beat 21's explanation, which states the rule a second time. Have Nora actually climb red's nose (beat 17 says so, but the staging has her walking beside him). Keep red upright so the camera can use low and high angles.",
+  "beat 21-23: The fix is explained in words, then asked for ('Brag about me'), then done. Merge into one line, with Nora already holding the microphone, so the audience works out the fix a half-second before red says it. Aim to cut the story by 40-60 words overall (about 190 words, as the lessons suggest 160-260 and less explaining).",
+  "beat 25-26: Nora's brag is two lines read in a cheerful tone, and the town reacts with generic gasps. Add a crowd of kids and elves in the background, a physical beat (a spotlight snapping on, confetti, Santa dropping his sack) and one surprise, e.g. the crowd's cheering makes red shrink all the way down to a toy soldier, the setup for the loop.",
+  "beat 27-29: 'She grew. I shrank.' and a final hop add three beats of wind-down after the payoff. End on the punchline within the last second: cut to red on Nora's palm, tiny, saying the rule in his own voice with the mic in his hand, then the same frame as the opening so it loops: Nora flexing (smug) over a tiny, scared Pip. Drop the extra line and beat 28's cheer.",
+  "beat 29: The closing 'In this town, I let someone else do the bragging.' returns to north_pole, which was already shown 8 times. Use the final line as the first line of the next loop ('In this town, every brag...'), cut mid-sentence, so replays join seamlessly.",
+  "camera: beats 17-25 are almost all close and xclose chest shots with no low or high variety. Add 3 low shots on Nora (power, looking up as she grows) and 2 true overhead wides of the schoolyard crowd; cut all the 'medium chest' shots from the 0-8 s area, where hook scale matters most."
+ ]
+}

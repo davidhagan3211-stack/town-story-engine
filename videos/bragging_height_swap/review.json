@@ -1,0 +1,34 @@
+{
+ "scores": {
+  "hook": 7,
+  "problem": 6,
+  "escalation": 7,
+  "complication": 6,
+  "climax": 5,
+  "reward": 4,
+  "rewatch": 7,
+  "camera": 7,
+  "acting": 7,
+  "comedy_pace": 6
+ },
+ "total": 62,
+ "verdict": "A stranger would likely stop at the opening brag-shrink gag, but the middle is a long run of shrinking and stomping with a rule-explanation in the middle, and the ending trails off into an abstaining 'let someone else brag' and a quiet moral, so many would drift before the end and few would replay.",
+ "fixes": [
+  "beat 0: open on Red's boot already looming over a tiny Pip, with an xclose low shot of Pip screaming at frame 0 and a 'thud' plus 'boing' at 0.0, so the viewer sees the extraordinary consequence before any word; the current close shot on Red's smug face is a setup shot, not the peak.",
+  "beat 0-1: cut beat 1's 'In this town, every brag steals an inch from someone you hurt' to 'In this town, every brag shrinks someone you love.' Beat 0 already says it, so repeating it costs 3 s. Merge both into one line stated once and spend the time on the first physical gag.",
+  "beat 2: the first shrink (Pip) is only a sink@w7 with no scale. Show Red bragging into a megaphone and Pip visibly dropping into his boot, with a close on the boot and Pip waving from inside, so the gag reads muted.",
+  "beat 3: 'Nora gasped. She was next. Please stop, she whispered.' is three static lines of explanation. Give the stakes physically: Nora is already knee-high holding on to a snowflake, Red's boot hovering over her, and cut to a high shot looking down at her. This is the 'why it matters' beat and it needs a cost the viewer feels.",
+  "beat 4-5: Holly and Mrs. Claus shrinking is the same gag three times in a row (Pip, Holly, Mrs. Claus). Change the third so it breaks the pattern: Mrs. Claus shrinks into the boot and Red puts it on, then walks wobbling. Never the same gag twice.",
+  "beat 6-7: 'The roof blew off' and 'Toys buried the workshop' are the best escalation, but both rely on a wide shot and soccer-ball props that read as sports balls. Use a low shot up at Red's giant head going through the roof with planks flying, and swap soccer_ball for toy blocks/presents so 'toys' reads. Add a close on Santa's face as the toys bury him instead of a medium top.",
+  "beat 8: 'Left, right, left.' is a throwaway with Santa walking as a toy soldier. Give it a joke: Santa marches into a snowdrift, or Pip salutes from Red's boot. Pure explanation lines get cut or replaced.",
+  "beat 9-10: the school and park sequence is 'Red stomps, things fall' in repeated wide high shots. Replace the wides with a low shot from the ground at a bus passing under Red's foot and a close on a bench flattening, and have a secondary character (Kai) get stuck to the sole of his shoe, so there's a reaction, not just a fall.",
+  "beat 11-12: 'Nora ran after me. Knee-high. Furious.' is the first complication and the story's best moment, but it is shot in wide follow and medium. Open with an xclose on Nora's furious face at ground level, and make the dive a real near-miss: Red's foot comes down in a low shot over the camera, Nora rolls out from under it, and a 'rise' sfx builds the suspense.",
+  "beat 13-15: the shoelace-tie betrayal and the trip is the actual complication, but 'tied my shoelaces together' needs a close on the knotted laces and elves hanging off them. Show it, then the fall as the whole park shakes with a low shot looking up at Red toppling and kids and benches bouncing. This should be the climax-scale moment, and it gets 3 s.",
+  "beat 16-18: three beats of Nora and Red talking at a microphone is the dead zone of the video (about 12 s of explanation: she climbs, he apologizes, she explains the rule). The 'a brag about someone else gives height back' rule is a mid-story explanation, the lesson in the data. Cut the rule into 5 words and have Red discover it by accident: he blurts 'Nora's the best!' and she grows an inch, then cut straight to the crowd. Cut beats 17-18 to one beat.",
+  "beat 19: Nora's brag of Red ('He shared his sleigh!') is the emotional peak but is two close shots of faces. Put the elves, Santa and kids around the microphone, reacting, and show Red tearing up. Add a crowd of extras cheering so it plays as something the whole town does, not a quiet exchange.",
+  "beat 20-22: the payoff is a talking pile-up and then Red shrinking 'I had bragged a lot' as a wind-down. The last 10 s have no action: Nora grows, Red shrinks, then a shrug. Land the twist in the last second instead: Red shrinks to nothing as the crowd cheers his name, and Nora, now giant, picks him up and puts him in her pocket. That is a visual punchline, and it lets the last frame match beat 0 (a giant stepping over a tiny person).",
+  "beat 23: do not end on 'I let someone else do the bragging', which is a moral and abstaining, the pattern our worst videos share. End on an action: Nora (giant) bragging 'Best friend ever!' while Red shouts 'Put me down!' from her pocket, and loop to beat 0 by having the first shot be a tiny Red's perspective of a big boot.",
+  "Whole video: 24 beats cover north_pole for 9 of them (beats 0-8, plus 23), nearly half. Move beats 6-8 to a new set (the school roof, or the sleigh stage) so no set has more than half the beats.",
+  "Whole video: the script is about 250 words, which is fine, but cut the rule explanation from two places (beat 1 and beat 18) to one, and cut 'Left, right, left', so the story is one rule, one fix, said once."
+ ]
+}
