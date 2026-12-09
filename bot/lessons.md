@@ -8,11 +8,24 @@ User's directives (2026-12-08), apply to every new story:
 - Immediate physical consequences: the rule's effect is on screen, big, in the first seconds and after every trigger.
 - No narrated stillness: never a beat where the narrator explains while nobody on screen moves or anything changes.
 - Increasingly entertaining events throughout: each event bigger or funnier than the one before, to the last second.
+User's directives (2026-12-09, from the Height Thief review), keep every earlier improvement:
+- Say the premise ONCE in the opening: one clear, consistent rule, stated immediately and never re-explained.
+- Frame the action: no compositions that are mostly empty sky or empty ground; low and high shots still fill the
+  frame with characters, props or set.
+- Raise emotional stakes and urgency all the way through: what the hero stands to lose, and a clock or a threat.
+- End on a stronger comedic twist, set up earlier in the story.
+- Connect the ending to the opening (the last line or picture leads back into the first) so the video loops.
 
 ### High-retention references (user, 2026-12-08): study their openings and escalation
 - Complaint Elves (videos/complain_cloud_snow/): 87 % viewed, 68 % completion. Opens: "In this town, complaining at Santa's workshop turns you into an elf. / I'm Red, and I complain about everything."
 - Gold Teeth (videos/promise_gold/): 80 % viewed, 58 % completion. Opens: "In this town, every broken promise turns one of your teeth gold. / Break ten, and your whole smile glitters."
 - Don't Whisper (videos/whisper_statue/): 79 % viewed, 55 % completion. Opens: "In this town, whisper once and you freeze solid until someone shouts. / Ben whispered his lunch order. Click. Frozen mid-sentence."
+
+### Predictions under test (frame reviews, NOT measured viewer behaviour)
+- 2026-12-09 Height Thief (bragging_height_swap) scored 7.4/10 PREDICTED: better physical comedy, camera, captions,
+  reactions and set interaction; weak points: premise explained twice, empty sky/ground, low stakes, weak final
+  twist, no loop. Test: its avg % viewed and completion vs the baseline once judged, then the next 3+ videos made
+  with the 2026-12-09 directives vs the baseline; loop/twist via the rewatch estimate. Never cite as a result.
 
 ### When a pattern may become a permanent rule
 
