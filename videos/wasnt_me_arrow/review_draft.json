@@ -1,0 +1,34 @@
+{
+ "scores": {
+  "hook": 6,
+  "problem": 6,
+  "escalation": 7,
+  "complication": 5,
+  "climax": 6,
+  "reward": 5,
+  "rewatch": 6,
+  "camera": 6,
+  "acting": 6,
+  "comedy_pace": 6
+ },
+ "total": 59,
+ "verdict": "A stranger would likely stay through the arrow gag, but the middle repeats 'X lies, Bzzzt, arrow' and the ending winds down after the confession, so many would leave before the final line and few would rewatch.",
+ "fixes": [
+  "beat 0: The hook opens on 'In this town, say it wasn't me...' with a ball and a sign. Open at frame 0 on a giant neon arrow already slammed onto Leo's head in an xclose low shot, with a crash and buzz sfx at 0 and Leo's scream face. Run the ball smashing the glass as a 1-second flashback or drop it. The arrow is the scroll-stopper, and the ball isn't.",
+  "beat 0-1: The premise is told in beat 0 and acted out again in beat 1 ('It wasn't me!' Bzzzt, arrow on head). Merge them so the rule is stated once, then show it. Cut the repeated Leo pose and hop.",
+  "beat 1: Show the stakes by about 8 s, because only a throwaway 'Grounded for life?' appears at beat 13. Add a line near the start: 'Mom's birthday party starts in a minute, and Leo's already lied once.' Or have the broken glass be Dad's new car window, so the cost is concrete from the start.",
+  "beats 2-4: These are three small arrow gags (flash, honk, buzz) on the same driveway with the same Leo-in-center framing. Replace beat 2 and 3 with one escalation, such as the arrow dragging Leo off his feet or smashing the garbage can he hides behind. Make beat 4's 'My sister did it!' arrow visibly grow and flatten the hedge or the fence.",
+  "beat 5: The mailman fainting is the first real laugh, but fogg is in the cast with no setup. Show him in the first driveway shot, holding a parcel, so the faint pays off visually. Make the faint knock over a neighbor's mailbox row.",
+  "beats 6-7: Mia's 'it wasn't me' is the same joke again. Make it a reversal: Mia is the one who really did it (she kicked the ball), and Leo's arrow turns to point at HER when she lies, a mid-video surprise at around 22 s.",
+  "beats 8-12: The dining room runs five beats of 'someone lies, arrow appears,' so the pattern is predictable by Dad. Give the complication a twist at 20-35 s. For example, Mom is the cake thief and her arrow is the biggest, but she's the one who has to punish everyone. Or the arrows start stacking and pulling the family together like a tangle. Show each new arrow physically breaking something: the chair, the lamp, the chandelier, the table.",
+  "beat 8: The cake prop is 'plates_broken', so the cake isn't on screen. Use a real cake prop with a bite or finger-swipe on it, and have the crumb trail show in the xclose shot.",
+  "beat 10-11: 'Four arrows. The table looked like an airport.' and 'Five arrows now' are narrated counts with the camera on the same wide shots. Replace one with an action: Grandma's arrow falls and pins Dad to the floor. Show the arrows tangled and the floor sagging.",
+  "beat 12: HONK x3 is a good peak, but the beat is 4 sentences of explanation. Cut 'The table shook. Plates shattered.' and show it: a shot of the floor cracking under the table, with Leo sinking in. Keep the physical action and cut the narration.",
+  "beat 13-14: The confession has no real cost, because Leo is already fine. Add a beat of real hesitation in a close shot, a long beat of silence with the floor creaking, then 'It was me!' as the biggest sound of the video. The payoff lands, then the narrator lists reactions ('Dad cheered. Mia sobbed. Grandma danced'), which is a wind-down. Cut those three lines and show them in 1 s of cutaways instead.",
+  "beat 15: The ending ('Mom still says it wasn't her. Look up.') is the right twist, but it's buried after the cheer and the narrator's lines. Cut straight from the confession and the poof to Mom saying 'It wasn't me' in a smug close-up, then the arrow slams her from above at the very last frame. Cut 'In this town, I say it was me' because it re-explains the premise. Remove 'Look up.' or put the arrow shadow growing on her in the last half-second.",
+  "beat 15 / loop: The loop is weak because the ending is Mom and the opening is Leo. End on a giant arrow crashing onto Mom, then cut to the same crash sfx and the arrow on Leo's head at frame 0, so the last hit leads into the first. Or end on the neon arrow hovering over the camera with 'It wasn't me!' as the last line, matching the opening.",
+  "camera: beats 1, 2, 4, 13 and 15 are all close/xclose chest on Leo, which is a lot of the same shot. Use a true low shot looking up at the giant arrow, a top shot for the table crack, and a wide shot that shows the house-sized arrow blocking the sun at beat 6, instead of the medium ground on Leo. Make sure the low and high shots show characters, not empty sky.",
+  "acting: the same poses repeat (hands_on_head scream, both_arms_up, point). Vary them: faint, hide under the table, tug at the arrow, kneel to beg, grandma shrugging off a falling arrow. Give Grandma and Dad one distinct physical gag each, not just a hop.",
+  "comedy_pace: The only real laughs are the mailman faint and the final twist. Add one more visual laugh in the middle, such as Dad trying to cover his arrow with a tablecloth and it burning through, or the arrows tangling when two people lie at once. Cut the 'Crumbs trailed like a crime scene' line, which only explains."
+ ]
+}

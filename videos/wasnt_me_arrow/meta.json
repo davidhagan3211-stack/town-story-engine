@@ -1,0 +1,33 @@
+{
+  "title": "It Wasn't Me",
+  "youtube_title": "In this town, say \"it wasn't me\" and a neon arrow points at you",
+  "youtube_description": "In this town, say \"it wasn't me\" and a neon arrow points at you.\n\n#roblox #robloxstory #shorts #itwasntme #funny",
+  "youtube_tags": [
+    "roblox",
+    "roblox story",
+    "in this town",
+    "it wasn't me",
+    "neon arrow",
+    "funny roblox",
+    "shorts"
+  ],
+  "tiktok_caption": "Say \"it wasn't me\" and a neon arrow points at you. Mom still says it wasn't her. #roblox #robloxstory #inthistown #funny #fyp",
+  "review": {
+    "draft": 59,
+    "final": 59,
+    "verdict": "A stranger would probably stay through the first 10 s because the neon-arrow rule is clear, but the story stalls in the dining room, where it becomes a string of 'It wasn't me! Bzzzt! object breaks' beats, and the loop ending lands as a soft 'Slam!' instead of a real punchline. Many viewers would le"
+  },
+  "claude": {
+    "passes": [
+      "draft",
+      "critic",
+      "final",
+      "score"
+    ],
+    "turns": 31,
+    "minutes": 10.8,
+    "tokens": 2606002,
+    "output_tokens": 50125,
+    "cost_equiv_usd": 1.36
+  }
+}

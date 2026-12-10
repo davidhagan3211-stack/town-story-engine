@@ -1,0 +1,33 @@
+{
+ "scores": {
+  "hook": 6,
+  "problem": 7,
+  "escalation": 5,
+  "complication": 6,
+  "climax": 5,
+  "reward": 5,
+  "rewatch": 7,
+  "camera": 7,
+  "acting": 6,
+  "comedy_pace": 5
+ },
+ "total": 59,
+ "verdict": "A stranger would probably stay through the first 10 s because the neon-arrow rule is clear, but the story stalls in the dining room, where it becomes a string of 'It wasn't me! Bzzzt! object breaks' beats, and the loop ending lands as a soft 'Slam!' instead of a real punchline. Many viewers would leave around 25-35 s, and few would watch it again.",
+ "fixes": [
+  "beat 0: Open at frame 0 on the arrow already fused to Leo and swollen, shown in an xclose low shot. Put a honk sfx at 0.0 and a shattered garage window in the same frame. The current spoken opening ('In this town, say it wasn't me...') comes before the visual payoff, and the ball smash is not shown until beat 1. Show the glass breaking and the arrow honking first, then say the rule once.",
+  "beat 0-1: Merge the setup so the first 8 s run: arrow honks, glass smashes, Dad turns purple, 'party in one minute'. The 'party in one minute' clock currently sits at the end of beat 1 and drops out of the story. Add a visible countdown sign, for example 'PARTY 0:60', and keep it on screen through beats 2-8. It would carry the urgency the story otherwise lacks.",
+  "beat 2: 'He blamed his sister' is narrated, but no sister is on screen to be blamed, because Mia is not placed until beat 6. Cut the line, or place Mia in the shot and give her a reaction. As it stands the picture does not show what the line says, which `check` should flag.",
+  "beat 3: 'Leo tried hiding. Nothing worked.' is narrated stillness: Leo does a single cover pose. Replace it with real hiding gags: Leo dives into a bush and the arrow pokes out the top, Leo crawls under the mailbox and it lifts off, Leo hides behind Dad and the arrow lights Dad up. Each hiding attempt should be a new picture, with the arrow growing.",
+  "beat 4-5: These are the strongest escalation, but the key claims (arrow house-sized, blocks the sun, cars honk, everyone films) are carried only by a LIAR!!! sign at size 4.5. Show the real thing. Use a wide low shot of a giant neon arrow casting shadow over the street, neighbours holding up phones, and cars piling up. Keep the 'LIAR' sign small and put the arrow itself on screen.",
+  "beat 6: Mia gets her arrow with a 'Zap!' and 'She really kicked it', but the cause and the kick are not clear on screen. Show her kick sending the ball through a window, with the arrow splitting off Leo in a visible neon flash. Leo and Mia then trade a laugh. This is the one real complication in the first half, so give it a full beat.",
+  "beat 7-8: 'They dashed inside' and 'The birthday cake was gone. One bite left.' are plain transitions. The cake is a plate_stack prop, so nobody can read it as a cake, and the line gets a wide shot of an empty room. Reveal the cake as a close-up with a single huge bite taken out of it, and tease the culprit with a frosting-covered Grandma or the family dog in the background. The cake mystery is the best complication in the script, so pay it off later.",
+  "beat 9-12: This is the sag. Four beats repeat one gag: someone says 'It wasn't me', gets an arrow, and an object breaks (chair, lamp, jacket, Dad pinned). Each gag has the same shape, so the sequence reads as a list. Cut it to two beats and make each different: Mom's arrow crushes the chair and Mom is trapped, then Dad's arrow goes after the jacket gag and flips the dining table. Drop the lamp beat or merge it. Keep the Grandma line ('I wasn't even here!') because it is the funniest sentence, and let Grandma have a physical reaction.",
+  "beat 11: 'He covered it with his jacket. It burned straight through.' is one close-up of Dad with a cover pose. Give it a real picture: the jacket smoking, a hole opening in it, the arrow's glow poking through. Without that the line is only explained.",
+  "beat 13: 'The floor cracked' is announced but has no visible consequence. Show the floorboards splitting, the table tilting, and the chandelier swinging. The climax needs the biggest version of the problem, physically met, and here the floor only creaks while everyone stares at Leo.",
+  "beat 14: 'Everyone stared at him. The floor creaked. Grounded all summer? He took a huge breath.' is almost all narrated stillness. Cut 'Grounded all summer?' and 'The floor creaked'. Let Leo make a visible choice: look at the broken glass, look at Mom, then step forward as the floor drops an inch.",
+  "beat 15: The confession resolves the plot, but 'Every other arrow exploded into confetti' only shows two small CONFETTI! signs. Replace the signs with real confetti, a big neon arrow burst and a slow-motion shot of each arrow popping. The payoff is the moment viewers have waited 45 s for, so it should be the biggest visual of the video.",
+  "beat 15-16: The ending is soft. After the 'It was me!' resolution, the twist ('It wasn't me. Slam!') is a gag that is repeated, not new. Make Mom the cake thief. Show her frosting chin early, pay it off, and end on her arrow lighting up as she says 'It wasn't me.' The viewer should realise the culprit was in front of them the whole time. Cut the 'Slam!' and end on the arrow turning on her in the last half second, then match-cut to Leo's honking arrow in beat 0 for a seamless loop.",
+  "beat 9: Plant the setup for that twist: 'frosting on her chin' is narrated but not visible. Show frosting on Mom's chin in every Mom close-up from beat 9 onward, so the final reveal is something a rewatch would catch.",
+  "all beats: Check that the camera never settles on people standing centre-frame. Beats 7-14 are mostly chest-height close or medium shots of single characters in the dining room, and the room itself, with the table, the chandelier and the window, barely shows. Add two low shots from table level and one overhead of the cracked floor with everybody on it, so the big space shows how bad things got."
+ ]
+}

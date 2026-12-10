@@ -1,0 +1,2020 @@
+{
+ "standard": 2,
+ "cast": {
+  "leo": "red",
+  "mia": "mia",
+  "mom": "mom",
+  "dad": "dad",
+  "fogg": "fogg",
+  "grandma": "grandma",
+  "kai": "kai",
+  "lily": "lily",
+  "theo": "theo"
+ },
+ "cover": {
+  "text": "SAY IT WASN'T ME 😳",
+  "chars": [
+   {
+    "who": "leo",
+    "face": "scream",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "mia",
+    "face": "smug",
+    "pose": "point"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, say \"it wasn't me\" and a neon arrow points at you. Leo's glowing arrow honked.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ],
+    "fogg": [
+     9,
+     -1,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": 0
+    },
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag",
+     "until": "end"
+    },
+    {
+     "who": "fogg",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "fogg",
+     "do": "hop",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "xclose",
+     "height": "ground",
+     "az": 8,
+     "kick": 0.4
+    },
+    {
+     "at": 1.15,
+     "on": [
+      "leo",
+      "fogg"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": 2.6,
+     "on": "fogg",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 2.6,
+     "over": "leo"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      0,
+      0,
+      0
+     ],
+     "path": [
+      [
+       0,
+       -14,
+       -8,
+       0,
+       4
+      ],
+      [
+       0.6,
+       -3,
+       -3,
+       0,
+       1.5
+      ],
+      [
+       1.0,
+       2,
+       -6,
+       0,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0,
+     0.8
+    ],
+    [
+     "thud",
+     0.3,
+     1.0
+    ],
+    [
+     "whoosh",
+     0,
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    1
+   ]
+  },
+  {
+   "text": "His ball smashed Dad's garage glass. \"It wasn't me!\" he lied. Dad's face turned purple. Mom's birthday party started in one minute.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2,
+     0.5,
+     0
+    ],
+    "dad": [
+     8,
+     -2,
+     -10
+    ],
+    "mom": [
+     -9,
+     -2,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2",
+     "face": "furious"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w17",
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w10",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:ball",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 0.81,
+     "on": "dad",
+     "size": "close",
+     "height": "ground",
+     "az": -12
+    },
+    {
+     "at": 2.8,
+     "on": "leo",
+     "size": "close",
+     "height": "ground",
+     "az": 12
+    },
+    {
+     "at": 4.72,
+     "on": [
+      "leo",
+      "dad",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "chest",
+     "az": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 2.4,
+     "over": "leo"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      3,
+      -4,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     0.9
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "The arrow yanked him off his feet. Honk! He blamed his sister. The arrow swelled bigger.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -2,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "fall",
+     "at": "w2",
+     "face": "scream"
+    },
+    {
+     "who": "leo",
+     "do": "get_up",
+     "at": "w9"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w11",
+     "face": "evil",
+     "xy": [
+      2,
+      15
+     ]
+    },
+    {
+     "who": "leo",
+     "do": "point",
+     "at": "w11",
+     "xy": [
+      -2,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "wide",
+     "height": "ground",
+     "az": -20,
+     "kick": "w2"
+    },
+    {
+     "at": 1.3,
+     "on": "leo",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": 3.21,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 2.4,
+     "over": "leo",
+     "hide": "w14"
+    },
+    {
+     "text": "LIAR!!",
+     "show": "w14",
+     "color": "#ff2bd6",
+     "size": 3.6,
+     "pos": [
+      -2,
+      0.5,
+      8
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     1.0
+    ],
+    [
+     "buzz",
+     "w14",
+     0.8
+    ],
+    [
+     "rise",
+     "w14",
+     0.6
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Leo tried hiding. Nothing worked. The arrow lit up the whole street.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -8,
+     0.5,
+     10
+    ],
+    "theo": [
+     8,
+     0.5,
+     -10
+    ],
+    "lily": [
+     0,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w7",
+     "face": "joy",
+     "xy": [
+      8,
+      15
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "theo",
+     "do": "point",
+     "at": "w7",
+     "xy": [
+      8,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 1.93,
+     "on": "theo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": 2.55,
+     "on": [
+      "leo",
+      "theo",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 3.2,
+     "over": "leo"
+    }
+   ],
+   "sfx": [
+    [
+     "buzz",
+     "w6",
+     0.7
+    ]
+   ],
+   "life": [
+    2,
+    2
+   ]
+  },
+  {
+   "text": "Leo sprinted away. Honk! Honk! Neighbors laughed and pointed. The mailman fainted. Letters scattered everywhere. Kids chased the arrow like fans.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -10,
+     0.5,
+     -90
+    ],
+    "fogg": [
+     11,
+     -4,
+     -10
+    ],
+    "lily": [
+     -9,
+     -6,
+     10
+    ],
+    "theo": [
+     8,
+     -6,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      3,
+      2.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "joy",
+     "xy": [
+      -9,
+      15
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "pose": "point",
+     "at": "w6",
+     "face": "joy",
+     "xy": [
+      8,
+      15
+     ]
+    },
+    {
+     "who": "fogg",
+     "do": "hold",
+     "at": 0,
+     "item": "mailbag",
+     "until": "end"
+    },
+    {
+     "who": "fogg",
+     "do": "fall",
+     "at": "w11",
+     "face": "dizzy"
+    },
+    {
+     "who": "lily",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      -9,
+      15
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "point",
+     "at": "w6",
+     "xy": [
+      8,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": 1.09,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": 3.44,
+     "on": "fogg",
+     "size": "wide",
+     "height": "high",
+     "az": 10
+    },
+    {
+     "at": 5.2,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 2.0,
+     "pos": [
+      -8,
+      0,
+      7
+     ],
+     "hide": 1.0
+    },
+    {
+     "text": "LIAR!",
+     "show": 1.0,
+     "color": "#ff2bd6",
+     "size": 2.0,
+     "pos": [
+      -3,
+      1.5,
+      7
+     ],
+     "hide": 2.0
+    },
+    {
+     "text": "LIAR!",
+     "show": 2.0,
+     "color": "#ff2bd6",
+     "size": 2.0,
+     "pos": [
+      3,
+      2.3,
+      7
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "thud",
+     "w11",
+     0.9
+    ]
+   ],
+   "life": [
+    3,
+    2
+   ]
+  },
+  {
+   "text": "The arrow swelled to the size of a house. It blocked the sun. Cars honked back. Everybody filmed.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ],
+    "kai": [
+     -9,
+     -2,
+     10
+    ],
+    "lily": [
+     9,
+     -2,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w2",
+     "face": "scream",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "joy",
+     "at": "w16"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "face": "joy",
+     "at": "w16"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w16"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w16"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "kick": "w2"
+    },
+    {
+     "at": 1.96,
+     "on": [
+      "leo",
+      "kai",
+      "lily"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    },
+    {
+     "at": 2.66,
+     "on": "kai",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!!!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 4.5,
+     "over": "leo",
+     "z": 9
+    }
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w2",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w13",
+     0.6
+    ]
+   ],
+   "life": [
+    2,
+    3
+   ]
+  },
+  {
+   "text": "Then Mia stormed out. \"It wasn't me!\" Zap! A second arrow split off onto her. She really kicked it.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -8,
+     0.5,
+     10
+    ],
+    "mia": [
+     12,
+     0.5,
+     90
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "walk",
+     "to": [
+      3,
+      0.5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "angry",
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hips",
+     "at": "w5",
+     "face": "smug"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w7",
+     "face": "shock"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "smug",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_r",
+     "at": "w17",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "follow": true
+    },
+    {
+     "at": 2.13,
+     "on": "mia",
+     "size": "xclose",
+     "height": "chest",
+     "az": 10,
+     "kick": "w11"
+    },
+    {
+     "at": 4.28,
+     "on": "prop:ball",
+     "size": "close",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": 4.47,
+     "on": "leo",
+     "size": "close",
+     "height": "ground",
+     "az": 12
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 2.4,
+     "over": "leo"
+    },
+    {
+     "text": "LIAR!",
+     "show": "w11",
+     "color": "#39ff14",
+     "size": 2.4,
+     "over": "mia"
+    }
+   ],
+   "props": [
+    {
+     "prop": "soccer_ball",
+     "name": "ball",
+     "pos": [
+      -1,
+      -3,
+      0
+     ],
+     "yaw": 0
+    }
+   ],
+   "sfx": [
+    [
+     "buzz",
+     "w7",
+     0.8
+    ],
+    [
+     "thud",
+     "w11",
+     0.9
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "Leo grinned. Mia groaned. Then Mom screamed from upstairs. They dashed inside, dragging two arrows.",
+   "set": "driveway",
+   "place": {
+    "leo": [
+     -3,
+     0.5,
+     10
+    ],
+    "mia": [
+     4,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "flex_l",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "facepalm",
+     "at": "w3",
+     "face": "sob"
+    },
+    {
+     "who": "leo",
+     "do": "shock",
+     "at": "w6"
+    },
+    {
+     "who": "mia",
+     "do": "shock",
+     "at": "w6"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": 0.88,
+     "on": "mia",
+     "size": "medium",
+     "height": "high",
+     "az": 15
+    },
+    {
+     "at": 2.14,
+     "on": [
+      "leo",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 2.4,
+     "over": "leo"
+    },
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#39ff14",
+     "size": 2.4,
+     "over": "mia"
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w10",
+     0.7
+    ]
+   ],
+   "life": [
+    1,
+    1
+   ]
+  },
+  {
+   "text": "The birthday cake was gone. One bite left.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -9,
+     2,
+     -90
+    ],
+    "mia": [
+     -12,
+     5,
+     -90
+    ],
+    "mom": [
+     3,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "run",
+     "to": [
+      -3,
+      2
+     ],
+     "at": 0
+    },
+    {
+     "who": "mia",
+     "do": "run",
+     "to": [
+      -7,
+      5
+     ],
+     "at": 0
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w4",
+     "face": "sus"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "follow": true
+    },
+    {
+     "at": 0.79,
+     "on": "prop:cake",
+     "size": "xclose",
+     "height": "high",
+     "az": 5
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 1.8,
+     "pos": [
+      -6,
+      2,
+      8
+     ],
+     "hide": 1.2
+    },
+    {
+     "text": "LIAR!",
+     "show": 1.2,
+     "color": "#ff2bd6",
+     "size": 1.8,
+     "pos": [
+      -3,
+      2,
+      8
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "cake",
+     "pos": [
+      0,
+      -6,
+      3.1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "\"Who took it?\" Mom asked, frosting on her chin. \"It wasn't me!\" Bzzzt! Her arrow crushed her chair.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ],
+    "leo": [
+     -8,
+     0.5,
+     10
+    ],
+    "mia": [
+     8,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hips",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "sus",
+     "at": "w5"
+    },
+    {
+     "who": "mia",
+     "do": "face",
+     "face": "sus",
+     "at": "w5"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w12",
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w12"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": 1.28,
+     "on": "mom",
+     "size": "xclose",
+     "height": "chest",
+     "az": 12
+    },
+    {
+     "at": 3.22,
+     "on": [
+      "leo",
+      "mom",
+      "mia"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 10,
+     "kick": "w15"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": "w12",
+     "color": "#ffe600",
+     "size": 4.0,
+     "over": "mom"
+    }
+   ],
+   "props": [
+    {
+     "prop": "plates_broken",
+     "name": "chair",
+     "pos": [
+      2,
+      -7,
+      0
+     ],
+     "show": "w15"
+    }
+   ],
+   "sfx": [
+    [
+     "buzz",
+     "w12",
+     0.8
+    ],
+    [
+     "thud",
+     "w15",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom pointed at everyone. \"You're all grounded for lying!\" Dad panicked. \"I'm innocent!\" Bzzzt! His arrow smashed the lamp.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     6,
+     0.5,
+     -10
+    ],
+    "mom": [
+     -4,
+     2,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "point",
+     "at": "w1",
+     "face": "angry",
+     "xy": [
+      -4,
+      15
+     ]
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w10",
+     "face": "terror"
+    },
+    {
+     "who": "dad",
+     "do": "hop",
+     "at": "w13"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "smug",
+     "at": "w13"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -4,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": 2.0,
+     "on": "mom",
+     "size": "close",
+     "height": "ground",
+     "az": 12
+    },
+    {
+     "at": 4.0,
+     "on": "prop:lamp",
+     "size": "medium",
+     "height": "ground",
+     "az": 10,
+     "kick": "w16"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": "w13",
+     "color": "#39ff14",
+     "size": 2.6,
+     "over": "dad"
+    }
+   ],
+   "props": [
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      9,
+      -4,
+      0
+     ],
+     "path": [
+      [
+       0,
+       9,
+       -4,
+       0,
+       0,
+       0
+      ],
+      [
+       "w16",
+       9,
+       -4,
+       0,
+       0,
+       0
+      ],
+      [
+       "w18",
+       11,
+       -4,
+       0,
+       0.3,
+       80
+      ]
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "buzz",
+     "w13",
+     0.8
+    ],
+    [
+     "thud",
+     "w18",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "He covered it with his jacket. It burned straight through.",
+   "set": "dining_room",
+   "place": {
+    "dad": [
+     0,
+     0.5,
+     0
+    ],
+    "leo": [
+     -8,
+     3,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "cover",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dad",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "face",
+     "face": "joy",
+     "at": "w7"
+    },
+    {
+     "who": "leo",
+     "do": "hop",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dad",
+     "size": "close",
+     "height": "ground",
+     "az": 8
+    },
+    {
+     "at": 1.27,
+     "on": "dad",
+     "size": "xclose",
+     "height": "chest",
+     "az": -8,
+     "kick": "w7"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": "w7",
+     "color": "#39ff14",
+     "size": 3.0,
+     "over": "dad"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w7",
+     0.7
+    ],
+    [
+     "buzz",
+     "w7",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mia hissed, \"Blame Grandma!\" Grandma gasped. \"I wasn't even here!\" Bzzzt! Her arrow dropped. It pinned Dad.",
+   "set": "dining_room",
+   "place": {
+    "mia": [
+     -5,
+     0.5,
+     10
+    ],
+    "grandma": [
+     4,
+     1,
+     -10
+    ],
+    "dad": [
+     10,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "point",
+     "at": "w2",
+     "face": "evil",
+     "xy": [
+      4,
+      15
+     ]
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "shrug",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "fall",
+     "at": "w15",
+     "face": "dizzy"
+    },
+    {
+     "who": "mia",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      -5,
+      15
+     ]
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mia",
+     "size": "close",
+     "height": "chest",
+     "az": -12
+    },
+    {
+     "at": 0.95,
+     "on": "grandma",
+     "size": "close",
+     "height": "ground",
+     "az": 12
+    },
+    {
+     "at": 3.0,
+     "on": "dad",
+     "size": "medium",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": 4.85,
+     "on": [
+      "grandma",
+      "dad"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "kick": "w15"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": "w10",
+     "color": "#ff2bd6",
+     "size": 2.6,
+     "over": "grandma"
+    }
+   ],
+   "sfx": [
+    [
+     "buzz",
+     "w10",
+     0.8
+    ],
+    [
+     "thud",
+     "w15",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "The arrows tangled together. Honk! Honk! HONK! The floor cracked.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     -5,
+     0.5,
+     10
+    ],
+    "mom": [
+     3,
+     0.5,
+     -10
+    ],
+    "mia": [
+     -1,
+     3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "leo",
+     "do": "sink",
+     "at": "w9",
+     "to": 1.2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "leo",
+      "mia",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": 1.31,
+     "on": "leo",
+     "size": "xclose",
+     "height": "chest",
+     "az": -10,
+     "kick": "w4"
+    },
+    {
+     "at": 2.85,
+     "on": [
+      "leo",
+      "mia",
+      "mom"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    }
+   ],
+   "signs": [
+    {
+     "text": "HONK",
+     "show": 0,
+     "color": "#ffe600",
+     "size": 2.8,
+     "over": "leo"
+    },
+    {
+     "text": "HONK",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 2.8,
+     "over": "mom"
+    },
+    {
+     "text": "HONK",
+     "show": 0,
+     "color": "#39ff14",
+     "size": 2.8,
+     "over": "mia"
+    }
+   ],
+   "sfx": [
+    [
+     "buzz",
+     0,
+     0.8
+    ],
+    [
+     "thud",
+     "w4",
+     1.0
+    ],
+    [
+     "rise",
+     "w9",
+     0.8
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Leo gulped. Everyone stared at him. The floor creaked. Grounded all summer? He took a huge breath. \"It was me!\"",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ],
+    "mom": [
+     -8,
+     0.5,
+     10
+    ],
+    "dad": [
+     8,
+     0.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w19",
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "face": "shock",
+     "at": "w19"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "face": "shock",
+     "at": "w19"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "xclose",
+     "height": "chest",
+     "az": -6
+    },
+    {
+     "at": 1.91,
+     "on": "leo",
+     "size": "medium",
+     "height": "high",
+     "az": 15
+    },
+    {
+     "at": 4.08,
+     "on": "leo",
+     "size": "close",
+     "height": "ground",
+     "az": 8
+    },
+    {
+     "at": 5.14,
+     "on": [
+      "leo",
+      "mom",
+      "dad"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "kick": "w19"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": 0,
+     "color": "#ff2bd6",
+     "size": 2.4,
+     "over": "leo",
+     "hide": "w19"
+    }
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w15",
+     0.7
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Poof! His arrow vanished. Every other arrow exploded into confetti.",
+   "set": "dining_room",
+   "place": {
+    "leo": [
+     0,
+     0.5,
+     0
+    ],
+    "mom": [
+     -9,
+     0.5,
+     10
+    ],
+    "dad": [
+     9,
+     0.5,
+     -10
+    ],
+    "mia": [
+     -4.5,
+     3,
+     10
+    ],
+    "grandma": [
+     5,
+     3,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "leo",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0,
+     "face": "joy",
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "dad",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "mia",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "face": "happy"
+    },
+    {
+     "who": "grandma",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7",
+     "face": "grin"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "leo",
+     "size": "close",
+     "height": "chest",
+     "az": 12,
+     "kick": 0
+    },
+    {
+     "at": 1.75,
+     "on": [
+      "leo",
+      "mom",
+      "dad",
+      "mia",
+      "grandma"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 30
+    }
+   ],
+   "signs": [
+    {
+     "text": "CONFETTI!",
+     "show": "w5",
+     "color": "#ffe600",
+     "size": 2.0,
+     "pos": [
+      -4,
+      0.5,
+      7
+     ],
+     "hide": "w9"
+    },
+    {
+     "text": "CONFETTI!",
+     "show": "w5",
+     "color": "#39ff14",
+     "size": 2.0,
+     "pos": [
+      6,
+      0.5,
+      7
+     ],
+     "hide": "w9"
+    }
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     0,
+     0.9
+    ],
+    [
+     "sparkle",
+     "w5",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom smiled sweetly. \"It wasn't me.\" Slam!",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     0,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w6",
+     "face": "scream"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": 0.99,
+     "on": "mom",
+     "size": "medium",
+     "height": "ground",
+     "az": 12,
+     "kick": "w6"
+    }
+   ],
+   "signs": [
+    {
+     "text": "LIAR!",
+     "show": "w6",
+     "color": "#ff2bd6",
+     "size": 4.5,
+     "over": "mom"
+    }
+   ],
+   "sfx": [
+    [
+     "buzz",
+     "w6",
+     0.9
+    ],
+    [
+     "thud",
+     "w6",
+     1.0
+    ]
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ]
+}
