@@ -91,6 +91,24 @@ LOOKS["dusk"] = dict(          # sunset: orange-pink sky, low warm sun, long sha
     clouds=[(0.5, "#d9879a"), (0.75, "#ffd2a8")])
 LOOKS["aerial"] = dict(LOOKS["day"], haze=None,
                        dof=((18.0, 0.0), (10.0, 0.0), (5.5, 0.0)))     # high aerials: no haze wash, no blur
+LOOKS["storm"] = dict(         # storm (Animation Empire brief: weather matches the story): slate sky, cold soft light, thick haze
+    exposure=-0.1, sat=0.85, contrast=0.1, lift=(0.0, 0.005, 0.02),
+    bloom=0.35, bloom_threshold=0.9, bloom_size=0.55,
+    haze=dict(color="#5d6878", start=25.0, scale=90.0, max=0.85),
+    dof=((18.0, 0.5), (10.0, 4.0), (5.5, 7.0)),
+    sun=dict(energy=1.2, elev=65.0, az=-20.0, color="#c8d4e6", angle=12.0),
+    ambient=dict(color="#6f7c96", strength=0.75),
+    sky=[(0.0, "#8a94a6"), (0.3, "#5d6878"), (0.7, "#3c4456"), (1.0, "#262c3a")],
+    clouds=[(0.45, "#4a5266"), (0.7, "#6a7486")])
+LOOKS["golden"] = dict(        # early-morning or late-afternoon gold: warm low sun, long soft shadows, gentle haze
+    exposure=0.05, sat=1.12, contrast=0.05, lift=(0.012, 0.004, 0.0),
+    bloom=0.45, bloom_threshold=0.85, bloom_size=0.6,
+    haze=dict(color="#f4cf9a", start=55.0, scale=150.0, max=0.6),
+    dof=((18.0, 0.0), (10.0, 3.0), (5.5, 6.0)),
+    sun=dict(energy=3.0, elev=22.0, az=-55.0, color="#ffc98a", angle=3.0),
+    ambient=dict(color="#c2a8e0", strength=0.6),
+    sky=[(0.0, "#ffe2a8"), (0.12, "#ffc48a"), (0.4, "#9ec0e8"), (1.0, "#5f86c8")],
+    clouds=[(0.5, "#ffd9b0"), (0.75, "#fff0dc")])
 SET_LOOK = {"baseplate": "day", "baseplate_night": "night", "driveway": "day", "interior": "interior",
             "school_hall": "hall", "school_hall_night": "hall_night", "cafeteria": "hall", "bedroom": "room",
             "park": "day", "school_front": "day"}
