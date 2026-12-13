@@ -239,6 +239,9 @@ actor and the distance to the camera.
   Before using any other catalogue model, check it with `tools/model_preview.py`.
 - **Signs:** keep window sills, trims and other boxes out of the area in front of text.
 - **Dark scenes:** night looks must keep faces readable (hall_night: ambient 0.9, lights 0.4).
+- **Story weather looks** (2026-12-13, optional, per set or per beat `"look"`): `storm` (slate overcast sky, cool
+  flat light: storms, bad news, scary turns) and `golden` (warm low sunset sun, long shadows: endings, warm or epic
+  moments). Use only when the story calls for it; most beats keep their set's own look.
 - **Sound balance:** effects calibrated to peak about 5 dB over the voice RMS. Footsteps are light (walk 0.14), the
   music bed is 21 dB under the voice, ambience 26-34 dB under. Effects support the voice and never compete with it.
 
