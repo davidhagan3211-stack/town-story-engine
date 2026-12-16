@@ -82,7 +82,7 @@ Retention structure (flexible, not a formula every story must follow; scale it t
 
 ## Steps and commands
 
-- Length: **60 s, about 270 words** (count them; the voice speaks ~270 words a minute and is never sped up or
+- Length: **60 s, about 125 words** (count them; the narrator speaks ~126 words a minute and is never sped up or
   slowed down). Keep the idea's premise (its first line); the middle and the ending may change when that makes a
   stronger video (the critic will push for it).
 - **Draft phase:**

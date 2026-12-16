@@ -14,11 +14,11 @@ SETTINGS = os.path.join(ROOT, "settings.json")
 KEYS = os.path.join(ROOT, "keys.env")
 
 DEFAULTS = {
-    # ElevenLabs first (the user's own voice: ELEVENLABS_VOICE_ID + ELEVENLABS_API_KEY in keys.env / GitHub secrets),
+    # ElevenLabs first: the permanent narrator bCTo4vDa5KCnTm120jcQ (owner 2026-12-16; ELEVENLABS_VOICE_ID is no longer used),
     # sent with NO voice settings (= the ones saved on the voice in the account) and used exactly as returned: no
-    # speed, pitch, pause cutting or resampling (v3: ~275 words/min). If it fails / no credits: Brian (edge, 0.81, +22Hz).
+    # speed, pitch, pause cutting or resampling (v3: ~126 words/min, measured 2026-12-16). If it fails / no credits: Brian (edge, 0.81, +22Hz).
     "voice": {"provider": "elevenlabs", "speed": 0.81, "elevenlabs_model": "eleven_v3",
-              "edge_voice": "en-US-BrianNeural", "edge_pitch": "+22Hz", "kokoro_voice": "am_puck", "elevenlabs_voice": ""},
+              "edge_voice": "en-US-BrianNeural", "edge_pitch": "+22Hz", "kokoro_voice": "am_puck", "elevenlabs_voice": "bCTo4vDa5KCnTm120jcQ"},
     "blender": "",
     "render_jobs": 3,
 }

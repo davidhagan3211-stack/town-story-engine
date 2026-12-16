@@ -21,7 +21,7 @@ beginners. Show them the script as plain text and ask before building.
 
 | thing | target |
 |---|---|
-| narration pace | about 4.5 words per second (~270 a minute: the user's ElevenLabs voice, Eleven v3, at its own speed), no pauses over 0.8 s |
+| narration pace | about 2.1 words per second (~126 a minute: the permanent narrator bCTo4vDa5KCnTm120jcQ, Eleven v3, at its own speed, measured 2026-12-16), no pauses over 0.8 s |
 | first sentence | 12 words or fewer, contains the rule AND its consequence |
 | shots | a new picture about every second |
 | narrator | first person ("I") works best; third person is fine too |
@@ -29,10 +29,10 @@ beginners. Show them the script as plain text and ask before building.
 
 | video | words | shots |
 |---|---|---|
-| 30 s | 135 | 28 |
-| 60 s | 270 | 55 |
-| 90 s | 405 | 82 |
-| 120 s | 540 | 110 |
+| 30 s | 63 | 28 |
+| 60 s | 125 | 55 |
+| 90 s | 190 | 82 |
+| 120 s | 250 | 110 |
 
 Count the words; don't estimate. Stay within 5%.
 
