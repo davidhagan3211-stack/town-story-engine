@@ -29,6 +29,17 @@ Logins reused: YouTube from the user's `youtube-bot` repo (its schedule is switc
 the secret with `GH_SECRETS_TOKEN`). Secrets are set from git-ignored `keys.env`, never printed. Test:
 `gh workflow run daily-short.yml [-f idea="..."] [-f quality=preview] [-f upload=false]`.
 
+**Telegram control panel** (owner, 2026-12-16, parity with the Stick Happens studio bot, but fully independent):
+`bot/control.py` answers /menu /status /settings /now /custom /drafts /pause /resume /stop /narrator /analytics
+/costs /videos and inline buttons, from `bot/listen.py` (`telegram-commands.yml`, every 10 min) and from `bot/pick.py`
+while an idea list waits. Settings persist in `state.json` on this repo's own **`atw-state`** branch (`bot/state.py`;
+git history = audit log): auto publish, visibility, upload time (YouTube publishAt), start times / videos per day
+(08/12/16/20 UK), idea wait (0 = automatic), quality bar (critic score; below = held), pause, emergency stop, drafts.
+Scheduled starts come from **`atw-slots.yml`** (`bot/slots.py`), which starts daily-short.yml (it no longer has its
+own crons). Held drafts: preview / approve (`publish-draft.yml`) / reject / redo. **Defaults = the old behaviour**
+(08:00 + 16:00, public at once, 60 min pick, no hold). The narrator `bCTo4vDa5KCnTm120jcQ` is shown, never
+changeable from Telegram. Tests: `python3 bot/test_control.py` (offline) + `atw-bot-selftest.yml` (live, branch).
+
 **Infrastructure details** (Telegram delivery and `/videos`, how the cloud render works, timings, the cover/thumbnail,
 voice-file handling, gotchas, the bot's Claude passes and the retention loop) are in **`.github/CLAUDE.md`**, which
 Claude Code loads by itself when a session reads anything under `.github/`. Two rules from it that always apply:

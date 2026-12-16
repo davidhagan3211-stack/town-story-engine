@@ -44,7 +44,30 @@ def http(url, data=None, headers=None, method=None, timeout=60):
 
 
 # ---- YouTube -------------------------------------------------------------------------------------------
-def youtube(video, meta, idea):
+def publish_at_iso(when, now=None):
+    """/settings upload time "HH:MM" (UK) -> the next such moment as RFC 3339 UTC, or None for "asap" / bad input.
+    Today if it is still >= 15 min away, else tomorrow (YouTube needs a future time)."""
+    if not when or when == "asap" or not re.fullmatch(r"\d{2}:\d{2}", when):
+        return None
+    from datetime import timedelta
+    from zoneinfo import ZoneInfo
+    uk = ZoneInfo("Europe/London")
+    now = now or datetime.now(timezone.utc)
+    t = now.astimezone(uk).replace(hour=int(when[:2]), minute=int(when[3:]), second=0, microsecond=0)
+    if t < now.astimezone(uk) + timedelta(minutes=15):
+        t += timedelta(days=1)
+    return t.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def status_body(privacy, when):
+    """YouTube status for the /settings: a scheduled public video goes up private + publishAt (YouTube flips it)."""
+    st = {"privacyStatus": privacy, "selfDeclaredMadeForKids": YT_MADE_FOR_KIDS}
+    if privacy == "public" and when:
+        st.update(privacyStatus="private", publishAt=when)
+    return st
+
+
+def youtube(video, meta, idea, privacy=YT_PRIVACY, when=None):
     _, _, tok = http("https://oauth2.googleapis.com/token", {
         "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
         "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"})
@@ -54,7 +77,7 @@ def youtube(video, meta, idea):
     body = {"snippet": {"title": title,
                         "description": meta.get("youtube_description") or f"{idea['first_line']}\n\n#roblox #shorts",
                         "tags": meta.get("youtube_tags", [])[:15], "categoryId": YT_CATEGORY},
-            "status": {"privacyStatus": YT_PRIVACY, "selfDeclaredMadeForKids": YT_MADE_FOR_KIDS}}
+            "status": status_body(privacy, when)}
     size = video.stat().st_size
     _, h, _ = http("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
                    json.dumps(body).encode(), {**auth, "Content-Type": "application/json; charset=UTF-8",
@@ -140,13 +163,33 @@ def main():
     ap.add_argument("--video", required=True)
     ap.add_argument("--idea", required=True)
     ap.add_argument("--meta", required=True)
+    ap.add_argument("--approved", action="store_true", help="a draft you approved on Telegram: upload it now")
     a = ap.parse_args()
     video, idea = Path(a.video), json.loads(Path(a.idea).read_text())
     meta = json.loads(Path(a.meta).read_text()) if Path(a.meta).exists() else {}
     title = meta.get("title") or idea.get("title") or idea["name"]
+    import state as S
+    st = S.load_safe()
+    cfg = S.settings(st)
+    if st.get("stopped"):
+        tg.send(f"🛑 \"{title}\" is finished but the emergency stop is on, so it was NOT uploaded. It is kept as "
+                f"a draft: /resume, then /drafts to approve it.")
+        hold(video, idea, meta, title, "emergency stop was on")
+        return
+    score = (meta.get("review") or {}).get("final")
+    why = None if a.approved else ("automatic publishing is off" if not cfg["auto_publish"] else
+                                   f"critic score {score} is under your bar of {cfg['min_score']}"
+                                   if cfg["min_score"] and isinstance(score, (int, float)) and score < cfg["min_score"]
+                                   else None)
+    if why:
+        hold(video, idea, meta, title, why)
+        return
+    privacy, when = cfg["privacy"], publish_at_iso(cfg["publish_at"])
+    if privacy not in ("public", "unlisted", "private"):
+        privacy = YT_PRIVACY
 
     results = {}
-    for name, fn in (("YouTube", lambda: youtube(video, meta, idea)), ("TikTok", lambda: tiktok(video))):
+    for name, fn in (("YouTube", lambda: youtube(video, meta, idea, privacy, when)), ("TikTok", lambda: tiktok(video))):
         try:
             results[name] = (True, fn())
         except Exception as e:  # noqa: BLE001 - report and carry on with the other platform
@@ -167,8 +210,13 @@ def main():
     with (ROOT / "used_ideas.txt").open("a") as f:
         f.write(f"{stamp} | {idea['name']} | {idea['first_line']} | {idea.get('seeds', '-')} | {links}\n")
 
+    if a.approved:
+        S.store().transact(lambda s: (s.setdefault("drafts", {}).setdefault(idea["name"], {}).update(
+            status="published" if yt_ok else "upload failed", youtube=yt if yt_ok else ""),
+            S.note(s, f"draft {idea['name']} uploaded: {yt_ok}")), f"draft {idea['name']}: published")
     msg = [f"🎉 \"{title}\" is done!\n"]
-    msg.append(f"▶️ YouTube ({YT_PRIVACY}): {yt}\n🖼️ {thumb}" if yt_ok else f"❌ YouTube upload failed: {yt}")
+    seen = f"{privacy}, goes public {when[11:16]} UTC" if (when and privacy == "public") else privacy
+    msg.append(f"▶️ YouTube ({seen}): {yt}\n🖼️ {thumb}" if yt_ok else f"❌ YouTube upload failed: {yt}")
     if tt_ok:
         msg.append("📱 TikTok: it's in your TikTok inbox as a draft. Open TikTok, tap the notification, "
                    "paste this caption and post (tip: on the post screen, tap the cover and pick the most dramatic "
@@ -194,6 +242,34 @@ def main():
     msg.append(f"\nThe full-quality file is also in the run for 30 days: {run}")
     tg.send("\n".join(msg))
     sys.exit(0 if (yt_ok or tt_ok) else 1)
+
+
+def hold(video, idea, meta, title, why):
+    """Keep a finished video as a draft: a preview MP4 on Telegram with approve / reject / redo buttons, and the
+    draft in the bot state (bot/state.py). Nothing goes to YouTube or TikTok."""
+    import control
+    import state as S
+    import videos
+    out = ROOT / "bot_out" / "tg"
+    out.mkdir(parents=True, exist_ok=True)
+    rec = {"name": idea["name"], "title": title, "first_line": idea.get("first_line", ""), "why": why,
+           "score": (meta.get("review") or {}).get("final"), "run": os.environ.get("GITHUB_RUN_ID", ""),
+           "at": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M"), "status": "held"}
+    try:
+        phone = out / f"{idea['name']}.mp4"
+        info = videos.phone_copy(video, phone)
+        th = videos.thumb(phone, out / f"{idea['name']}_thumb.jpg", Path(video).parent / "cover.jpg")
+        rec["tg_file_id"] = tg.send_video(phone, f"🗂 DRAFT (not uploaded): {title}", info["width"], info["height"],
+                                          info["duration"], th)
+    except Exception as e:  # noqa: BLE001 - the draft is still recorded; the run keeps the full file
+        print(f"preview failed: {type(e).__name__}: {e}")
+    S.store().transact(lambda s: (s.setdefault("drafts", {}).__setitem__(idea["name"], rec),
+                                  S.note(s, f"draft held {idea['name']}: {why}")), f"draft held: {idea['name']}")
+    tg.send(control.Panel.draft_text(rec) + "\nApprove it within 7 days (the files expire after that).",
+            control.Panel.draft_buttons(idea["name"]))
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+    with (ROOT / "used_ideas.txt").open("a") as f:
+        f.write(f"{stamp} | {idea['name']} | {idea['first_line']} | {idea.get('seeds', '-')} | draft, held ({why})\n")
 
 
 if __name__ == "__main__":

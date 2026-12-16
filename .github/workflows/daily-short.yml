@@ -7,16 +7,11 @@
 #          ELEVENLABS_API_KEY, ELEVENLABS_VOICE_ID
 # Test by hand: gh workflow run daily-short.yml [-f idea="In this town, ..."] [-f quality=preview] [-f upload=false]
 name: daily-short
-run-name: daily short (${{ github.event_name == 'schedule' && github.event.schedule || 'by hand' }})
+run-name: daily short (${{ inputs.slot || 'by hand' }})
 
 on:
-  schedule:
-    # GitHub's clock is UTC. 08:00/16:00 UK = 08/16 UTC in winter, 07/15 UTC in summer: all four start and the
-    # first step lets only the two that are 08:00 or 16:00 in London go on.
-    - cron: "0 7 * * *"
-    - cron: "0 8 * * *"
-    - cron: "0 15 * * *"
-    - cron: "0 16 * * *"
+  # Scheduled starts come from atw-slots.yml (owner, 2026-12-16: videos per day + start times are Telegram
+  # /settings; defaults 08:00 + 16:00 UK, the old schedule). It starts this workflow with `slot` set.
   workflow_dispatch:
     inputs:
       idea:
@@ -26,8 +21,11 @@ on:
         description: "Folder name for your own idea (blank = made from the idea)"
         default: ""
       wait_minutes:
-        description: "Minutes to wait for your Telegram reply"
-        default: "60"
+        description: "Minutes to wait for your Telegram reply (blank = your Telegram /settings)"
+        default: ""
+      slot:
+        description: "Set by atw-slots.yml / the Telegram panel (blank = a test run by hand)"
+        default: ""
       quality:
         type: choice
         options: [final, preview]
@@ -54,8 +52,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 280        # up to 4 lists ("new") x 60 min
     permissions:
-      contents: read
-      actions: read             # /videos while waiting: earlier videos' files are artifacts
+      contents: write           # the Telegram control panel answers while the list waits (bot state: atw-state)
+      actions: write            # ... /videos (artifacts), /now, /stop (cancel), retries
     outputs:
       skip: ${{ steps.gate.outputs.go == 'false' && 'true' || steps.pick.outputs.skip }}
       name: ${{ steps.pick.outputs.name }}
@@ -65,8 +63,9 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           SCHED: ${{ github.event.schedule }}
+          SLOT_IN: ${{ inputs.slot }}
         run: |
-          if [ "$EVENT" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; echo "slot=Test run" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [ "$EVENT" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; echo "slot=${SLOT_IN:-Test run}" >> "$GITHUB_OUTPUT"; exit 0; fi
           utc_h=$(echo "$SCHED" | awk '{print $2}')
           lh=$(TZ=Europe/London date -d "$(date -u +%F) $(printf %02d "$utc_h"):00 UTC" +%H)
           echo "cron $SCHED = ${lh}:00 in London"
@@ -90,7 +89,8 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           IDEA: ${{ inputs.idea }}
           IDEA_NAME: ${{ inputs.name }}
-          WAIT: ${{ inputs.wait_minutes || '60' }}
+          WAIT: ${{ inputs.wait_minutes }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           SLOT: ${{ steps.gate.outputs.slot }}
           GH_TOKEN: ${{ github.token }}
         run: python3 bot/pick.py --out bot_out/idea.json --wait-minutes "$WAIT" --slot "$SLOT" --idea "$IDEA" --name "$IDEA_NAME"
@@ -305,4 +305,4 @@ jobs:
           RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
           R: ${{ format('pick={0} write={1} render={2} publish={3}', needs.pick.result, needs.write.result, needs.render.result, needs.publish.result) }}
         run: |
-          python3 bot/tg.py send "⚠️ Today's video failed ($R). Details: $RUN"
+          python3 bot/tg.py send "⚠️ Today's video failed ($R). Details: $RUN  ·  /status -> 🔁 retries only the failed part."

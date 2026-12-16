@@ -1,0 +1,29 @@
+# Tests the Telegram control panel on its development branch before it is deployed: the offline suite (every
+# command and button against fakes) and the live self-test (real Telegram / GitHub reads / a throwaway state
+# branch; starts, cancels and uploads nothing). Free: public repo, standard runner, no Claude, no ElevenLabs usage.
+name: atw-bot-selftest
+on:
+  push:
+    branches: [claude/atw-bot]
+    paths: ["bot/**", ".github/workflows/atw-bot-selftest.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write              # the throwaway atw-state-selftest branch (deleted at the end)
+  actions: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v5
+      - name: Offline tests
+        run: python3 bot/test_control.py
+      - name: Live self-test
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 bot/selftest_live.py

@@ -1,36 +1,49 @@
-"""Short Telegram listener for /videos (telegram-commands.yml, every 10 minutes).
+"""Telegram listener for the And Then What control panel (telegram-commands.yml, every 10 minutes).
 
-Reads the bot only while no daily-short run is starting or running (that run's pick waits for your 1-5 reply and
-Telegram allows one reader per bot), so it can never take a pick reply. Ignores everything except /videos.
+Answers every command and button (bot/control.py) whenever no idea list is waiting for your reply. Telegram allows
+one reader per bot, so it steps aside while a daily-short run's `pick` job is queued or running (that job answers
+the commands itself meanwhile), just before a scheduled start, and right after it starts a production itself.
+While a video is being written, rendered or uploaded it keeps answering, so /status and /stop work then too.
 """
 import argparse
 import json
 import os
-import subprocess
 import sys
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+import control  # noqa: E402
+import state as S  # noqa: E402
 import tg  # noqa: E402
-import videos  # noqa: E402
-
-REPO = os.environ.get("GITHUB_REPOSITORY", "davidhagan3211-stack/town-story-engine")
 
 
-def daily_running():
-    """One API call: is any of the newest daily-short runs not finished?"""
-    r = subprocess.run(["gh", "api", f"repos/{REPO}/actions/workflows/daily-short.yml/runs?per_page=5",
-                        "--jq", "[.workflow_runs[].status]"], capture_output=True, text=True)
-    if r.returncode:
+def pick_waiting(gh):
+    """Is a daily-short run's pick job (the one that reads Telegram) queued, running or about to start?"""
+    try:
+        for r in gh.runs("daily-short.yml", 5):
+            if r.get("status") == "completed":
+                continue
+            jobs = gh.jobs(r["id"])
+            pick = [j for j in jobs if j.get("name") == "pick"]
+            if pick and pick[0].get("status") != "completed":
+                return True
+            if not jobs:                    # just created: its pick starts in moments
+                made = datetime.fromisoformat(r.get("created_at", "1970-01-01T00:00:00Z").replace("Z", "+00:00"))
+                if (datetime.now(timezone.utc) - made).total_seconds() < 300:
+                    return True
+        return False
+    except Exception as e:  # noqa: BLE001
+        print(f"run check failed: {e}")
         return True                        # unknown: stay out of its way
-    return any(st != "completed" for st in json.loads(r.stdout or "[]"))
 
 
-def near_pick_time():
-    """The two minutes before each scheduled start (07/08/15/16:00 UTC): leave Telegram to the pick."""
-    t = time.gmtime()
-    return t.tm_hour in (6, 7, 14, 15) and t.tm_min >= 57
+def near_slot(st):
+    """The last three minutes before a scheduled start: leave Telegram to the pick that atw-slots.yml starts."""
+    now = control.uk_now()
+    return (now.minute >= 57 and f"{(now.hour + 1) % 24:02d}" in S.settings(st)["slots"]
+            and not st.get("paused"))
 
 
 def main():
@@ -39,18 +52,19 @@ def main():
     a = ap.parse_args()
     end = time.time() + a.minutes * 60
     chat = str(os.environ["TELEGRAM_CHAT_ID"])
+    panel = control.Panel()
     try:
-        tg._call("setMyCommands", commands=json.dumps([{"command": "videos", "description": "Your recent videos (MP4)"}]))
+        tg._call("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in control.COMMANDS]))
     except SystemExit as e:
         print(e)
     offset, checked = None, 0
     while time.time() < end - 30:
-        if near_pick_time() or (time.time() - checked > 60 and daily_running()):
-            print("the daily bot is (about to be) reading Telegram: stepping aside")
-            return
-        if time.time() - checked > 60:
+        if time.time() - checked > 30:
             checked = time.time()
-        params = {"timeout": 25, "allowed_updates": '["message"]'}
+            if pick_waiting(panel.gh) or near_slot(panel.st()):
+                print("an idea list is (about to be) reading Telegram: stepping aside")
+                break
+        params = {"timeout": 20, "allowed_updates": '["message","callback_query"]'}
         if offset:
             params["offset"] = offset
         try:
@@ -60,19 +74,24 @@ def main():
             return
         for u in ups:
             offset = u["update_id"] + 1
+            cb = u.get("callback_query")
+            if cb:
+                if str(((cb.get("message") or {}).get("chat") or {}).get("id")) == chat:
+                    panel.safe(panel.handle_button, cb)
+                continue
             m = u.get("message") or {}
             text = (m.get("text") or "").strip()
-            if str(m.get("chat", {}).get("id")) != chat or not text.lower().startswith("/video"):
-                continue
-            try:
-                r = videos.command(text)
-                if r:
-                    videos.save_record(r)
-            except Exception as e:  # noqa: BLE001
-                print(f"/videos failed: {type(e).__name__}: {e}")
-                tg.send("Sorry, /videos hit a problem; please try again in a few minutes.")
+            if str(m.get("chat", {}).get("id")) == chat and text:
+                if not panel.safe(panel.handle_text, text):
+                    tg.send("Send /menu for the control panel. (Idea numbers count only while an idea list waits.)")
+        if panel.dispatched:
+            print("started a production: its pick reads Telegram now")
+            break
     if offset:
-        tg._call("getUpdates", offset=offset, timeout=0)     # confirm what was read
+        try:
+            tg._call("getUpdates", offset=offset, timeout=0)     # confirm what was read
+        except SystemExit as e:
+            print(e)
 
 
 if __name__ == "__main__":

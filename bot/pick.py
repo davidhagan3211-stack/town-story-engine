@@ -144,13 +144,19 @@ def message(ideas, wait_min, slot):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
-    ap.add_argument("--wait-minutes", type=float, default=60)
+    ap.add_argument("--wait-minutes", default="", help="blank = your /settings (0 = choose the top idea)")
     ap.add_argument("--idea", default="", help="skip the list: use this premise")
     ap.add_argument("--name", default="", help="folder name for --idea")
     ap.add_argument("--slot", default="Today")
     a = ap.parse_args()
     gh_out = open(os.environ.get("GITHUB_OUTPUT", os.devnull), "a")
     rng = random.Random()
+    import control                                  # the Telegram control panel keeps working during the pick
+    import state as S
+    panel = control.Panel()
+    if str(a.wait_minutes).strip() == "":
+        a.wait_minutes = S.settings(S.load_safe())["pick_wait"]
+    a.wait_minutes = float(a.wait_minutes)
 
     if a.idea.strip():
         words = re.sub(r"(?i)^in this (town|world),?\s*", "", a.idea.strip()).split()
@@ -162,23 +168,25 @@ def main():
         choice = None
         for round_ in range(MAX_NEW + 1):
             ideas = clean(claude_ideas(make_combos(30, rng, used_lines()), used_lines()))
+            if a.wait_minutes <= 0:                       # /settings: idea choice automatic
+                tg.send(message(ideas, 0, a.slot).rsplit("\n", 2)[0] + "\n\n🤖 Automatic choice is on: making #1.")
+                choice, how = ideas[0], "automatic (your settings)"
+                break
             offset = tg.skip_old_updates()
-            tg.send(message(ideas, int(a.wait_minutes), a.slot))
+            tg.send(message(ideas, int(a.wait_minutes), a.slot),
+                    [[(str(n), f"pick:{n}") for n in range(1, len(ideas) + 1)],
+                     [("🔄 5 new ideas", "pick:new"), ("⏭ Skip this one", "pick:skip")]])
             deadline, reply = time.time() + a.wait_minutes * 60, None
-            for text, offset in tg.wait_for_reply(offset, deadline):
+            for text, offset in tg.wait_for_reply(offset, deadline, lambda cb: panel.safe(panel.handle_button, cb)):
                 t = text.lower().strip(" .!#")
                 if t in {"1", "2", "3", "4", "5"} and int(t) <= len(ideas):
                     reply = int(t); break
                 if t in {"skip", "new"}:
                     reply = t; break
-                if t.startswith("/video"):                # /videos works here too, then keep waiting
-                    try:
-                        import videos
-                        videos.command(text)
-                    except Exception as e:  # noqa: BLE001 - never disturb the pick
-                        print(f"/videos failed: {e}")
+                if text.startswith("/") or (panel.st().get("pending") or {}).get("what") == "custom":
+                    panel.safe(panel.handle_text, text)   # every command works here too, then keep waiting
                     continue
-                tg.send('Reply with a number 1-5, "new" or "skip".')
+                tg.send('Reply with a number 1-5, "new" or "skip" (or tap a button).')
             tg._call("getUpdates", offset=offset, timeout=0)       # mark the reply as read
             if reply == "skip":
                 tg.send("OK, no video this time. 👍")

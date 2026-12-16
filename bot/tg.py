@@ -35,11 +35,42 @@ def _call(method, **params):
 PREFIX = "🎬 AND THEN WHAT\n"
 
 
-def send(text):
+def keyboard(buttons):
+    """[[(label, callback_data), ...], ...] -> Telegram's inline keyboard JSON (data <= 64 bytes)."""
+    return json.dumps({"inline_keyboard": [[{"text": t, "callback_data": d[:64]} for t, d in row]
+                                           for row in buttons if row]})
+
+
+def send(text, buttons=None):
+    """Send a message (buttons = inline keyboard rows on the last part). Returns the last message's id."""
     chat = os.environ["TELEGRAM_CHAT_ID"]
     text = PREFIX + text
-    for i in range(0, len(text), 4000):           # Telegram's limit is 4096 characters
-        _call("sendMessage", chat_id=chat, text=text[i:i + 4000], disable_web_page_preview="true")
+    parts = [text[i:i + 4000] for i in range(0, len(text), 4000)] or [""]   # Telegram's limit is 4096 characters
+    mid = None
+    for n, part in enumerate(parts):
+        extra = {"reply_markup": keyboard(buttons)} if buttons and n == len(parts) - 1 else {}
+        res = _call("sendMessage", chat_id=chat, text=part, disable_web_page_preview="true", **extra)
+        mid = (res or {}).get("message_id") if isinstance(res, dict) else None
+    return mid
+
+
+def edit(message_id, text, buttons=None):
+    """Replace a bot message's text and buttons in place (settings panels). Falls back to a new message."""
+    try:
+        _call("editMessageText", chat_id=os.environ["TELEGRAM_CHAT_ID"], message_id=message_id,
+              text=(PREFIX + text)[:4000], disable_web_page_preview="true",
+              **({"reply_markup": keyboard(buttons)} if buttons else {}))
+        return message_id
+    except SystemExit:          # too old to edit, or nothing changed: just send it
+        return send(text, buttons)
+
+
+def answer(callback_id, text=""):
+    """Stop the button's spinner (and show a short toast)."""
+    try:
+        _call("answerCallbackQuery", callback_query_id=callback_id, text=text[:190])
+    except SystemExit as e:
+        print(e)
 
 
 def send_video(video, caption, width=None, height=None, duration=None, thumb=None):
@@ -94,13 +125,28 @@ def skip_old_updates():
     return last[-1]["update_id"] + 1 if last else 0
 
 
-def wait_for_reply(offset, deadline):
-    """Yield (text, offset) for each message from our chat until the deadline (epoch seconds)."""
+def wait_for_reply(offset, deadline, on_button=None):
+    """Yield (text, offset) for each message from our chat until the deadline (epoch seconds). A button press whose
+    data starts with "pick:" is yielded as its value (the idea list's 1-5 / new / skip buttons); any other button
+    press from our chat goes to on_button(callback_query) (the control panel keeps working during a pick)."""
     chat = str(os.environ["TELEGRAM_CHAT_ID"])
     while time.time() < deadline:
         wait = int(max(1, min(50, deadline - time.time())))
-        for u in _call("getUpdates", offset=offset, timeout=wait, allowed_updates='["message"]'):
+        for u in _call("getUpdates", offset=offset, timeout=wait, allowed_updates='["message","callback_query"]'):
             offset = u["update_id"] + 1
+            cb = u.get("callback_query")
+            if cb:
+                if str(((cb.get("message") or {}).get("chat") or {}).get("id")) != chat:
+                    continue
+                data = cb.get("data") or ""
+                if data.startswith("pick:"):
+                    answer(cb["id"])
+                    yield data[5:], offset
+                elif on_button:
+                    on_button(cb)
+                else:
+                    answer(cb["id"], "Busy with the idea list: try again in a minute.")
+                continue
             m = u.get("message") or {}
             if str(m.get("chat", {}).get("id")) == chat and m.get("text"):
                 yield m["text"].strip(), offset

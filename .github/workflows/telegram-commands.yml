@@ -1,7 +1,8 @@
-# Answers /videos on Telegram between the 08:00/16:00 picks (the daily bot only reads Telegram while it waits for
-# your pick). Every 10 minutes it reads the bot for up to ~9 minutes, and steps aside at once whenever a
-# daily-short run is starting or running, because Telegram lets only one program read a bot at a time.
-# Free: public repo, standard runner. Only /videos is acted on; other messages are ignored.
+# The And Then What control panel on Telegram (bot/control.py: /menu, /status, /settings, /now, /custom, /drafts,
+# /pause, /resume, /stop, /narrator, /analytics, /costs, /videos + buttons; owner 2026-12-16). Every 10 minutes it
+# reads the bot for up to ~9 minutes. It steps aside while an idea list waits for your pick (daily-short's pick job
+# answers the same commands meanwhile), because Telegram lets only one program read a bot at a time.
+# Settings persist on the atw-state branch (bot/state.py). Free: public repo, standard runner.
 name: telegram-commands
 on:
   schedule:
@@ -15,8 +16,8 @@ concurrency:
   group: telegram-commands
   cancel-in-progress: false
 permissions:
-  contents: write              # saves Telegram's file id in videos/<name>/published.json (instant re-sends)
-  actions: read                # reads the video artifacts and whether daily-short is running
+  contents: write              # Telegram file ids in videos/<name>/published.json + the bot state (atw-state)
+  actions: write               # video artifacts, run status, /now /custom /redo (start), /stop (cancel), retries
 jobs:
   listen:
     runs-on: ubuntu-24.04
@@ -25,6 +26,7 @@ jobs:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       GH_TOKEN: ${{ github.token }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}     # read-only: the credit balance for /costs
       PYTHONUNBUFFERED: "1"
     steps:
       - uses: actions/checkout@v5
@@ -35,7 +37,7 @@ jobs:
         run: |
           [[ "$N" =~ ^[0-9]+$ ]] || { echo "::error::send must be a number"; exit 1; }
           python3 bot/videos.py command "/videos $N"
-      - name: Read /videos for ~9 minutes
+      - name: Answer the control panel for ~9 minutes
         if: inputs.send == ''
         run: python3 bot/listen.py --minutes 9
       - name: Save new Telegram file ids

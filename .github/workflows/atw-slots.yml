@@ -1,0 +1,26 @@
+# Starts the scheduled videos (owner, 2026-12-16: videos per day + start times are set on Telegram, /settings).
+# Runs at every hour a video may start (08/12/16/20 UK, each with its winter/summer UTC twin); bot/slots.py starts
+# daily-short.yml only when that UK hour is one of your start times and the bot isn't paused or stopped. Defaults
+# 08:00 + 16:00 = the schedule daily-short.yml had before. Free: public repo, a few seconds per run.
+name: atw-slots
+on:
+  schedule:
+    - cron: "0 7,8,11,12,15,16,19,20 * * *"
+  workflow_dispatch:
+concurrency:
+  group: atw-slots
+  cancel-in-progress: false
+permissions:
+  contents: write              # the bot state (atw-state branch): which slots already started
+  actions: write               # starts daily-short.yml
+jobs:
+  slot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Start today's video if this is one of your start times
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCHED: ${{ github.event.schedule }}
+        run: python3 bot/slots.py --sched "$SCHED"
