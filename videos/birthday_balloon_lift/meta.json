@@ -1,0 +1,33 @@
+{
+  "title": "Birthday Lift",
+  "youtube_title": "In this town, forget a birthday and a balloon lifts you higher",
+  "youtube_description": "In this town, forget a birthday and a balloon lifts you higher.\n\n#roblox #robloxstory #shorts #inthistown #funny",
+  "youtube_tags": [
+    "roblox",
+    "roblox story",
+    "in this town",
+    "shorts",
+    "birthday",
+    "balloons",
+    "funny story"
+  ],
+  "tiktok_caption": "Forget a birthday and a balloon lifts you higher... and higher. Forty alarms couldn't save him. #roblox #robloxstory #inthistown #fyp #funny",
+  "review": {
+    "draft": 63,
+    "final": 64,
+    "verdict": "A stranger would probably watch the middle because the balloon chaos escalates and the cake dilemma has a clock, but the opening is a dense premise sentence over a tiny-people scene and the ending winds down (candles, then a late alarm joke), so swipe-aways come early and the replay doesn't flow."
+  },
+  "claude": {
+    "passes": [
+      "draft",
+      "critic",
+      "final",
+      "score"
+    ],
+    "turns": 54,
+    "minutes": 13.5,
+    "tokens": 5799119,
+    "output_tokens": 72592,
+    "cost_equiv_usd": 2.14
+  }
+}

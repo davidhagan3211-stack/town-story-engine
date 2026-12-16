@@ -1,0 +1,30 @@
+{
+ "scores": {
+  "hook": 6,
+  "problem": 6,
+  "escalation": 7,
+  "complication": 7,
+  "climax": 7,
+  "reward": 6,
+  "rewatch": 5,
+  "camera": 7,
+  "acting": 7,
+  "comedy_pace": 6
+ },
+ "total": 64,
+ "verdict": "A stranger would probably watch the middle because the balloon chaos escalates and the cake dilemma has a clock, but the opening is a dense premise sentence over a tiny-people scene and the ending winds down (candles, then a late alarm joke), so swipe-aways come early and the replay doesn't flow.",
+ "fixes": [
+  "beat 0: Frame 0 is the scream pose on Sam, but the hook line is a 14-word premise plus 'Sam forgot Lily's.' Cut it to 'In this town, forget a birthday and a balloon lifts you.' (drop 'higher'). Open on Sam already 9 units up with his shoes dangling over the party, in an xclose LOW shot, so the balloon bunch, Sam's legs and the HAPPY BIRTHDAY sign fill the frame. Put a 'rise' + 'boing' sfx at 0 and the first word at 0.",
+  "beat 0: Say 'Sam forgot Lily's.' as its own punchy line over a close on Lily's teary face. Right now the problem (what he stands to lose) is a throwaway 4-word clause at ~5 s. Show the empty cake table with no cake as the cause, so a muted viewer gets it.",
+  "beat 0: Cut the w3 wide shot of tiny people at the party. Replace it with a high shot looking down at Sam's shadow, with Lily's upturned face and the party guests filling the lower frame. Don't leave a wide while the premise is being narrated.",
+  "beat 1: 'No cake. No card. No candles.' is a list gag: three triggers, same picture (balloon bunch appears). Make each one clearly bigger: bunch2 at scale 1.8 on the card, bunch3 at 2.6 on the candles, and after the head punches through the ceiling show plaster and a chandelier swinging. The lamp ripping loose at w2 is the good one, so move the first 'Snap!' to the first second of the beat.",
+  "beat 2: 'A kid grabbed his shoe. Dad grabbed the kid. Mom screamed.' is the best chain, but the shots are mostly close and ground. Add a LOW wide from the grass looking up at the human chain (Sam, Theo, Dad) dangling over the park, with the Lily crowd running below. Give Mom a physical action (she leaps and grabs Dad's leg) instead of just screaming with hands on head.",
+  "beat 3: Jake's turn ('wanted Lily's party') is the real complication, but it comes through narration over a static close of Jake. Open on him already holding the cake with an evil grin and the scissors raised, and make the snip land on a close of the scissors on the balloon string with a big 'Snip!' sfx. Today the cut is a pose at w11.",
+  "beat 4: The clock ('Three seconds') is the suspense moment, but there is no visible countdown. Add a big sign or number 3-2-1 on screen, or a ticking sfx under Jake's shaking knees, and cut faster (shots under 1.2 s) right before the dive. Make the cake throw and the dive a single physical sequence with a whoosh and impact.",
+  "beat 5: 'Inches from the ground, its yellow balloon yanked it up. Untouched.' is the best twist but is narrated flat. Put the cake in an xclose LOW shot a hand's width from the ground, hold one beat of silence, then the yellow balloon snap with a ding. Cut 'Untouched.' or turn it into a visible reaction (Jake and Sam both freeze with open mouths), since the picture already says it.",
+  "beat 6: The ending winds down: 'Lily blew out her candles.' is a quiet, expected beat after the climax, and the line is a lot of words after the real punchline. Cut it and begin with the reveal: 'In this town, I never forget a birthday. I set forty alarms. Not tomorrow's.' Better yet, end on 'Forty alarms. Not tomorrow's.' with Sam lifting off the moment the last word lands. Currently the fly@w18 is right at the end, which is good, so keep it as the last frame.",
+  "beat 6 / loop: The last line repeats the opening ('In this town...') but the loop only works if the last picture matches frame 0. End on Sam rising with his arms up and the scream face over the driveway, then cut straight to the opening (he is already 9 units up). Add a bunch of balloons floating up in the final frame so the first watch ends on the same image the second watch begins on.",
+  "beat 6 / pace: Shorten the clause 'Not tomorrow's.' to a hard cut with a whoosh and no tail. Check that no caption or music lingers after the voice stops, so no viewer can leave early.",
+  "Lessons check: the premise is stated once (good) and the cake gag at the end is set up in beat 0 (good). The 'higher' in the first line is redundant, and the early close on a balloon at w8 re-explains the rule, so replace it with a reaction close on Lily or Sam."
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "scores": {
+  "hook": 6,
+  "problem": 6,
+  "escalation": 6,
+  "complication": 7,
+  "climax": 6,
+  "reward": 5,
+  "rewatch": 7,
+  "camera": 7,
+  "acting": 7,
+  "comedy_pace": 6
+ },
+ "total": 63,
+ "verdict": "A stranger would likely watch the first 10 s for the balloon gag, but the middle runs on narrated tallies, the climax resolves through an unexplained 'loose balloon' deus ex machina, and the closing alarm joke arrives after the emotional payoff, so many would swipe before the punchline and few would rewatch.",
+ "fixes": [
+  "beat 0: Open at frame 0 with Sam already dangling 10 m up, xclose low shot, both arms up, balloon string snapping taut, whoosh+rise sfx at 0. Put the rule in the first words ('In this town, forget a birthday and a balloon lifts you higher.') and cut 'Sam forgot Lily's.' to a single beat over Lily's teary face. The current close ground on Sam at ground level reads as ordinary; start him already airborne.",
+  "beat 0: Stakes arrive late. Show the cake and a candle-lit 'LILY'S BIRTHDAY' banner in the opening frame so the viewer sees what he forgot and why it matters. Add a clock: guests arriving, or candles melting, with a visible countdown in the background.",
+  "beat 1: 'No cake. Boing! No card. Boing! No candles. Boing!' is the same gag three times and is narrated while Sam hangs in one place. Make each balloon larger and different: a giant balloon bunch lifts the dining table, then the chandelier tears off, then Sam's head punches through the ceiling with plaster raining on dad. Vary the framing per boing (low up the table, xclose on the chandelier, high on the hole). Add a distinct sfx per hit (crunch, crack, plaster crash) instead of a repeated ui_pop+boing.",
+  "beat 2: 'Forty balloons dragged him across the park' is a told number. Show it: the sky fills with balloons, a kid is lifted by Sam's shoes, a dog leash dragged, a park bench uprooted. Put the chasing crowd in the foreground in a low shot, not a tiny wide high shot, and reduce the wide/top shots here so it does not feel empty. Give Dad a gag: he jumps and catches a shoe, then is lifted too.",
+  "beat 3: Plant the rival earlier. Jake appears from nowhere at 20 s. Show him in beat 0 or 2 glaring at the cake or smirking at Sam's trouble, so the cut strings read as a payoff, not a surprise. Also give Jake a motive in four words: 'Jake wanted Lily's party.' Replace the knife with scissors, which is the safer and funnier prop for the snip. Keep the snip in a true xclose with a hard sound cut.",
+  "beat 4: The choice 'Catch Sam, or keep the cake?' is a spoken question while both stand still. Make it physical: Jake holds the cake at one edge of the frame and Sam's shadow passes over him at the other, whip-pan between them, then he hurls the cake mid-sprint straight at the camera. Cut the line 'Jake gulped' (the face does that) and keep only the throw/dive.",
+  "beat 5: The cake is saved by a random 'loose balloon', a convenient fix with no setup, which deflates the climax. Set it up earlier: a single yellow balloon is attached to the cake or Jake's hand from beat 3, so Jake's own balloon is what catches it. Alternatively land the cake face-first on Sam's head for a real laugh instead of a clean save. Also add a visible near-miss (the cake tumbling a few cm above the ground in slow motion with a held-breath beat) for the one moment of genuine suspense.",
+  "beat 6: This is a wind-down. 'Lily blew out her candles. Sam cheered' is two lines of pure pleasantness after the climax; a viewer leaves here. Cut it to a single 1.5 s shot (Lily blowing, confetti) and merge into the final line, or cut it entirely and put the candle blow-out under the first words of beat 7.",
+  "beat 7: The alarm punchline is not set up and undercuts itself: 'I never forget a birthday. I set forty alarms.' is the opener repeated, and the on-screen result (Sam lifted again by the balloon) contradicts the joke. Plant the phone with a visible alarm countdown in beat 0 and again in beat 2. For the loop, end with Sam being lifted by a balloon at his own surprise: he forgot to set the alarm for TOMORROW, and the last frame shows a new balloon string around Sam's ankle at exactly the pose of frame 0, so the video replays seamlessly. Land the final word on the pop, with no frames after the lift.",
+  "global: Camera has too many wide high/top shots in the escalation (beats 0, 1, 2, 3 all contain one) that make characters tiny. Replace every second wide top with a low ground shot that fills the frame with the characters or props, and keep wides for exactly one 'how big did it get' reveal in beat 2.",
+  "global: 135 words at about 126 wpm is roughly 64 s. Trim the rule restatement in beat 7 and the told-not-shown lines ('Kids screamed.' 'The whole town chased him.') to hit ~125 words, leaving room for one extra visual beat in the middle where nothing is spoken."
+ ]
+}

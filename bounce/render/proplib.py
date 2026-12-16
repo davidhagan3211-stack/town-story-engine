@@ -617,12 +617,51 @@ def finish_ribbon(k):
         k.box((0.45, 0.22, 0.45), (x * 1.1, 0.02, 4.3), "#111827" if x % 2 else "#ffffff", rough=0.6, bevel=0.0)
 
 
+def balloon_bunch(k):
+    """Five party balloons on strings joined at a knot at z 0 (the hand end); they bob above."""
+    cols = ("#ef4444", "#3b82f6", "#facc15", "#22c55e", "#f472b6")
+    spots = ((0.0, 0.0, 5.6), (-0.9, 0.2, 5.0), (0.9, -0.1, 5.1), (-0.4, -0.3, 4.3), (0.5, 0.3, 4.4))
+    for c, (x, y, z) in zip(cols, spots):
+        k.sphere(0.55, (x, y, z), c, scale=(1, 1, 1.25), rough=0.25)
+        k.box((0.1, 0.1, 0.12), (x, y, z - 0.72), c, rough=0.4, bevel=0.0)
+        k.box((0.04, 0.04, z - 0.75), (x * 0.5, y * 0.5, (z - 0.75) / 2), "#f8fafc", rough=0.6, bevel=0.0)
+
+
+def balloon(k):
+    k.sphere(0.8, (0, 0, 4.2), "#ef4444", scale=(1, 1, 1.25), rough=0.25)
+    k.box((0.14, 0.14, 0.16), (0, 0, 3.1), "#ef4444", rough=0.4, bevel=0.0)
+    k.box((0.05, 0.05, 3.1), (0, 0, 1.55), "#f8fafc", rough=0.6, bevel=0.0)
+
+
+def cake(k):
+    k.cyl(1.7, 0.9, (0, 0, 0.45), "#fde68a", sides=28, bevel=0.04)
+    k.cyl(1.2, 0.8, (0, 0, 1.3), "#f9a8d4", sides=28, bevel=0.04)
+    k.cyl(1.25, 0.2, (0, 0, 1.75), "#f8fafc", sides=28, bevel=0.02)
+    for i in range(5):
+        a = 2 * math.pi * i / 5
+        k.box((0.14, 0.14, 0.7), (0.6 * math.cos(a), 0.6 * math.sin(a), 2.2), ("#3b82f6", "#ef4444")[i % 2], bevel=0.0)
+        k.sphere(0.13, (0.6 * math.cos(a), 0.6 * math.sin(a), 2.65), "#fff3a0", scale=(1, 1, 1.5), emit=4.0)
+
+
+def balloon_yellow(k):
+    k.sphere(0.8, (0, 0, 4.2), "#facc15", scale=(1, 1, 1.25), rough=0.25)
+    k.box((0.14, 0.14, 0.16), (0, 0, 3.1), "#facc15", rough=0.4, bevel=0.0)
+    k.box((0.05, 0.05, 3.1), (0, 0, 1.55), "#f8fafc", rough=0.6, bevel=0.0)
+
+
+def scissors(k):
+    k.box((0.1, 0.9, 0.03), (0.05, 0.5, 0.06), "#e5e7eb", rot=(0, 0, 8), rough=0.2, bevel=0.01)       # blades
+    k.box((0.1, 0.9, 0.03), (-0.05, 0.5, 0.06), "#cbd5e1", rot=(0, 0, -8), rough=0.2, bevel=0.01)
+    k.torus(0.16, 0.04, (0.16, -0.25, 0.06), "#ef4444", seg=14, ring=6)                                # red handles
+    k.torus(0.16, 0.04, (-0.16, -0.25, 0.06), "#ef4444", seg=14, ring=6)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker clippers pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon balloon_bunch balloon cake balloon_yellow scissors").split()}
 
 
 def build(name, parent=None):
