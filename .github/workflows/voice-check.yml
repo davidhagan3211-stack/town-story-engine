@@ -1,6 +1,6 @@
 # Narrator check (owner 2026-12-16): the new permanent narrator bCTo4vDa5KCnTm120jcQ, natural delivery (eleven_v3,
 # NO voice_settings, no speed/pitch change). Verifies the voice id with a real take, measures words/min and sends the
-# sample to the owner on Telegram (run 2). ~170 ElevenLabs credits (existing plan), $0.
+# sample to the owner on Telegram (run 3). ~170 ElevenLabs credits (existing plan), $0.
 name: voice-check
 on:
   push:
