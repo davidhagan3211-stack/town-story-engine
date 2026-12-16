@@ -1,0 +1,47 @@
+# Narrator check (owner 2026-12-16): the new permanent narrator bCTo4vDa5KCnTm120jcQ, natural delivery (eleven_v3,
+# NO voice_settings, no speed/pitch change). Verifies the voice id with a real take, measures words/min and sends the
+# sample to the owner on Telegram. ~170 ElevenLabs credits (existing plan), $0.
+name: voice-check
+on:
+  push:
+    branches: [claude/keen-knuth-amfuv4]
+    paths: [".github/workflows/voice-check.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      VOICE: bCTo4vDa5KCnTm120jcQ
+    steps:
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: One natural take + Telegram
+        run: |
+          set -euo pipefail
+          TEXT="In this town, whoever sneezes first each morning becomes mayor for the day. Gary had a cold. By nine, he had passed four laws. By noon, tissues were free for everyone. By three, pepper was illegal. Then the real mayor walked in, sniffing a flower. Gary held his breath. The whole room held theirs. The mayor sneezed. Gary was out of a job. Again."
+          python3 - "$TEXT" <<'PY'
+          import json, os, sys, urllib.request
+          body = json.dumps({"text": sys.argv[1], "model_id": "eleven_v3"}).encode()
+          req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{os.environ['VOICE']}?output_format=mp3_44100_128",
+                                       data=body, headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
+          try:
+              r = urllib.request.urlopen(req, timeout=120)
+          except urllib.error.HTTPError as e:
+              print("VOICE CHECK FAILED: HTTP", e.code, e.read()[:300].decode(errors="replace")); sys.exit(1)
+          open("sample.mp3", "wb").write(r.read())
+          print("voice id OK: ElevenLabs made the take")
+          PY
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 sample.mp3)
+          W=$(echo "$TEXT" | wc -w)
+          WPM=$(python3 -c "print(round($W/$D*60))")
+          echo "duration ${D}s, $W words, ${WPM} words/min"
+          curl -s -o /dev/null -w "telegram %{http_code}\n" "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendAudio" \
+            --form-string chat_id="$TELEGRAM_CHAT_ID" -F audio=@sample.mp3 \
+            --form-string caption="🎬 AND THEN WHAT — new narrator test (voice bCTo4vDa5KCnTm120jcQ, Eleven v3, natural: no speed or pitch change). ${WPM} words/min. Listen: is it energetic, clear and not rushed?"
+      - uses: actions/upload-artifact@v4
+        with: {name: voice-sample, path: sample.mp3, retention-days: 14}
