@@ -10,12 +10,13 @@
    "08",
    "16"
   ],
-  "pick_wait": 60,
+  "pick_wait": 30,
   "min_score": 0
  },
  "drafts": {},
  "slots_done": {},
  "log": [
-  "2026-12-16 21:07 settings time -> {\"auto_publish\": true, \"privacy\": \"public\", \"publish_at\": \"12:00\", \"slots\": [\"08\", \"16\"], \"pick_wait\": 60, \"min_score\": 0}"
+  "2026-12-16 21:07 settings time -> {\"auto_publish\": true, \"privacy\": \"public\", \"publish_at\": \"12:00\", \"slots\": [\"08\", \"16\"], \"pick_wait\": 60, \"min_score\": 0}",
+  "2026-12-16 21:07 settings wait -> {\"auto_publish\": true, \"privacy\": \"public\", \"publish_at\": \"12:00\", \"slots\": [\"08\", \"16\"], \"pick_wait\": 30, \"min_score\": 0}"
  ]
 }
