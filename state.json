@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "paused": false,
+ "stopped": false,
+ "settings": {
+  "auto_publish": true,
+  "privacy": "public",
+  "publish_at": "asap",
+  "slots": [
+   "08",
+   "16"
+  ],
+  "pick_wait": 60,
+  "min_score": 0
+ },
+ "drafts": {},
+ "slots_done": {},
+ "log": []
+}
