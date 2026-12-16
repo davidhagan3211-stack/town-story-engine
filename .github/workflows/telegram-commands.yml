@@ -1,6 +1,7 @@
 # The And Then What control panel on Telegram (bot/control.py: /menu, /status, /settings, /now, /custom, /drafts,
 # /pause, /resume, /stop, /narrator, /analytics, /costs, /videos + buttons; owner 2026-12-16). Every 10 minutes it
-# reads the bot for up to ~9 minutes. It steps aside while an idea list waits for your pick (daily-short's pick job
+# starts a listener if none is running; each listens ~50 min and queues the next (GitHub's schedule often runs
+# 30+ min late, so it is only the backup). It steps aside while an idea list waits for your pick (daily-short's pick job
 # answers the same commands meanwhile), because Telegram lets only one program read a bot at a time.
 # Settings persist on the atw-state branch (bot/state.py). Free: public repo, standard runner.
 name: telegram-commands
@@ -12,6 +13,9 @@ on:
       send:
         description: "Test: send video number N of the /videos list now (blank = just listen)"
         default: ""
+      chain:
+        description: "Started by the previous listener (internal)"
+        default: ""
 concurrency:
   group: telegram-commands
   cancel-in-progress: false
@@ -21,7 +25,7 @@ permissions:
 jobs:
   listen:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25          # a test send re-encodes a full video (two passes)
+    timeout-minutes: 60          # ~50 min of listening, then it queues the next one (no gaps)
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -37,9 +41,9 @@ jobs:
         run: |
           [[ "$N" =~ ^[0-9]+$ ]] || { echo "::error::send must be a number"; exit 1; }
           python3 bot/videos.py command "/videos $N"
-      - name: Answer the control panel for ~9 minutes
+      - name: Answer the control panel (~50 min, then queue the next listener)
         if: inputs.send == ''
-        run: python3 bot/listen.py --minutes 9
+        run: python3 bot/listen.py --minutes 50 --chain
       - name: Save new Telegram file ids
         if: always()
         run: |

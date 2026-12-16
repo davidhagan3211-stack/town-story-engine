@@ -448,6 +448,8 @@ class Panel:
             r = videos.command(t)
             if r:
                 videos.save_record(r)
+        elif c == "ideas":                    # the studio bot's word for it
+            self.now()
         elif c in ("start", "menu"):
             self.menu()
         elif c == "help":

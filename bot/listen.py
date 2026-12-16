@@ -49,6 +49,7 @@ def near_slot(st):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--minutes", type=float, default=9)
+    ap.add_argument("--chain", action="store_true", help="queue the next listener at the end (no gaps)")
     a = ap.parse_args()
     end = time.time() + a.minutes * 60
     chat = str(os.environ["TELEGRAM_CHAT_ID"])
@@ -57,12 +58,13 @@ def main():
         tg._call("setMyCommands", commands=json.dumps([{"command": c, "description": d} for c, d in control.COMMANDS]))
     except SystemExit as e:
         print(e)
-    offset, checked = None, 0
+    offset, checked, aside = None, 0, False
     while time.time() < end - 30:
         if time.time() - checked > 30:
             checked = time.time()
             if pick_waiting(panel.gh) or near_slot(panel.st()):
                 print("an idea list is (about to be) reading Telegram: stepping aside")
+                aside = True
                 break
         params = {"timeout": 20, "allowed_updates": '["message","callback_query"]'}
         if offset:
@@ -86,12 +88,21 @@ def main():
                     tg.send("Send /menu for the control panel. (Idea numbers count only while an idea list waits.)")
         if panel.dispatched:
             print("started a production: its pick reads Telegram now")
+            aside = True
             break
     if offset:
         try:
             tg._call("getUpdates", offset=offset, timeout=0)     # confirm what was read
         except SystemExit as e:
             print(e)
+    if a.chain and not aside:
+        # keep listening without a gap: GitHub's 10-minute schedule often runs 30+ minutes late. Queued behind
+        # this run (same concurrency group), so two listeners never read at once. After a pick, pick.py restarts it.
+        try:
+            panel.gh.dispatch("telegram-commands.yml", chain="true")
+            print("next listener queued")
+        except Exception as e:  # noqa: BLE001
+            print(f"couldn't queue the next listener (the schedule will): {e}")
 
 
 if __name__ == "__main__":

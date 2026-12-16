@@ -109,8 +109,58 @@ def claude_ideas(combos, used):
                 return ideas
         except (ValueError, KeyError, TypeError):
             pass
+        if "usage_limit_reached" in r.stdout or "hit your" in r.stdout and "limit" in r.stdout:
+            raise ClaudeLimit(r.stdout)
         print(f"Claude's answer couldn't be read (try {attempt + 1}): {r.stdout[-500:]} {r.stderr[-500:]}")
     raise SystemExit("Claude didn't return 5 ideas")
+
+
+class ClaudeLimit(Exception):
+    """The shared Claude plan's 5-hour limit (the answer says e.g. "resets 6:10pm (UTC)")."""
+
+
+def reset_wait(text, now=None):
+    """Seconds until the limit resets (from "resets 6:10pm (UTC)"), or None if unreadable."""
+    m = re.search(r"resets\s+(\d{1,2})(?::(\d{2}))?\s*(am|pm)\s*\(UTC\)", text, re.I)
+    if not m:
+        return None
+    h = int(m[1]) % 12 + (12 if m[3].lower() == "pm" else 0)
+    now = now or time.time()
+    t = time.gmtime(now)
+    target = now - (t.tm_hour * 3600 + t.tm_min * 60 + t.tm_sec) + h * 3600 + int(m[2] or 0) * 60
+    if target <= now:
+        target += 86400
+    return target - now + 120                       # two minutes' margin
+
+
+def serve(panel, seconds):
+    """Answer the control panel (this job owns Telegram) for `seconds`, instead of sleeping."""
+    if panel is None:
+        time.sleep(seconds)
+        return
+    offset = tg.skip_old_updates()
+    for text, offset in tg.wait_for_reply(offset, time.time() + seconds, lambda cb: panel.safe(panel.handle_button, cb)):
+        if not panel.safe(panel.handle_text, text):
+            tg.send("I'm waiting for the Claude limit to reset; /status shows when. Commands work meanwhile.")
+    tg._call("getUpdates", offset=offset, timeout=0)
+
+
+def ideas_when_ready(combos, used, budget_s=200 * 60, panel=None):
+    """claude_ideas, but a plan limit waits for the reset (and says so) instead of failing the slot."""
+    start = time.time()
+    while True:
+        try:
+            return claude_ideas(combos, used)
+        except ClaudeLimit as e:
+            wait = reset_wait(str(e))
+            left = budget_s - (time.time() - start)
+            if wait is None or wait > left:
+                tg.send("⏸ The Claude plan's 5-hour limit is reached and it won't reset in time, so no video "
+                        "this slot. The next slot runs as usual (/status).")
+                return None
+            tg.send(f"⏸ The Claude plan's 5-hour limit is reached (shared with your other projects). I'll make "
+                    f"the ideas when it resets, in about {round(wait / 60)} min.")
+            serve(panel, wait)
 
 
 def clean(ideas):
@@ -167,7 +217,11 @@ def main():
     else:
         choice = None
         for round_ in range(MAX_NEW + 1):
-            ideas = clean(claude_ideas(make_combos(30, rng, used_lines()), used_lines()))
+            raw = ideas_when_ready(make_combos(30, rng, used_lines()), used_lines(), panel=panel)
+            if raw is None:
+                print("skip=true", file=gh_out)
+                return
+            ideas = clean(raw)
             if a.wait_minutes <= 0:                       # /settings: idea choice automatic
                 tg.send(message(ideas, 0, a.slot).rsplit("\n", 2)[0] + "\n\n🤖 Automatic choice is on: making #1.")
                 choice, how = ideas[0], "automatic (your settings)"
@@ -212,5 +266,18 @@ def main():
     print(json.dumps(choice, indent=2))
 
 
+def handover():
+    """The pick has finished reading Telegram: start the listener again straight away (the control panel)."""
+    try:
+        import control
+        control.Gh().dispatch("telegram-commands.yml", chain="true")
+    except Exception as e:  # noqa: BLE001 - the schedule starts it anyway
+        print(f"listener restart failed: {e}")
+
+
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    finally:
+        if os.environ.get("GITHUB_ACTIONS"):
+            handover()

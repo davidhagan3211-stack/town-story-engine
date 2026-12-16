@@ -375,5 +375,35 @@ ok(res and res["name"] == "idea1" and res["picked"].startswith("automatic") and 
 res, t, g, p = run_pick(["/now", "skip"])
 ok(res is None and g.dispatched, "pick: skip = no video; /now during a pick queues another")
 
+# ---------------------------------------------------------------- Claude plan limit during the pick
+import calendar  # noqa: E402
+now = calendar.timegm((2025, 12, 16, 17, 0, 0))
+ok(abs(pick.reset_wait("You've hit your 5-hour limit · resets 6:10pm (UTC)", now) - (70 * 60 + 120)) < 1,
+   "limit text 'resets 6:10pm (UTC)' -> wait 70 min (+2)")
+ok(pick.reset_wait("no time here", now) is None, "unreadable reset -> None")
+p, t, g = fresh()
+pick.tg = t
+calls = {"n": 0}
+
+
+def flaky(combos, used):
+    calls["n"] += 1
+    if calls["n"] == 1:
+        raise pick.ClaudeLimit("You've hit your 5-hour limit · resets 6:10pm (UTC)")
+    return ["ideas"]
+
+
+pick.claude_ideas, slept = flaky, []
+pick.reset_wait = lambda text, now=None: 600
+pick.serve = lambda panel, sec: slept.append(sec)
+ok(pick.ideas_when_ready([], []) == ["ideas"] and slept == [600] and "resets" in t.last(),
+   "Claude limit: tells you, waits (answering commands), then makes the ideas")
+pick.reset_wait = lambda text, now=None: 999999
+calls["n"] = 0
+ok(pick.ideas_when_ready([], []) is None and "won't reset in time" in t.last(), "limit too long -> skip, told")
+p, t, g = fresh()
+p.handle_text("/ideas")
+ok(g.dispatched and g.dispatched[0][0] == "daily-short.yml", "/ideas = make one now")
+
 print(f"\n{'ALL OK' if not FAILS else str(len(FAILS)) + ' FAILED'}")
 sys.exit(1 if FAILS else 0)
