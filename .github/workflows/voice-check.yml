@@ -4,7 +4,7 @@
 name: voice-check
 on:
   push:
-    branches: [claude/keen-knuth-amfuv4]
+    branches: [claude/atw-narrator]
     paths: [".github/workflows/voice-check.yml"]
   workflow_dispatch:
 permissions:
