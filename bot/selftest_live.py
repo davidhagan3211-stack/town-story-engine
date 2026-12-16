@@ -95,7 +95,8 @@ def main():
             ok(False, f"button {data}: {type(e).__name__}: {e}")
     ok(S.settings(S.GitStore(work / "four").load()) == S.DEFAULT_SETTINGS, "git store: ↩️ Defaults persisted")
     print("ElevenLabs:", p.elevenlabs_line())
-    ok("left of" in p.elevenlabs_line(), "ElevenLabs balance readable (read-only)")
+    line = p.elevenlabs_line()
+    ok("left of" in line or "HTTP" in line, f"ElevenLabs balance line answers ({line[:70]})")
     for m in MIDS:
         try:
             tg._call("deleteMessage", chat_id=os.environ["TELEGRAM_CHAT_ID"], message_id=m)

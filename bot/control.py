@@ -20,6 +20,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -355,6 +356,9 @@ class Panel:
             reset = sub.get("next_character_count_reset_unix")
             when = f", resets {datetime.fromtimestamp(reset, timezone.utc):%d %b}" if reset else ""
             return f"ElevenLabs credits: {lim - used:,} left of {lim:,} this month{when} (shared account)."
+        except urllib.error.HTTPError as e:
+            return (f"ElevenLabs credits: this API key may not read the balance (HTTP {e.code}); the per-video "
+                    f"character counts above are exact.")
         except Exception as e:  # noqa: BLE001
             return f"ElevenLabs credits: couldn't read ({type(e).__name__})."
 
