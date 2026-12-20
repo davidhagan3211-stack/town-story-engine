@@ -21,7 +21,15 @@ def uk_hour(sched, now=None):
     from zoneinfo import ZoneInfo
     now = now or datetime.now(timezone.utc)
     if sched:
-        now = now.replace(hour=int(sched.split()[1]), minute=0, second=0, microsecond=0)
+        # one cron can list several hours ("0 7,8,11,12 * * *"; atw-slots.yml does): GitHub starts scheduled runs
+        # late (25-45 min seen), so take the latest listed hour at or before now, not the clock's hour
+        hours = sorted(int(h) for h in sched.split()[1].split(","))
+        past = [h for h in hours if h <= now.hour] if len(hours) > 1 else hours
+        if past:
+            now = now.replace(hour=past[-1], minute=0, second=0, microsecond=0)
+        else:                                          # just after midnight UTC: yesterday's last listed hour
+            from datetime import timedelta
+            now = (now - timedelta(days=1)).replace(hour=hours[-1], minute=0, second=0, microsecond=0)
     uk = now.astimezone(ZoneInfo("Europe/London"))
     return uk.strftime("%Y-%m-%d"), uk.strftime("%H")
 

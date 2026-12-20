@@ -251,6 +251,13 @@ ok(slots.uk_hour("0 8 * * *", w) == ("2026-12-16", "08") and slots.uk_hour("0 7 
 su = datetime(2027, 7, 1, 9, tzinfo=timezone.utc)
 ok(slots.uk_hour("0 7 * * *", su)[1] == "08" and slots.uk_hour("0 15 * * *", su)[1] == "16",
    "summer: the 07/15 UTC crons are 08/16 UK")
+M = "0 7,8,11,12,15,16,19,20 * * *"          # atw-slots.yml's real cron: one line, many hours (crashed 12-17..12-20)
+ok(slots.uk_hour(M, datetime(2026, 12, 20, 15, 29, tzinfo=timezone.utc)) == ("2026-12-20", "15")
+   and slots.uk_hour(M, datetime(2026, 12, 20, 16, 38, tzinfo=timezone.utc)) == ("2026-12-20", "16"),
+   "multi-hour cron, late start: the latest listed hour, not a crash")
+ok(slots.uk_hour(M, datetime(2027, 7, 1, 7, 44, tzinfo=timezone.utc))[1] == "08"
+   and slots.uk_hour(M, datetime(2026, 12, 20, 2, 0, tzinfo=timezone.utc)) == ("2026-12-19", "20"),
+   "multi-hour cron: summer 07 UTC = 08 UK; after midnight = yesterday's last hour")
 
 # ---------------------------------------------------------------- publish.py: visibility, upload time, hold
 import publish  # noqa: E402
