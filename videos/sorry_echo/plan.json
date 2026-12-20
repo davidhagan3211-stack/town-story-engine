@@ -1,0 +1,2316 @@
+{
+ "standard": 2,
+ "cast": {
+  "red": "red",
+  "clone1": "red",
+  "clone2": "red",
+  "clone3": "red",
+  "clone4": "red",
+  "nora": "nora",
+  "jax": "jax",
+  "lady": "lunchlady",
+  "ben": "ben",
+  "zoe": "zoe",
+  "kai": "kai",
+  "principal": "principal",
+  "teacher": "teacher",
+  "c1": "red",
+  "c2": "red",
+  "c3": "red",
+  "c4": "red",
+  "c5": "red",
+  "c6": "red"
+ },
+ "cover": {
+  "text": "SAY SORRY, GET CLONED 😱",
+  "chars": [
+   {
+    "who": "red",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "jax",
+    "face": "smug",
+    "pose": "arms_crossed"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, every time you say sorry, a clone of you says it louder.",
+   "set": "cafeteria",
+   "place": {
+    "clone1": [
+     0,
+     3.5,
+     0
+    ],
+    "red": [
+     -5.5,
+     3.5,
+     0
+    ],
+    "nora": [
+     8,
+     3.5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "clone1",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "clone1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "jump",
+     "at": 0.05,
+     "dx": -3,
+     "dy": 0,
+     "height": 2
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w2"
+    },
+    {
+     "who": "clone1",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w8"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "clone1",
+     "n": 21,
+     "cols": 7,
+     "gap": 4.0,
+     "back": 2.8,
+     "row": 3.0,
+     "appear": 0,
+     "appear_step": 0.015,
+     "avatars": [
+      "red"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.9
+    ],
+    [
+     "thud",
+     0,
+     0.9
+    ],
+    [
+     "whoosh",
+     "w1",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w5",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "clone1",
+     "size": "xclose",
+     "height": "ground",
+     "az": 5,
+     "kick": 0.3
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "close",
+     "height": "ground",
+     "az": 15,
+     "punch": "w4"
+    },
+    {
+     "at": "w6",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w9",
+     "on": "clone1",
+     "size": "medium",
+     "height": "ground",
+     "az": -25,
+     "kick": "w10"
+    },
+    {
+     "at": "w12",
+     "on": "clone1",
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "I bumped Nora's tray. \"Sorry!\" Pop. \"SORRY!\" A second me, screaming.",
+   "set": "cafeteria",
+   "place": {
+    "red": [
+     -1,
+     2.5,
+     -30
+    ],
+    "nora": [
+     3.5,
+     2.5,
+     25
+    ],
+    "lady": [
+     10,
+     -1.5,
+     -20
+    ],
+    "clone1": [
+     -5,
+     1.5,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w1"
+    },
+    {
+     "who": "red",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      0.2,
+      2.5
+     ]
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "terror",
+     "at": "w3"
+    },
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w4"
+    },
+    {
+     "who": "clone1",
+     "do": "drop",
+     "at": "w5",
+     "height": 12
+    },
+    {
+     "who": "clone1",
+     "do": "face",
+     "face": "scream",
+     "at": "w5"
+    },
+    {
+     "who": "clone1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "red",
+     "do": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "furious",
+     "at": "w4"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w4"
+    }
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      3.5,
+      2.5,
+      3.5
+     ],
+     "path": [
+      [
+       0,
+       3.5,
+       2.5,
+       0,
+       3.5
+      ],
+      [
+       "w3",
+       3.5,
+       2.5,
+       0,
+       3.5
+      ],
+      [
+       "w4",
+       9.5,
+       -1.0,
+       200,
+       2.0,
+       40
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w3",
+     0.7
+    ],
+    [
+     "thud",
+     "w5",
+     1.0
+    ],
+    [
+     "boing",
+     "w5",
+     0.6
+    ]
+   ],
+   "not_shown": {
+    "pop": "Pop is the sound of a clone appearing in a sparkle"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "medium",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w3",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 15,
+     "punch": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "clone1",
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "kick": "w5"
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": 10,
+     "punch": "w8"
+    }
+   ]
+  },
+  {
+   "text": "I panicked. \"Sorry, sorry, sorry!\" Pop, pop, pop.",
+   "set": "cafeteria",
+   "place": {
+    "red": [
+     0,
+     3.0,
+     0
+    ],
+    "clone1": [
+     -5,
+     1.5,
+     20
+    ],
+    "clone2": [
+     5,
+     1.5,
+     -20
+    ],
+    "clone3": [
+     -10.5,
+     0,
+     25
+    ],
+    "clone4": [
+     10.5,
+     0,
+     -25
+    ],
+    "nora": [
+     2.5,
+     -1.5,
+     -10
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w1"
+    },
+    {
+     "who": "clone1",
+     "do": "face",
+     "face": "scream",
+     "at": "w1"
+    },
+    {
+     "who": "clone2",
+     "do": "drop",
+     "at": "w5",
+     "height": 14
+    },
+    {
+     "who": "clone3",
+     "do": "drop",
+     "at": "w6",
+     "height": 24
+    },
+    {
+     "who": "clone4",
+     "do": "drop",
+     "at": "w7",
+     "height": 40
+    },
+    {
+     "who": "clone2",
+     "do": "face",
+     "face": "scream",
+     "at": "w5"
+    },
+    {
+     "who": "clone3",
+     "do": "face",
+     "face": "scream",
+     "at": "w6"
+    },
+    {
+     "who": "clone4",
+     "do": "face",
+     "face": "scream",
+     "at": "w7"
+    },
+    {
+     "who": "clone2",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w5"
+    },
+    {
+     "who": "clone3",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6"
+    },
+    {
+     "who": "clone4",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w7"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "fall",
+     "at": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w5",
+     0.7
+    ],
+    [
+     "thud",
+     "w6",
+     1.0
+    ],
+    [
+     "thud",
+     "w7",
+     1.4
+    ],
+    [
+     "boing",
+     "w5",
+     0.5
+    ]
+   ],
+   "not_shown": {
+    "pop": "Pop is the sound of a clone appearing in a sparkle"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "punch": "w2"
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "kick": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "clone2",
+     "size": "medium",
+     "height": "chest",
+     "az": -20,
+     "punch": "w5"
+    },
+    {
+     "at": "w6",
+     "on": "clone3",
+     "size": "close",
+     "height": "ground",
+     "az": 20,
+     "kick": "w6"
+    },
+    {
+     "at": "w7",
+     "on": "clone4",
+     "size": "wide",
+     "height": "high",
+     "az": -20,
+     "punch": "w7"
+    }
+   ]
+  },
+  {
+   "text": "Soon the cafeteria was packed with shouting copies of me.",
+   "set": "cafeteria",
+   "place": {
+    "red": [
+     0,
+     3.5,
+     0
+    ],
+    "nora": [
+     -6,
+     2.5,
+     30
+    ],
+    "lady": [
+     10,
+     5.5,
+     -20
+    ],
+    "clone1": [
+     5.5,
+     3.2,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "nora",
+     "do": "pose",
+     "pose": "cover",
+     "at": 0
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "face": "furious",
+     "at": "w2"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3"
+    },
+    {
+     "who": "lady",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "clone1",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    },
+    {
+     "who": "clone1",
+     "do": "jump",
+     "at": "w3",
+     "dx": 0,
+     "dy": 0,
+     "height": 4
+    },
+    {
+     "who": "clone1",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w6"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "red",
+     "n": 21,
+     "cols": 7,
+     "gap": 4.0,
+     "back": 2.8,
+     "row": 3.0,
+     "appear": "w1",
+     "appear_step": 0.03,
+     "avatars": [
+      "red"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w1",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w3",
+     0.5
+    ],
+    [
+     "thud",
+     "w4",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "red",
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "lady",
+     "size": "medium",
+     "height": "ground",
+     "az": -15,
+     "punch": "w4"
+    },
+    {
+     "at": "w6",
+     "on": "clone1",
+     "size": "medium",
+     "height": "chest",
+     "az": 35
+    },
+    {
+     "at": "w8",
+     "on": "red",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "Then Jax grinned, and screamed louder.",
+   "set": "cafeteria",
+   "place": {
+    "red": [
+     -6.5,
+     2.5,
+     15
+    ],
+    "jax": [
+     6.5,
+     2.5,
+     -35
+    ],
+    "clone1": [
+     -11.5,
+     1.0,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "smug",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "arms_crossed",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w3"
+    },
+    {
+     "who": "clone1",
+     "do": "face",
+     "face": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "clone1",
+     "do": "turn",
+     "at": "w4",
+     "yaw": -60
+    }
+   ],
+   "followers": [
+    {
+     "leader": "red",
+     "n": 6,
+     "cols": 3,
+     "gap": 4.0,
+     "back": 3.2,
+     "row": 3.0,
+     "avatars": [
+      "red"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.6
+    ],
+    [
+     "whoosh",
+     "w3",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "ground",
+     "az": -10,
+     "kick": 0.3
+    },
+    {
+     "at": "w3",
+     "on": "jax",
+     "size": "xclose",
+     "height": "chest",
+     "az": 20,
+     "punch": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "red",
+     "size": "medium",
+     "height": "high",
+     "az": -20
+    }
+   ]
+  },
+  {
+   "text": "\"Follow me! We are taking over the school!\"",
+   "set": "cafeteria",
+   "place": {
+    "jax": [
+     1,
+     2.5,
+     0
+    ],
+    "red": [
+     -9,
+     2.5,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "both_arms_up",
+     "at": "w1"
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": "w2"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      -12,
+      2.5
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "shock",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w2"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "jax",
+     "n": 15,
+     "cols": 5,
+     "gap": 4.0,
+     "back": 3.0,
+     "row": 3.0,
+     "avatars": [
+      "red"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.4
+    ],
+    [
+     "rise",
+     "w4",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "ground",
+     "az": 15,
+     "kick": 0.3
+    },
+    {
+     "at": "w3",
+     "on": "jax",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "punch": "w6"
+    }
+   ]
+  },
+  {
+   "text": "Two hundred me's stampeded down the hall,",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -16,
+     1.8,
+     -90
+    ],
+    "ben": [
+     2,
+     -5,
+     20
+    ],
+    "zoe": [
+     8,
+     -5,
+     20
+    ],
+    "kai": [
+     -4,
+     -5,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      16,
+      1.8
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "face": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "scream",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "pose": "cover",
+     "at": "w3"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "face": "terror",
+     "at": "w4"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w4"
+    }
+   ],
+   "followers": [
+    {
+     "leader": "jax",
+     "n": 36,
+     "cols": 2,
+     "gap": 4.4,
+     "back": 3.2,
+     "row": 4.0,
+     "gait": "run",
+     "avatars": [
+      "red"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "thud",
+     "w3",
+     0.6
+    ],
+    [
+     "thud",
+     "w5",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "wide",
+     "height": "ground",
+     "az": 35,
+     "follow": true,
+     "kick": 0.4
+    },
+    {
+     "at": "w3",
+     "on": "jax",
+     "size": "wide",
+     "height": "high",
+     "az": 35,
+     "follow": true
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "medium",
+     "height": "ground",
+     "az": 35,
+     "follow": true,
+     "kick": "w5"
+    }
+   ]
+  },
+  {
+   "text": "flattening lockers.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     -6,
+     1.8,
+     -90
+    ],
+    "ben": [
+     2,
+     -5,
+     20
+    ],
+    "zoe": [
+     8,
+     -5,
+     20
+    ],
+    "kai": [
+     -4,
+     -5,
+     -20
+    ],
+    "principal": [
+     12,
+     -5,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "run",
+     "at": 0,
+     "to": [
+      16,
+      1.8
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "evil",
+     "at": 0
+    },
+    {
+     "who": "ben",
+     "do": "fall_back",
+     "at": "w0+0.4"
+    },
+    {
+     "who": "kai",
+     "do": "fall_back",
+     "at": "w0+0.7"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "fall_back",
+     "at": "w0+0.9"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "face": "scream",
+     "at": 0
+    }
+   ],
+   "followers": [
+    {
+     "leader": "jax",
+     "n": 36,
+     "cols": 2,
+     "gap": 4.4,
+     "back": 3.2,
+     "row": 4.0,
+     "gait": "run",
+     "avatars": [
+      "red"
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "thud",
+     "w0+0.4",
+     1.0
+    ],
+    [
+     "thud",
+     "w0+0.7",
+     1.0
+    ],
+    [
+     "thud",
+     "w0+0.9",
+     1.2
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "ben",
+     "size": "close",
+     "height": "ground",
+     "az": -20,
+     "kick": 0.3
+    },
+    {
+     "at": "w1",
+     "on": "principal",
+     "size": "medium",
+     "height": "high",
+     "az": -35,
+     "punch": "w1"
+    }
+   ]
+  },
+  {
+   "text": "But the clones meant every sorry.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     1.5,
+     0
+    ],
+    "red": [
+     -8,
+     3.8,
+     -30
+    ],
+    "c1": [
+     -4.2,
+     1.8,
+     40
+    ],
+    "c2": [
+     4.2,
+     1.8,
+     -40
+    ],
+    "c3": [
+     -8,
+     -3,
+     0
+    ],
+    "c4": [
+     8,
+     -3,
+     0
+    ],
+    "c5": [
+     -12,
+     0.5,
+     0
+    ],
+    "c6": [
+     12,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "cover",
+     "at": 0
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "teary",
+     "at": "w0"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "teary",
+     "at": "w1"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "teary",
+     "at": "w2"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "teary",
+     "at": "w0"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "teary",
+     "at": "w1"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "teary",
+     "at": "w2"
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2"
+    },
+    {
+     "who": "c5",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": "w2"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w2"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w1",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "c5",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": "w3"
+    }
+   ]
+  },
+  {
+   "text": "\"Sorry you're lonely!\" \"Sorry you cheated!\"",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     1.5,
+     0
+    ],
+    "red": [
+     -8,
+     3.8,
+     -30
+    ],
+    "c1": [
+     -4.2,
+     1.8,
+     40
+    ],
+    "c2": [
+     4.2,
+     1.8,
+     -40
+    ],
+    "c3": [
+     -8,
+     -3,
+     0
+    ],
+    "c4": [
+     8,
+     -3,
+     0
+    ],
+    "c5": [
+     -12,
+     0.5,
+     0
+    ],
+    "c6": [
+     12,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "worried",
+     "at": 0
+    },
+    {
+     "who": "c1",
+     "do": "hug",
+     "at": 0.3,
+     "to": "jax"
+    },
+    {
+     "who": "c2",
+     "do": "hug",
+     "at": "w3+0.2",
+     "to": "jax"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "happy",
+     "at": "w2"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w0",
+     0.3
+    ],
+    [
+     "ding",
+     "w3",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "c1",
+      "jax"
+     ],
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true,
+     "punch": 0.3
+    },
+    {
+     "at": "w3",
+     "on": [
+      "c2",
+      "jax"
+     ],
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Jax burst into tears. \"I cheated on every test!\"",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     1.5,
+     0
+    ],
+    "red": [
+     -8,
+     3.8,
+     -30
+    ],
+    "c1": [
+     -4.2,
+     1.8,
+     40
+    ],
+    "c2": [
+     4.2,
+     1.8,
+     -40
+    ],
+    "c3": [
+     -8,
+     -3,
+     0
+    ],
+    "c4": [
+     8,
+     -3,
+     0
+    ],
+    "c5": [
+     -12,
+     0.5,
+     0
+    ],
+    "c6": [
+     12,
+     0.5,
+     0
+    ],
+    "principal": [
+     -1,
+     -4.5,
+     0
+    ],
+    "teacher": [
+     4,
+     -4.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "scream",
+     "at": "w4"
+    },
+    {
+     "who": "jax",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0,
+      10
+     ]
+    },
+    {
+     "who": "principal",
+     "do": "hold",
+     "at": "w4",
+     "item": "homework"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "teacher",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "teacher",
+     "do": "fall",
+     "at": "w7"
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "shock",
+     "at": "w5"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w4",
+     0.5
+    ],
+    [
+     "thud",
+     "w7",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "xclose",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w4",
+     "on": "principal",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "world_az": true,
+     "kick": "w4"
+    },
+    {
+     "at": "w6",
+     "on": "jax",
+     "size": "wide",
+     "height": "top",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "The whole school heard.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     1.5,
+     0
+    ],
+    "principal": [
+     5,
+     3.5,
+     -10
+    ],
+    "c3": [
+     -8,
+     -3,
+     0
+    ],
+    "c4": [
+     8,
+     -3,
+     0
+    ],
+    "red": [
+     -8,
+     3.8,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "face": "furious",
+     "at": 0
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      0,
+      1.5
+     ]
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sob",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "pose",
+     "pose": "hands_on_face",
+     "at": 0
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "shock",
+     "at": 0
+    }
+   ],
+   "life": [
+    3,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.4
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "close",
+     "height": "ground",
+     "az": -10,
+     "kick": 0.3
+    },
+    {
+     "at": "w2",
+     "on": "jax",
+     "size": "wide",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Then the clones began to fade. Only forgiveness could stop them.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     1.5,
+     0
+    ],
+    "red": [
+     -16,
+     4.8,
+     -80
+    ],
+    "c1": [
+     -4.2,
+     1.8,
+     40
+    ],
+    "c2": [
+     4.2,
+     1.8,
+     -40
+    ],
+    "c3": [
+     -8,
+     -3,
+     0
+    ],
+    "c4": [
+     8,
+     -3,
+     0
+    ],
+    "c5": [
+     -12,
+     0.5,
+     0
+    ],
+    "c6": [
+     12,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "teary",
+     "at": 0
+    },
+    {
+     "who": "red",
+     "do": "run",
+     "at": 0.2,
+     "to": [
+      -9,
+      4.8
+     ]
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "c1",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "c2",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "c3",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "c4",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "c5",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "c6",
+     "do": "face",
+     "face": "terror",
+     "at": 0
+    },
+    {
+     "who": "c3",
+     "do": "pose",
+     "pose": "cover",
+     "at": 1
+    },
+    {
+     "who": "c6",
+     "do": "pose",
+     "pose": "cover",
+     "at": 1
+    },
+    {
+     "who": "c4",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 1
+    },
+    {
+     "who": "c5",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": 1
+    },
+    {
+     "who": "c1",
+     "do": "vanish",
+     "at": "w2"
+    },
+    {
+     "who": "c2",
+     "do": "vanish",
+     "at": "w4"
+    },
+    {
+     "who": "c3",
+     "do": "vanish",
+     "at": "w7"
+    },
+    {
+     "who": "c4",
+     "do": "vanish",
+     "at": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w0",
+     0.7
+    ],
+    [
+     "ding",
+     "w2",
+     0.5
+    ],
+    [
+     "ding",
+     "w4",
+     0.5
+    ],
+    [
+     "ding",
+     "w7",
+     0.5
+    ],
+    [
+     "ding",
+     "w9",
+     0.5
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "c5",
+     "size": "close",
+     "height": "chest",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w2",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 30,
+     "follow": true,
+     "kick": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "c6",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w8",
+     "on": "jax",
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    }
+   ]
+  },
+  {
+   "text": "Jax sniffled. \"I forgive you.\" Poof. Every clone vanished.",
+   "set": "school_hall",
+   "place": {
+    "jax": [
+     0,
+     1.5,
+     0
+    ],
+    "red": [
+     -5,
+     3.8,
+     -30
+    ],
+    "c5": [
+     -12,
+     0.5,
+     0
+    ],
+    "c6": [
+     12,
+     0.5,
+     0
+    ],
+    "c3": [
+     -8,
+     -3,
+     0
+    ],
+    "c4": [
+     8,
+     -3,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "sad",
+     "at": 0
+    },
+    {
+     "who": "jax",
+     "do": "face",
+     "face": "happy",
+     "at": "w3"
+    },
+    {
+     "who": "jax",
+     "do": "wave",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "joy",
+     "at": "w3"
+    },
+    {
+     "who": "red",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "c3",
+     "do": "vanish",
+     "at": "w5+0.00"
+    },
+    {
+     "who": "c4",
+     "do": "vanish",
+     "at": "w5+0.10"
+    },
+    {
+     "who": "c5",
+     "do": "vanish",
+     "at": "w5+0.20"
+    },
+    {
+     "who": "c6",
+     "do": "vanish",
+     "at": "w5+0.30"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w5",
+     0.9
+    ],
+    [
+     "ding",
+     "w3",
+     0.5
+    ],
+    [
+     "ui_pop",
+     "w5+0.2",
+     0.7
+    ],
+    [
+     "boing",
+     "w5+0.4",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "jax",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w3",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "kick": "w5"
+    },
+    {
+     "at": "w5",
+     "on": "jax",
+     "size": "wide",
+     "height": "high",
+     "az": 30,
+     "world_az": true
+    },
+    {
+     "at": "w7",
+     "on": "red",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "In this town, one sorry is plenty. Trust me, I counted. Sorry.",
+   "set": "cafeteria",
+   "place": {
+    "red": [
+     0,
+     2.5,
+     0
+    ],
+    "nora": [
+     4,
+     2.5,
+     -35
+    ],
+    "lady": [
+     10,
+     -1.5,
+     -20
+    ],
+    "clone1": [
+     -4,
+     2.5,
+     20
+    ]
+   },
+   "do": [
+    {
+     "who": "nora",
+     "do": "hold",
+     "at": 0,
+     "item": "tray"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "smug",
+     "at": "w2"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "joy",
+     "at": "w4"
+    },
+    {
+     "who": "red",
+     "do": "face",
+     "face": "worried",
+     "at": "w9"
+    },
+    {
+     "who": "nora",
+     "do": "hop",
+     "at": "w9"
+    },
+    {
+     "who": "nora",
+     "do": "face",
+     "face": "shock",
+     "at": "w9"
+    },
+    {
+     "who": "clone1",
+     "do": "show",
+     "at": "w11"
+    },
+    {
+     "who": "clone1",
+     "do": "face",
+     "face": "scream",
+     "at": "w11"
+    },
+    {
+     "who": "clone1",
+     "do": "pose",
+     "pose": "hands_on_head",
+     "at": "w11"
+    }
+   ],
+   "life": [
+    1,
+    1
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w9",
+     0.5
+    ],
+    [
+     "sparkle",
+     "w11",
+     0.7
+    ],
+    [
+     "boing",
+     "w11",
+     0.7
+    ]
+   ],
+   "not_shown": {},
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "red",
+      "nora"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0,
+     "world_az": true
+    },
+    {
+     "at": "w4",
+     "on": "red",
+     "size": "medium",
+     "height": "ground",
+     "az": -20
+    },
+    {
+     "at": "w8",
+     "on": "nora",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "punch": "w9"
+    },
+    {
+     "at": "w11",
+     "on": "clone1",
+     "size": "close",
+     "height": "ground",
+     "az": 15,
+     "kick": "w11"
+    }
+   ]
+  }
+ ]
+}

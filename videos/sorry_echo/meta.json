@@ -1,0 +1,33 @@
+{
+  "title": "Sorry Echo",
+  "youtube_title": "In this town, every time you say sorry, a clone of you says it louder",
+  "youtube_description": "In this town, every time you say sorry, a clone of you says it louder.\n\n#roblox #robloxstory #shorts #clones #sorry",
+  "youtube_tags": [
+    "roblox",
+    "roblox story",
+    "in this town",
+    "clones",
+    "sorry",
+    "school story",
+    "shorts"
+  ],
+  "tiktok_caption": "Say sorry once and a louder clone of you appears 😳 Say it ten times... #roblox #robloxstory #inthistown #clones #shorts",
+  "review": {
+    "draft": 56,
+    "final": 60,
+    "verdict": "A stranger would probably watch the first 20 s for the clone flood, but the middle drifts into a talky confession and a soft 'everyone forgives' climax, so many would swipe before the end, and the 'Sorry.' loop only rewards those who stay."
+  },
+  "claude": {
+    "passes": [
+      "draft",
+      "critic",
+      "final",
+      "score"
+    ],
+    "turns": 33,
+    "minutes": 11.4,
+    "tokens": 3097298,
+    "output_tokens": 64359,
+    "cost_equiv_usd": 1.62
+  }
+}

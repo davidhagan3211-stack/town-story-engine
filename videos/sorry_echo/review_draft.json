@@ -1,0 +1,33 @@
+{
+ "scores": {
+  "hook": 5,
+  "problem": 6,
+  "escalation": 6,
+  "complication": 6,
+  "climax": 4,
+  "reward": 6,
+  "rewatch": 7,
+  "camera": 5,
+  "acting": 6,
+  "comedy_pace": 5
+ },
+ "total": 56,
+ "verdict": "A stranger would likely watch the first 10 seconds for the clone gag, but the middle drifts into narrated cheating-confession and the climax is a talking scene on a playground, so many would leave before the end and few would rewatch.",
+ "fixes": [
+  "beat 0: Frame 0 is a medium shot of tiny people in a cafeteria with one clone. Open on 20+ screaming Red clones already crammed into the cafeteria, shown in an xclose low ground shot of one clone's mouth wide open, with a crash sfx and a scream at frame 0. The line 'every time you say sorry, a clone says it louder' plays over this peak, and the clone count then resets to 1 so the story can climb again.",
+  "beat 0: Drop the wide high at w8 and the cutaway to the empty-looking cafeteria. Use xclose on Nora's tray flying and a low shot of the clone towering over Red instead. Never a wide shot of small people in the first 3 s.",
+  "beat 1: Make the first 'Sorry!' a physical collision. Nora's tray launches, the soup lands on the lunch lady, and the clone pops out right on top of Red, knocking the table over. The line is only a bump and a pop, which is too small after a hook this big.",
+  "beat 2: The 'sorry, sorry, sorry' pops need a visible escalation. Each clone should be bigger or louder than the last (clone2 larger, clone3 shaking the tables, clone4 lifting Red off the ground), with a camera punch-in on each pop. Currently they only appear and raise their arms, which is the same gag four times.",
+  "beat 3: This line only reports 'packed with copies', so it reads as narrated stillness. Show the cafeteria bursting: clones on tables, trays flying, the lunch lady buried under clones, a top shot of the room full. Add a physical action for every clone group, not just hands_on_head.",
+  "beat 4: The rule 'clones obey whoever is loudest' is a new rule stated mid-story, which breaks the 'say the premise once' directive. Either move it into the opening line or show it by having Jax scream and the whole crowd turn at once, then cut the narrated sentence. Also build the Jax grin as a close with a sound sting so the complication reads as a betrayal.",
+  "beat 5-6: The stampede is the best visual in the video, but 'Two hundred me's' shows only 6 followers in beat 6 and 15 in beat 5. Raise the follower count to at least 40 and fill the hall, with lockers actually flattening in sequence (a thud and a locker fall at each beat), a low ground shot of the crowd running at the camera, and Ben, Zoe and Kai fleeing into frame instead of just reacting.",
+  "beat 6: Spend the action here. The principal should chase the crowd and get swept up, or Jax should get carried off on the clones' shoulders. This is the climax that currently only exists as a talk, so the physical peak of the video needs to be the stampede.",
+  "beat 7-9: Three beats in a row sit on the same playground with the clones standing around in sad faces. This is narrated stillness, and the swap to a playground also breaks 'every line plays in the place it names' (the clones mean every sorry is said in the hall). Keep the scene in the school hall, have each clone physically do something (hugging Jax, giving him a tissue, patting his back) in close-ups, and make the two 'Sorry you're...' lines land as a quick-cut pair so the pace holds.",
+  "beat 9: 'I cheated on every test' is the best laugh in the script but is delivered on an xclose of a crying face with no reaction. Cut right away to the principal holding a stack of tests, the teacher fainting, and a crowd of clones gasping. Make the reveal an on-screen object (a giant pile of papers falling out of Jax's bag) so it is also funny muted.",
+  "beat 10: 'The whole school heard' is a pure reaction line with only faces changing. Add a loudspeaker or a hall full of kids turning in unison, and put the principal's furious point on a low shot that towers over Jax. It should be 1-1.5 s, not a full beat.",
+  "beat 11: 'Only forgiveness could stop them' is exposition read over faces. Show the clones glitching and shrinking in a countdown, with the hero physically sprinting to Jax and a clock or flicker sfx. Add urgency: the clones are vanishing one by one and Red is fading too, which gives the climax real stakes.",
+  "beat 12: The resolution is good and fast, but the 'Poof' vanish is staggered at only 0.05 s. Make each vanish a big pop with confetti and a different shape and sound, ending on one last clone that stays behind to say one more sorry so the viewer gets a final laugh.",
+  "beat 13: The ending is a wind-down. Red smug and Nora joyful plays a full beat after the payoff. Cut the final line to 'One sorry is plenty. Trust me, I counted.' and end on a gag: Red bumps into Nora again, whispers 'sorry' and one tiny clone pops out and squeaks. That sets up the opening clone, so the video loops back into frame 0 without a pause.",
+  "all: Plan has a hook shot of a single clone but the beat-0 followers spec is n=10, so the cafeteria isn't packed yet. Reveal the packed cafeteria first, then run the story, so the viewer's first image is the biggest. Also vary shot types: beats 7-12 are almost all medium/close chest at az=0, which breaks the 'never people standing in the middle of the frame' rule, so use low/high angles and off-centre compositions."
+ ]
+}

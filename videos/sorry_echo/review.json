@@ -1,0 +1,33 @@
+{
+ "scores": {
+  "hook": 6,
+  "problem": 6,
+  "escalation": 7,
+  "complication": 6,
+  "climax": 5,
+  "reward": 5,
+  "rewatch": 7,
+  "camera": 6,
+  "acting": 6,
+  "comedy_pace": 6
+ },
+ "total": 60,
+ "verdict": "A stranger would probably watch the first 20 s for the clone flood, but the middle drifts into a talky confession and a soft 'everyone forgives' climax, so many would swipe before the end, and the 'Sorry.' loop only rewards those who stay.",
+ "fixes": [
+  "beat 0: the line is a narrated rule over a static 21-clone crowd. Open with red already buried to the neck in screaming clones, xclose low on a clone's open mouth, a loud crash sfx at 0, and the first spoken word 'SORRY!' shouted before 'In this town...' so the first second shows the peak, not the setup.",
+  "beat 0: remove the wide-top at w12. The wide of tiny people is the weakest frame of the hook and lets the viewer leave. Replace it with a low shot of clones piling on Nora's tray as it crashes.",
+  "beat 1-2: the premise is shown twice (rule line, then a slow demo with one clone per sorry). Cut beat 1 down to one fast bump-sorry-pop and merge it into beat 2. Make each pop bigger: clone 2 knocks over a table, clone 3 breaks the lunch lady's tray stack, clone 4 pins Nora to the wall.",
+  "beat 2-3: beat 3 'Soon the cafeteria was packed' only restates the picture. Cut the line or turn it into an action: the clones lift the whole cafeteria table and carry Red out the door. Add a stake here (the principal is coming, or Red's mum is called) so the viewer has something to lose before 8 s.",
+  "beat 4-5: Jax 'grinned, and screamed louder' is an unexplained twist. Make it clear in one picture: Jax shouts 'SORRY!' at Red and gets a clone army of his own that obeys him. Show Jax's clones, not Red's, charging, so the betrayal is a physical, readable event rather than narration.",
+  "beat 6-7: 'Two hundred me's' shows 36 followers. Make the stampede match the line: fill the hall edge to edge, lockers folding like paper, a low shot from the floor as the wave hits. Add a locker door spinning at the camera as a laugh beat.",
+  "beat 8-11: the middle 12 s is talking and hugging with no physical action (the hug, the teary faces, the confession). Break it up: the clones chase Jax and corner him, he confesses while pinned under a pile of them, and the principal drags out a giant stack of cheated tests (a prop that pours out) so the reveal is a visual gag, not just a line.",
+  "beat 9: the line 'Sorry you cheated!' plays over hugs and sad faces, but the picture does not show a cheating. Show the cheating at the moment it is named: a flash of Jax's hand-copied answers taped inside his sleeve, falling out when the clone hugs him.",
+  "beat 12: the fade-out threat has no clock. Add a visible countdown: clones turning see-through one by one while Red races to find who needs to forgive. Cut 'Only forgiveness could stop them' to a shorter 'Forgive me or they fade!' so the stakes are the hero's and not a rule being explained.",
+  "beat 13: the climax is Jax saying 'I forgive you', a talking solution. Replace it with physical action: Red tackles Jax in a group hug, the whole crowd of clones piles into one clone-pile, and the 'poof' fires as a single blast that sends confetti and every locker back up. Land the vanish on the loudest sfx of the video.",
+  "beat 14: the last 3 lines ('In this town, one sorry is plenty. Trust me, I counted. Sorry.') are a three-line wind-down after the payoff, which lets viewers leave. Cut to one line: 'In this town, one sorry is plenty.' then Red whispers 'Sorry' and the clone pops back in the very last frame, so the ending is a twist and not a sign-off.",
+  "beat 14: the loop is only in the last line. Make the final picture match frame 0: the clone pops in screaming at the same xclose-ground angle as beat 0, so the replay is seamless.",
+  "camera overall: the plan has many 'wide high' and 'medium ground' shots with people standing in rows. Replace at least four of those with true close-ups on faces during reactions (Nora, Jax, the principal) and keep wides only for the stampede and the final fade, so the camera follows the emotion and not the crowd.",
+  "acting: Nora, the lunch lady, Ben, Zoe and Kai only react with a face swap and a cover pose. Give each one a physical bit: Nora tries to hide in the trash can, the lunch lady swings a ladle at clones, Ben gets carried off on the stampede, Kai skates in on a tray.",
+  "comedy: there is no real laugh until the lockers. Add one earlier at beat 2: the third clone drops from the ceiling onto the lunch lady's soup pot, and the fourth lands in Nora's lap with a splash. Add a second laugh at beat 10 when the cheating tests pour out of the principal's arms and bury the teacher."
+ ]
+}
