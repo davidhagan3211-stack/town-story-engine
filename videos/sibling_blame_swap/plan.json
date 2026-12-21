@@ -1,0 +1,1780 @@
+{
+ "standard": 2,
+ "cast": {
+  "max": "red",
+  "lily": "lily",
+  "dad": "dad",
+  "mom": "mom",
+  "maxL": "lily",
+  "lilyM": "red",
+  "maxD": "dad",
+  "dadL": "lily",
+  "lilyMom": "mom",
+  "momM": "red",
+  "dogM": "red"
+ },
+ "beats": [
+  {
+   "text": "In this town, blame your sibling and you swap bodies.",
+   "set": "dining_room",
+   "place": {
+    "maxL": [
+     -8,
+     1.5,
+     -90
+    ],
+    "lilyM": [
+     3.5,
+     1.5,
+     -20
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      0.5,
+      -1.0,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dog",
+     "at": [
+      9,
+      -0.5,
+      200
+     ],
+     "style": "dog",
+     "scale": 1.3,
+     "walk": [
+      [
+       "w5",
+       14,
+       -0.5
+      ]
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "maxL",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -3,
+      1.5
+     ]
+    },
+    {
+     "who": "maxL",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "maxL",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "lilyM",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "lilyM",
+     "do": "eat",
+     "at": "w2",
+     "item": "cookie",
+     "until": "w9"
+    },
+    {
+     "do": "sfx",
+     "name": "boing",
+     "at": 0,
+     "gain": 0.8
+    },
+    {
+     "do": "sfx",
+     "name": "sparkle",
+     "at": 0,
+     "gain": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maxL",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "follow": true
+    },
+    {
+     "at": "w2",
+     "on": "lilyM",
+     "size": "close",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "prop:lamp",
+     "size": "close",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": [
+      "maxL",
+      "lilyM"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "maxL",
+     "size": "close",
+     "height": "chest",
+     "az": 20,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I blamed Lily for the lamp. Mom gets home in one minute, and I'm grounded forever!",
+   "set": "dining_room",
+   "place": {
+    "maxL": [
+     -4,
+     1.5,
+     -20
+    ],
+    "lilyM": [
+     4,
+     1.5,
+     -30
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      0.5,
+      -1.0,
+      0
+     ],
+     "yaw": 20
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dog",
+     "at": [
+      8,
+      -1,
+      200
+     ],
+     "style": "dog",
+     "scale": 1.3,
+     "walk": [
+      [
+       "w1",
+       2.5,
+       -1.5
+      ]
+     ],
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "maxL",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "maxL",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      4,
+      1.5
+     ]
+    },
+    {
+     "who": "maxL",
+     "do": "jump",
+     "at": "w5",
+     "dx": 0,
+     "dy": 0,
+     "height": 2
+    },
+    {
+     "who": "lilyM",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "lilyM",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hips"
+    },
+    {
+     "who": "lilyM",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "do": "sfx",
+     "name": "door_close_1",
+     "at": "w9",
+     "gain": 0.7
+    },
+    {
+     "who": "maxL",
+     "do": "face",
+     "at": "w12",
+     "face": "terror"
+    },
+    {
+     "who": "maxL",
+     "do": "pose",
+     "at": "w13",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "maxL",
+     "do": "hop",
+     "at": "w15"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maxL",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w2",
+     "on": "lilyM",
+     "size": "medium",
+     "height": "ground",
+     "az": 15
+    },
+    {
+     "at": "w5",
+     "on": "maxL",
+     "size": "close",
+     "height": "high",
+     "az": 25
+    },
+    {
+     "at": "w8",
+     "on": {
+      "x": 0.5,
+      "y": -0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w10",
+     "on": "maxL",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w13",
+     "on": [
+      "maxL",
+      "lilyM"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 40
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "She ate the whole dessert table. Crumbs everywhere. The chair broke.",
+   "set": "dining_room",
+   "place": {
+    "maxL": [
+     -5,
+     1.5,
+     -30
+    ],
+    "lilyM": [
+     0,
+     -10,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "cookie_jar",
+     "name": "dessert",
+     "on": "dining_table",
+     "x": -3
+    },
+    {
+     "prop": "pizza_box",
+     "on": "dining_table",
+     "x": -6.5
+    },
+    {
+     "prop": "plate_stack",
+     "on": "dining_table",
+     "x": 3
+    },
+    {
+     "prop": "pizza_box",
+     "on": "dining_table",
+     "x": 6.5
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dog",
+     "at": [
+      8,
+      0,
+      200
+     ],
+     "style": "dog",
+     "scale": 1.3
+    }
+   ],
+   "do": [
+    {
+     "who": "lilyM",
+     "do": "sit",
+     "at": 0,
+     "on": "chair3"
+    },
+    {
+     "who": "lilyM",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lilyM",
+     "do": "eat",
+     "at": "w1",
+     "item": "cookie",
+     "until": "w6"
+    },
+    {
+     "who": "maxL",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "maxL",
+     "do": "jump",
+     "at": "w3",
+     "dx": 1,
+     "dy": -1.5,
+     "height": 2.5
+    },
+    {
+     "who": "maxL",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "lilyM",
+     "do": "stand",
+     "at": "w7"
+    },
+    {
+     "who": "lilyM",
+     "do": "fall",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "maxL",
+     "do": "shock",
+     "at": "w9"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lilyM",
+     "size": "close",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": "w2",
+     "on": "prop:dessert",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w3",
+     "on": "maxL",
+     "size": "medium",
+     "height": "ground",
+     "az": -40
+    },
+    {
+     "at": "w5",
+     "on": [
+      "maxL",
+      "lilyM"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "lilyM",
+     "size": "medium",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w9",
+     "on": "lilyM",
+     "size": "medium",
+     "height": "ground",
+     "az": 65,
+     "kick": "w9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "So I blamed Dad. Poof. Now Dad was tiny, and I tripped on his tie.",
+   "set": "driveway",
+   "place": {
+    "maxL": [
+     -7,
+     0.5,
+     -70
+    ],
+    "dad": [
+     4,
+     0.5,
+     40
+    ],
+    "maxD": [
+     -1,
+     0.5,
+     -30
+    ],
+    "dadL": [
+     4,
+     0.5,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "maxL",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1,
+      0.5
+     ]
+    },
+    {
+     "who": "maxL",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "maxL",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      4,
+      0.5
+     ]
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "maxL",
+     "do": "vanish",
+     "at": "w4"
+    },
+    {
+     "who": "maxD",
+     "do": "show",
+     "at": "w4"
+    },
+    {
+     "who": "dad",
+     "do": "vanish",
+     "at": "w4"
+    },
+    {
+     "who": "dadL",
+     "do": "show",
+     "at": "w4"
+    },
+    {
+     "who": "maxD",
+     "do": "face",
+     "at": "w4+0.2",
+     "face": "shock"
+    },
+    {
+     "who": "dadL",
+     "do": "face",
+     "at": "w4+0.2",
+     "face": "scream"
+    },
+    {
+     "who": "dadL",
+     "do": "hold",
+     "at": "w4+0.2",
+     "item": "phone"
+    },
+    {
+     "who": "dadL",
+     "do": "hop",
+     "at": "w7"
+    },
+    {
+     "who": "maxD",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    },
+    {
+     "who": "maxD",
+     "do": "fall",
+     "at": "w11",
+     "face": "shock",
+     "direction": -1
+    },
+    {
+     "who": "dadL",
+     "do": "face",
+     "at": "w12",
+     "face": "evil"
+    },
+    {
+     "do": "sfx",
+     "name": "boing",
+     "at": "w4",
+     "gain": 0.8
+    },
+    {
+     "do": "sfx",
+     "name": "sparkle",
+     "at": "w4",
+     "gain": 0.5
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maxL",
+     "size": "medium",
+     "height": "ground",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w2",
+     "on": "dad",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w4+0.1",
+     "on": "maxD",
+     "size": "close",
+     "height": "ground",
+     "az": -10,
+     "punch": "w4"
+    },
+    {
+     "at": "w6",
+     "on": "dadL",
+     "size": "xclose",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w8",
+     "on": [
+      "maxD",
+      "dadL"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 30
+    },
+    {
+     "at": "w11",
+     "on": "maxD",
+     "size": "close",
+     "height": "ground",
+     "az": 20,
+     "kick": "w11"
+    },
+    {
+     "at": "w13",
+     "on": "dadL",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    1,
+    0
+   ]
+  },
+  {
+   "text": "Lily sprinted for the door. \"Mom did it!\" Poof.",
+   "set": "driveway",
+   "place": {
+    "lilyM": [
+     -3,
+     3.5,
+     -80
+    ],
+    "mom": [
+     8,
+     0.5,
+     90
+    ],
+    "lilyMom": [
+     2,
+     3.5,
+     0
+    ],
+    "momM": [
+     5,
+     0.5,
+     0
+    ],
+    "maxD": [
+     -1,
+     -1.5,
+     0
+    ],
+    "dadL": [
+     -4.5,
+     -1.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "do": "sfx",
+     "name": "door_open_0",
+     "at": 0,
+     "gain": 0.6
+    },
+    {
+     "who": "lilyM",
+     "do": "run",
+     "at": 0,
+     "to": [
+      2,
+      3.5
+     ]
+    },
+    {
+     "who": "lilyM",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "mom",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      5,
+      0.5
+     ]
+    },
+    {
+     "who": "lilyM",
+     "do": "point",
+     "at": "w5",
+     "xy": [
+      5,
+      0.5
+     ]
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "maxD",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "dadL",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "lilyM",
+     "do": "vanish",
+     "at": "w8"
+    },
+    {
+     "who": "lilyMom",
+     "do": "show",
+     "at": "w8"
+    },
+    {
+     "who": "mom",
+     "do": "vanish",
+     "at": "w8"
+    },
+    {
+     "who": "momM",
+     "do": "show",
+     "at": "w8"
+    },
+    {
+     "who": "lilyMom",
+     "do": "face",
+     "at": "w8+0.2",
+     "face": "shock"
+    },
+    {
+     "who": "momM",
+     "do": "face",
+     "at": "w8+0.2",
+     "face": "shock"
+    },
+    {
+     "do": "sfx",
+     "name": "boing",
+     "at": "w8",
+     "gain": 0.8
+    },
+    {
+     "do": "sfx",
+     "name": "sparkle",
+     "at": "w8",
+     "gain": 0.5
+    }
+   ],
+   "not_shown": {
+    "door": "the house door is off screen, heard opening"
+   },
+   "shots": [
+    {
+     "at": 0,
+     "on": "lilyM",
+     "size": "wide",
+     "height": "ground",
+     "az": -30,
+     "follow": true
+    },
+    {
+     "at": "w2",
+     "on": "mom",
+     "size": "close",
+     "height": "ground",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "lilyM",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w6",
+     "on": "mom",
+     "size": "xclose",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "momM",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "punch": "w8"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Mom was in my body. Lily was Mom. Dad was Lily. I was Dad.",
+   "set": "driveway",
+   "place": {
+    "maxD": [
+     -6,
+     0.5,
+     20
+    ],
+    "dadL": [
+     -2.3,
+     2,
+     0
+    ],
+    "lilyMom": [
+     1.5,
+     0.5,
+     -10
+    ],
+    "momM": [
+     5.8,
+     0.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "momM",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "momM",
+     "do": "pose",
+     "at": "w0",
+     "pose": "hips"
+    },
+    {
+     "who": "lilyMom",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    },
+    {
+     "who": "lilyMom",
+     "do": "pose",
+     "at": "w5",
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "dadL",
+     "do": "face",
+     "at": "w8",
+     "face": "angry"
+    },
+    {
+     "who": "dadL",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "maxD",
+     "do": "face",
+     "at": "w11",
+     "face": "terror"
+    },
+    {
+     "who": "maxD",
+     "do": "pose",
+     "at": "w11",
+     "pose": "hands_on_head"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "momM",
+     "size": "close",
+     "height": "chest",
+     "az": -50
+    },
+    {
+     "at": "w3",
+     "on": "momM",
+     "size": "xclose",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w5",
+     "on": "lilyMom",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w7",
+     "on": [
+      "maxD",
+      "dadL",
+      "lilyMom",
+      "momM"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": "dadL",
+     "size": "close",
+     "height": "ground",
+     "az": -20
+    },
+    {
+     "at": "w11",
+     "on": "maxD",
+     "size": "close",
+     "height": "high",
+     "az": 15
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Furniture flew. Mom, in my body, leapt onto the bed. Dad hid behind the desk.",
+   "set": "bedroom",
+   "place": {
+    "momM": [
+     -4,
+     0.5,
+     0
+    ],
+    "lilyMom": [
+     0.6,
+     0.5,
+     -20
+    ],
+    "dadL": [
+     5.2,
+     0.5,
+     10
+    ],
+    "maxD": [
+     2.5,
+     3,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "plates",
+     "pos": [
+      -5,
+      -2.5,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       0,
+       -5,
+       -2.5,
+       0,
+       5,
+       0
+      ],
+      [
+       1.4,
+       5,
+       -2.5,
+       180,
+       1,
+       90
+      ]
+     ]
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      5,
+      -2.5,
+      0
+     ],
+     "yaw": 0,
+     "path": [
+      [
+       1.5,
+       5,
+       -2.5,
+       0,
+       5,
+       0
+      ],
+      [
+       3.2,
+       -5,
+       -2.5,
+       180,
+       1,
+       90
+      ]
+     ]
+    }
+   ],
+   "not_shown": {
+    "flew": "plates and a lamp fly across the room as moving props"
+   },
+   "do": [
+    {
+     "who": "momM",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "momM",
+     "do": "sit",
+     "at": "w7",
+     "on": "bed"
+    },
+    {
+     "who": "lilyMom",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "lilyMom",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "dadL",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "dadL",
+     "do": "run",
+     "at": "w10",
+     "to": [
+      7.5,
+      4.5
+     ]
+    },
+    {
+     "who": "maxD",
+     "do": "pose",
+     "at": "w3",
+     "pose": "cover"
+    },
+    {
+     "who": "maxD",
+     "do": "face",
+     "at": "w3",
+     "face": "terror"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": [
+      "momM",
+      "lilyMom",
+      "dadL",
+      "maxD"
+     ],
+     "size": "wide",
+     "height": "top",
+     "az": 0
+    },
+    {
+     "at": "w2",
+     "on": "momM",
+     "size": "close",
+     "height": "ground",
+     "az": -20
+    },
+    {
+     "at": "w5",
+     "on": "momM",
+     "size": "medium",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w7",
+     "on": "lilyMom",
+     "size": "xclose",
+     "height": "chest",
+     "az": 35
+    },
+    {
+     "at": "w10",
+     "on": "dadL",
+     "size": "close",
+     "height": "chest",
+     "az": -15,
+     "follow": true
+    },
+    {
+     "at": "w12",
+     "on": "dadL",
+     "size": "wide",
+     "height": "ground",
+     "az": 30
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "I grabbed the lamp pieces. \"It's my fault! I'm sorry!\" Poof!",
+   "set": "dining_room",
+   "place": {
+    "maxD": [
+     0,
+     1.5,
+     0
+    ],
+    "lilyMom": [
+     -8,
+     1.5,
+     -60
+    ],
+    "momM": [
+     8,
+     1.5,
+     60
+    ],
+    "dadL": [
+     -7,
+     5,
+     0
+    ],
+    "max": [
+     0,
+     1.5,
+     0
+    ],
+    "lily": [
+     -3.5,
+     1.5,
+     0
+    ],
+    "mom": [
+     3.5,
+     1.5,
+     0
+    ],
+    "dad": [
+     -7,
+     5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      1.8,
+      1.5,
+      0
+     ],
+     "yaw": 40
+    }
+   ],
+   "do": [
+    {
+     "who": "maxD",
+     "do": "sit",
+     "at": 0,
+     "on": "floor"
+    },
+    {
+     "who": "maxD",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "maxD",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "maxD",
+     "do": "face",
+     "at": "w6",
+     "face": "sad"
+    },
+    {
+     "who": "lilyMom",
+     "do": "run",
+     "at": "w1",
+     "to": [
+      -4.5,
+      1.5
+     ]
+    },
+    {
+     "who": "lilyMom",
+     "do": "face",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "momM",
+     "do": "run",
+     "at": "w1",
+     "to": [
+      4.5,
+      1.5
+     ]
+    },
+    {
+     "who": "momM",
+     "do": "face",
+     "at": "w1",
+     "face": "angry"
+    },
+    {
+     "who": "dadL",
+     "do": "face",
+     "at": "w2",
+     "face": "scream"
+    },
+    {
+     "who": "maxD",
+     "do": "vanish",
+     "at": "w10"
+    },
+    {
+     "who": "max",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "lilyMom",
+     "do": "vanish",
+     "at": "w10"
+    },
+    {
+     "who": "lily",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "momM",
+     "do": "vanish",
+     "at": "w10"
+    },
+    {
+     "who": "mom",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "dadL",
+     "do": "vanish",
+     "at": "w10"
+    },
+    {
+     "who": "dad",
+     "do": "show",
+     "at": "w10"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "at": "w10+0.2",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w10+0.2",
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w10+0.2",
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "fall",
+     "at": "w10+0.3",
+     "face": "shock"
+    },
+    {
+     "do": "sfx",
+     "name": "boing",
+     "at": "w10",
+     "gain": 0.8
+    },
+    {
+     "do": "sfx",
+     "name": "sparkle",
+     "at": "w10",
+     "gain": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "maxD",
+     "size": "close",
+     "height": "ground",
+     "az": 15
+    },
+    {
+     "at": "w2",
+     "on": "prop:lamp",
+     "size": "xclose",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w4",
+     "on": "lilyMom",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w5",
+     "on": "maxD",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "maxD",
+     "size": "medium",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "maxD",
+     "size": "close",
+     "height": "ground",
+     "az": -15,
+     "kick": "w10"
+    },
+    {
+     "at": "w10+0.1",
+     "on": [
+      "lily",
+      "mom"
+     ],
+     "size": "medium",
+     "height": "high",
+     "az": 0,
+     "punch": "w10"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "Lily, cookie in hand, pointed at the dog. Crunch. Lamp pieces in his mouth.",
+   "set": "dining_room",
+   "place": {
+    "lily": [
+     4,
+     1.5,
+     -10
+    ],
+    "max": [
+     -8,
+     1.5,
+     10
+    ],
+    "dad": [
+     -4,
+     1.5,
+     10
+    ],
+    "mom": [
+     8,
+     1.5,
+     -10
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      0.5,
+      2.5,
+      0
+     ],
+     "yaw": 170
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dog",
+     "at": [
+      0.5,
+      -0.5,
+      0
+     ],
+     "style": "dog",
+     "scale": 1.4,
+     "pecks": [
+      "w8"
+     ]
+    }
+   ],
+   "do": [
+    {
+     "who": "lily",
+     "do": "hold",
+     "at": 0,
+     "item": "cookie"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "lily",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0.5,
+      -0.5
+     ]
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "max",
+     "do": "face",
+     "at": "w9",
+     "face": "sus"
+    },
+    {
+     "do": "sfx",
+     "name": "plate_2",
+     "at": "w8",
+     "gain": 0.9
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w3",
+     "on": "lily",
+     "size": "medium",
+     "height": "ground",
+     "az": 25
+    },
+    {
+     "at": "w6",
+     "on": {
+      "x": 0.5,
+      "y": -0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 0
+    },
+    {
+     "at": "w8",
+     "on": {
+      "x": 0.5,
+      "y": -0.5,
+      "yaw": 0
+     },
+     "size": "xclose",
+     "height": "ground",
+     "az": 0,
+     "kick": "w8"
+    },
+    {
+     "at": "w10",
+     "on": "prop:lamp",
+     "size": "close",
+     "height": "high",
+     "az": 30
+    },
+    {
+     "at": "w12",
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  },
+  {
+   "text": "In this town, I blame the dog. Poof.",
+   "set": "dining_room",
+   "place": {
+    "lily": [
+     4,
+     1.5,
+     -10
+    ],
+    "max": [
+     -8,
+     1.5,
+     -30
+    ],
+    "dad": [
+     -4.5,
+     1.5,
+     10
+    ],
+    "mom": [
+     8,
+     1.5,
+     -10
+    ],
+    "dogM": [
+     0.5,
+     -0.5,
+     0
+    ]
+   },
+   "props": [
+    {
+     "prop": "lamp_broken",
+     "name": "lamp",
+     "pos": [
+      0.5,
+      2.5,
+      0
+     ],
+     "yaw": 170
+    }
+   ],
+   "turkeys": [
+    {
+     "id": "dog",
+     "at": [
+      0.5,
+      -0.5,
+      0
+     ],
+     "style": "dog",
+     "scale": 1.4,
+     "hide": "w7"
+    },
+    {
+     "id": "dog2",
+     "style": "dog",
+     "scale": 1.4
+    }
+   ],
+   "do": [
+    {
+     "who": "max",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "max",
+     "do": "point",
+     "at": "w4",
+     "xy": [
+      0.5,
+      -0.5
+     ]
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "dad",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "max",
+     "do": "turkey",
+     "at": "w7",
+     "id": "dog2"
+    },
+    {
+     "who": "dogM",
+     "do": "show",
+     "at": "w7"
+    },
+    {
+     "who": "dogM",
+     "do": "face",
+     "at": "w7+0.2",
+     "face": "smug"
+    },
+    {
+     "do": "sfx",
+     "name": "boing",
+     "at": "w7",
+     "gain": 0.8
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "max",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w3",
+     "on": {
+      "x": 0.5,
+      "y": -0.5,
+      "yaw": 0
+     },
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w5",
+     "on": "max",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "dogM",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "punch": "w7"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ]
+  }
+ ],
+ "cover": {
+  "text": "BLAME = SWAP BODIES 😱",
+  "chars": [
+   {
+    "who": "maxL",
+    "face": "scream",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "lilyM",
+    "face": "smug",
+    "pose": "arms_crossed"
+   }
+  ]
+ }
+}

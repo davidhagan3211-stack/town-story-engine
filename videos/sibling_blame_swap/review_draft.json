@@ -1,0 +1,32 @@
+{
+ "scores": {
+  "hook": 5,
+  "problem": 6,
+  "escalation": 6,
+  "complication": 7,
+  "climax": 5,
+  "reward": 6,
+  "rewatch": 5,
+  "camera": 6,
+  "acting": 6,
+  "comedy_pace": 6
+ },
+ "total": 58,
+ "verdict": "A stranger would likely watch the swap gags but drift before the end: the hook opens on an ordinary dining-room argument and the escalation fizzles into dialogue-heavy standing around, and the dog twist is a decent punchline that lands only in the last second of a slow back half.",
+ "fixes": [
+  "beat 0: Frame 0 is Max running at Lily in a normal dining room, which is a setup, not the peak. Open on the swap already done: maxL (tiny Max) screaming xclose at floor level next to a towering lilyM about to eat his dessert, boing+sparkle sfx at 0, with the first words 'In this town, blame your sibling...' over it. Show the rule happening before the narrator finishes explaining it. Drop the run-and-point setup (w0-w5).",
+  "beat 0: Shots at @w3 (wide ground on max/lily) and @w10 (medium ground) are wides of small people. Replace the wide with a low xclose on the pointing finger and cut the medium for a close on the lamp breaking. Keep every shot under 2 s.",
+  "beat 1: The line 'Now I was trapped in her tiny body' only explains what beat 0 already showed (premise stated twice, against the 12-09 directive). Cut it. Spend the time on a new physical gag: tiny maxL can't reach the table, climbs a chair leg, gets picked up by lilyM by the collar.",
+  "beat 1-2: Stakes are weak because nothing is lost. Add a clock and a cost in the opening: 'Mom gets home in one minute, and I'm grounded forever if I'm still stuck.' Set a visible timer or a door sound at 8 s so every later beat is urgent.",
+  "beat 2: lilyM eating a cookie is the same size of gag as the swap itself. Escalate on screen: lilyM in giant Max body eats the entire dessert table, crumbs piling, chair breaking under the weight, tiny maxL hanging on the tablecloth. Make the consequence fill the frame.",
+  "beat 3: Moving to a driveway for a one-line swap with Dad adds a set change but no new comedy; Dad is a tiny screaming girl, which repeats the Lily-in-body gag. Make Dad's reaction different: tiny dadL tries to ground maxD, who is too small for his tie and trips on it, or dadL's phone call to his boss comes out in a kid's voice. Give it an on-screen cost (Dad late for the meeting that pays for the lamp).",
+  "beat 4: 'Then Lily saw her chance' is a dead narrated beat with two shots and almost no motion. Merge into beat 5 or give it action: lilyM sprints for the door, mom's car headlights sweep the window, lilyM grabs the doorknob and yells the line as she opens it.",
+  "beat 5-6: Four swaps plus four people pointing at each other with nobody knowing who anyone is is confusing and shows only talking and pointing. Reduce to one extra swap, and make the chaos physical: the swapped bodies crash into each other, mom-as-Lily climbs the curtains, dad-as-Mom hides in the wardrobe, furniture knocked over. Add a visible name label or color tag over each head for two seconds so viewers can follow who is who.",
+  "beat 7: The climax is Max standing still saying sorry with sad and cry faces, which is talking, not physical action, at the 35-50 s mark. Make the apology physical: Max kneels, hugs the lamp pieces, tries to glue it with tape while the others pull him apart. The snap-back poof should hit as everyone is mid-fall or mid-grab, so the chaos stops with a bang.",
+  "beat 8: Snap-back plus 'Lily was tiny again, still holding my dessert' is a wind-down. Cut 'Everyone snapped back' and fold the dessert gag into the dog reveal: lily has the cookie in one hand and points at the dog with the other.",
+  "beat 9-10: The dog twist (a chunk of lamp in his mouth) is only set up once, as a distant background dog in beats 0-2 and 8. Add two earlier clues the viewer can notice: the dog sneaking out of frame with a shiny shard at 5 s, and wagging near the lamp at beat 1. Land the reveal as a close ground-level xclose on the dog's mouth with a crunch sfx, not a medium.",
+  "beat 10: The ending has no loop. End on the dog giving a side-eye, and the narrator whispering 'In this town, blame...', then cut to frame 0 (the swapped bodies), so the video replays. Better: the dog blames the cat at the last second and poofs into the cat's body for a final-frame gag. Remove the 'He's the only one who can't swap' line, which explains the joke after it already landed; end on the dog's poof or the 'I blame the dog' line.",
+  "camera: Plan has too many mediums (beats 2, 3, 5, 6, 8, 10 at about 25-30% of shots) and almost no low or overhead shots at moments of power. Convert the Mom entrance in beat 5 to a low ground shot looking up at her, the beat 6 chaos to a true overhead wide, and keep 20% or more xclose reactions.",
+  "acting: Most beats use face changes only, plus a point or a hop. Give each line a body action: maxL stomps, tiny dadL beats on maxD's leg, momL faints onto the bed, lilyD hides behind a lamp. Let the dog react (ears up, tail wag) in beats 5-8 so the payoff has someone to look at."
+ ]
+}

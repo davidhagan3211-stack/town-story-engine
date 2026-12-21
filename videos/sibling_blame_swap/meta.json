@@ -1,0 +1,33 @@
+{
+  "title": "Blame Swap",
+  "youtube_title": "In this town, blame your sibling and you swap bodies",
+  "youtube_description": "In this town, blame your sibling and you swap bodies.\n\n#roblox #robloxstory #shorts #bodyswap #inthistown",
+  "youtube_tags": [
+    "roblox",
+    "roblox story",
+    "in this town",
+    "body swap",
+    "blame",
+    "siblings",
+    "shorts"
+  ],
+  "tiktok_caption": "He blamed his little sister and woke up in her body 😱 Wait for the dog at the end. #roblox #robloxstory #bodyswap #inthistown #fyp",
+  "review": {
+    "draft": 58,
+    "final": 58,
+    "verdict": "A stranger would probably stay for the swap chaos, but the body-swap gets confusing in the middle, the hook opens on ordinary talk, and the dog ending is clever but may not hold viewers who lose track of who is who."
+  },
+  "claude": {
+    "passes": [
+      "draft",
+      "critic",
+      "final",
+      "score"
+    ],
+    "turns": 31,
+    "minutes": 9.6,
+    "tokens": 2704302,
+    "output_tokens": 63433,
+    "cost_equiv_usd": 1.53
+  }
+}

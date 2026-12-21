@@ -1,0 +1,31 @@
+{
+ "scores": {
+  "hook": 5,
+  "problem": 6,
+  "escalation": 5,
+  "complication": 6,
+  "climax": 5,
+  "reward": 6,
+  "rewatch": 8,
+  "camera": 6,
+  "acting": 6,
+  "comedy_pace": 5
+ },
+ "total": 58,
+ "verdict": "A stranger would probably stay for the swap chaos, but the body-swap gets confusing in the middle, the hook opens on ordinary talk, and the dog ending is clever but may not hold viewers who lose track of who is who.",
+ "fixes": [
+  "beat 0: Open on the swap already at its peak, not on narration of the rule. Show Max-in-Lily's-body screaming with a smug Lily-in-Max's-body holding the broken lamp, in an xclose low shot at frame 0, with the boing/sparkle sfx at 0. Start the voice with the shock ('Poof!') and say the rule right after it.",
+  "beat 0: Cut the wide top shot at w5, which is people tiny in empty space. Replace it with a close on the lamp shards hitting the floor, then a close on the dog watching. This also sets up the ending.",
+  "beat 1: The stakes line 'Mom gets home in one minute' needs a clock on screen. Add a door-handle or driveway shot with the car pulling up at w9, and have Mom's silhouette in the window in the last shot. Cut the wide high at w13 and use an xclose on Max's face instead.",
+  "beat 2: Escalation is too small ('ate the whole dessert table'). Have Lily balloon and the chair splinter in a low shot, with food flying onto the ceiling and the dog catching it. Do not do it as a single medium shot. Show the table empty and the plates stacked on her head.",
+  "beat 3: Dad swapping into Lily is hard to follow. Put the swapped character's name or a colored marker (a tie on Max-as-Dad, a bow on Dad-as-Lily) in the first frame after each Poof. Make the tiny-Dad moment physical by having Max actually stomp or trip on a huge tie in a low shot, since the line says tiny but the staging shows a normal swap.",
+  "beat 4: Lily blaming Mom is the best complication, but it needs a beat of silence before the Poof: a freeze on Mom's shocked face, then the Poof with a screen punch. Add a sfx gasp at w5.",
+  "beat 5: Narrated stillness. 'Mom was in my body. Lily was Mom. Dad was Lily. I was Dad.' is a list read over standing characters. Show it as a rapid sequence of four labeled close-ups, each with a physical action (Mom-in-Max flexing, Lily-as-Mom wagging a finger, Dad-as-Lily twirling, Max-as-Dad squeaking). Cut the wide top.",
+  "beat 6: Climax is weak. Furniture is flying but the camera is mostly wide or medium. Use low-angle xclose shots of the flying lamp and plates passing over the camera, a bed collapsing under Mom-in-Max, and Dad-as-Lily getting trapped under the desk. Make the destruction fill the room.",
+  "beat 7: The confession is the emotional turn, but the Poof back to normal comes at w10 with no build. Add a rising sfx from w6, a shake on the lamp pieces, and a held xclose on Max's apology face. Then show everyone swapping back with different reactions (Mom stunned, Dad dizzy) instead of all four going 'shock'.",
+  "beat 8: The reveal is told, not shown. Give the dog a real action: it gulps the lamp pieces in an xclose low shot with a crunch sfx at w8 and a guilty look at the camera. Cut the close on Mom at w12 and end on the dog's mouth instead, to keep the beat short and punchy.",
+  "beat 9: Ending is only a 3-second wind-down after the punchline lands. Make the last line the dog-swap itself. Put 'Poof' as the final word, with the dog in Max's body smirking at the camera, and cut at once, with no further shots. Match the last frame to frame 0 (a screaming character, the lamp shards) so it loops.",
+  "all beats: The whole video has no text or color marker for who is who, so after the second swap viewers will lose track. Add a small name tag or colored outline over each swapped character, and keep the cast labels consistent from beat 3 to the end.",
+  "camera: Replace the 'wide top on all four characters' shots in beats 0, 1, 2, 5 and 6 with close or low shots. Aim for at least 3 low shots on the danger moments (beats 2, 6, 8)."
+ ]
+}
