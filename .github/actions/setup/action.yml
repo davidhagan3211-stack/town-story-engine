@@ -44,9 +44,9 @@ runs:
           sudo cp ~/apt-debs/*.deb /var/cache/apt/archives/
           echo "$(ls ~/apt-debs/*.deb | wc -l) cached packages"
         fi
-        APT="sudo apt-get -o Acquire::Retries=3 -o Acquire::http::Timeout=20 -o DPkg::Lock::Timeout=120"
-        $APT update -q
-        $APT install -y -q --no-install-recommends $PKGS
+        # apt.sh: retries temporary failures, skips a failing third-party list (packages.microsoft.com 403 killed
+        # the 2026-12-21 08:00 short), but still fails on a missing/broken package or an Ubuntu mirror outage.
+        bash "${{ github.action_path }}/apt.sh" $PKGS
         cp /var/cache/apt/archives/*.deb ~/apt-debs/ 2>/dev/null || true
 
     - name: Python packages
