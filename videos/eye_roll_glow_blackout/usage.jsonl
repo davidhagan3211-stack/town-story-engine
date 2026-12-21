@@ -1,0 +1,4 @@
+{"pass": "draft", "turns": 13, "seconds": 127, "input": 22, "cache_write": 68767, "cache_read": 627830, "output": 15657, "cost_equiv_usd": 0.4945, "models": ["claude-sonnet-5-5"], "error": false}
+{"pass": "critic", "turns": 1, "seconds": 16, "input": 2, "cache_write": 18301, "cache_read": 13874, "output": 1596, "cost_equiv_usd": 0.0906, "models": ["claude-sonnet-5-5"], "error": false}
+{"pass": "final", "turns": 11, "seconds": 177, "input": 22, "cache_write": 19848, "cache_read": 1031774, "output": 14958, "cost_equiv_usd": 0.3322, "models": ["claude-sonnet-5-5"], "error": false}
+{"pass": "score", "turns": 1, "seconds": 22, "input": 2, "cache_write": 19806, "cache_read": 7365, "output": 2160, "cost_equiv_usd": 0.1016, "models": ["claude-sonnet-5-5"], "error": false}

@@ -1,0 +1,1674 @@
+{
+ "cast": {
+  "zoe": "zoe",
+  "ben": "ben",
+  "kai": "kai",
+  "lady": "lunchlady",
+  "theo": "theo",
+  "dex": "dex",
+  "principal": "principal"
+ },
+ "beats": [
+  {
+   "text": "In this town, every eye roll makes you glow brighter. Past ten, you burn out.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     0,
+     3,
+     0
+    ],
+    "lady": [
+     8,
+     3,
+     -25
+    ],
+    "ben": [
+     -8,
+     2,
+     25
+    ],
+    "kai": [
+     -4,
+     0,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": 0.05
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0.1,
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w9",
+     "face": "terror"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": 0,
+     "pose": "cover"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w2"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "lady",
+     "do": "hop",
+     "at": "w10"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GLOW 7/10",
+     "over": "zoe",
+     "show": 0,
+     "color": "#ffffff",
+     "z": 6.6,
+     "hide": "w9"
+    },
+    {
+     "text": "GLOW 10/10",
+     "over": "zoe",
+     "show": "w9",
+     "color": "#f97316",
+     "z": 6.6
+    }
+   ],
+   "props": [
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      7,
+      6,
+      3.5
+     ],
+     "path": [
+      [
+       0,
+       7,
+       6,
+       0,
+       3.5
+      ],
+      [
+       "w4",
+       12,
+       -3,
+       200,
+       5.0,
+       40
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.9
+    ],
+    [
+     "thud",
+     0,
+     0.9
+    ],
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "sparkle",
+     0.3,
+     0.8
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "xclose",
+     "height": "ground",
+     "az": 5,
+     "kick": 0.3
+    },
+    {
+     "at": "w3",
+     "on": "lady",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w5",
+     "on": "ben",
+     "size": "medium",
+     "height": "ground",
+     "az": -25,
+     "kick": "w5"
+    },
+    {
+     "at": "w8",
+     "on": "zoe",
+     "size": "wide",
+     "height": "ground",
+     "az": 0,
+     "punch": "w9"
+    },
+    {
+     "at": "w10",
+     "on": "zoe",
+     "size": "close",
+     "height": "high",
+     "az": 10,
+     "punch": "w10"
+    },
+    {
+     "at": "w13",
+     "on": "kai",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    }
+   ]
+  },
+  {
+   "text": "I rolled my eyes. Ding! Again. Again. The cafeteria blazed. Trays melted. The lunch lady grabbed a welding mask.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     0,
+     3,
+     0
+    ],
+    "lady": [
+     8,
+     3,
+     -30
+    ],
+    "ben": [
+     -8,
+     2,
+     30
+    ],
+    "kai": [
+     -4,
+     0,
+     -25
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": 0.1
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w2",
+     "face": "blank"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "hop",
+     "at": "w4"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w5",
+     "face": "blank"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w7",
+     "pose": "hands_on_head"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w5",
+     "pose": "cover"
+    },
+    {
+     "who": "kai",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w6",
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "hop",
+     "at": "w10"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": "w10",
+     "face": "furious"
+    },
+    {
+     "who": "lady",
+     "do": "hop",
+     "at": "w12"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": "w14",
+     "pose": "cover"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GLOW 1",
+     "over": "zoe",
+     "show": "w3",
+     "color": "#fde047",
+     "z": 6.6,
+     "hide": "w5"
+    },
+    {
+     "text": "GLOW 2",
+     "over": "zoe",
+     "show": "w5",
+     "color": "#fde047",
+     "z": 6.6,
+     "hide": "w6"
+    },
+    {
+     "text": "GLOW 3",
+     "over": "zoe",
+     "show": "w6",
+     "color": "#fde047",
+     "z": 6.6,
+     "hide": "w8"
+    },
+    {
+     "text": "GLOW 4",
+     "over": "zoe",
+     "show": "w8",
+     "color": "#f97316",
+     "z": 6.6
+    }
+   ],
+   "props": [
+    {
+     "prop": "plate_stack",
+     "name": "trays",
+     "pos": [
+      -3,
+      -2,
+      0
+     ]
+    },
+    {
+     "prop": "plates_broken",
+     "name": "puddles",
+     "pos": [
+      3,
+      -3,
+      0.1
+     ],
+     "show": "w10"
+    },
+    {
+     "prop": "tray",
+     "name": "tray",
+     "pos": [
+      2,
+      6,
+      3
+     ],
+     "path": [
+      [
+       "w9",
+       2,
+       6,
+       0,
+       3
+      ],
+      [
+       "w11",
+       2,
+       6,
+       0,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w4",
+     0.8
+    ],
+    [
+     "rise",
+     "w5",
+     0.7
+    ],
+    [
+     "rise",
+     "w6",
+     0.8
+    ],
+    [
+     "thud",
+     "w10",
+     0.8
+    ],
+    [
+     "boing",
+     "w12",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "xclose",
+     "height": "chest",
+     "az": -5,
+     "punch": 0.1
+    },
+    {
+     "at": "w2",
+     "on": "zoe",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "kick": "w4"
+    },
+    {
+     "at": "w5",
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -30,
+     "punch": "w5"
+    },
+    {
+     "at": "w7",
+     "on": "zoe",
+     "size": "wide",
+     "height": "high",
+     "az": -50
+    },
+    {
+     "at": "w9",
+     "on": "prop:tray",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "kick": "w10"
+    },
+    {
+     "at": "w10",
+     "on": "ben",
+     "size": "close",
+     "height": "ground",
+     "az": 15,
+     "kick": "w10"
+    },
+    {
+     "at": "w12",
+     "on": "lady",
+     "size": "medium",
+     "height": "chest",
+     "az": 25
+    },
+    {
+     "at": "w15",
+     "on": "lady",
+     "size": "close",
+     "height": "high",
+     "az": 0,
+     "punch": "w15"
+    }
+   ]
+  },
+  {
+   "text": "Then my little brother Theo ran in with his cake. Ping! He glowed too.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     -6,
+     3,
+     -40
+    ],
+    "theo": [
+     5,
+     -3,
+     0
+    ],
+    "lady": [
+     10,
+     -3,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "run",
+     "at": 0,
+     "to": [
+      4,
+      4
+     ],
+     "stop": true
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w5",
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": "w7",
+     "to": [
+      -1,
+      3
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "hop",
+     "at": "w10"
+    },
+    {
+     "who": "theo",
+     "do": "pose",
+     "at": "w11",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": "w10",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GLOW 1",
+     "over": "theo",
+     "show": "w10",
+     "color": "#fde047",
+     "z": 6.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ],
+    [
+     "ding",
+     "w10",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w10",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "follow": true
+    },
+    {
+     "at": "w3",
+     "on": "theo",
+     "size": "close",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": "w6",
+     "on": "theo",
+     "size": "wide",
+     "height": "ground",
+     "az": 60
+    },
+    {
+     "at": "w10",
+     "on": "theo",
+     "size": "close",
+     "height": "ground",
+     "az": -20,
+     "kick": "w10"
+    },
+    {
+     "at": "w12",
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "I dove and shoved him clear. Eight rolls. Nine. I pinched my eyes shut.",
+   "set": "cafeteria",
+   "place": {
+    "zoe": [
+     -5,
+     3,
+     0
+    ],
+    "theo": [
+     4,
+     3,
+     0
+    ],
+    "lady": [
+     9,
+     -1.5,
+     -30
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "run",
+     "at": 0,
+     "to": [
+      -1.5,
+      3
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "theo",
+     "do": "backwards",
+     "at": 0.2,
+     "dist": 2,
+     "dur": 0.6
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w9",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lady",
+     "do": "pose",
+     "at": "w8",
+     "pose": "cover"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GLOW 9/10",
+     "over": "zoe",
+     "show": 0,
+     "color": "#f97316",
+     "z": 6.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.7
+    ],
+    [
+     "thud",
+     "w1",
+     0.8
+    ],
+    [
+     "thud",
+     "w7",
+     0.8
+    ],
+    [
+     "thud",
+     "w8",
+     0.9
+    ],
+    [
+     "thud",
+     "w10",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "theo",
+     "size": "medium",
+     "height": "ground",
+     "az": -15,
+     "kick": "w1"
+    },
+    {
+     "at": "w3",
+     "on": "theo",
+     "size": "close",
+     "height": "high",
+     "az": 40
+    },
+    {
+     "at": "w6",
+     "on": "zoe",
+     "size": "close",
+     "height": "high",
+     "az": 5,
+     "punch": "w7"
+    },
+    {
+     "at": "w9",
+     "on": "zoe",
+     "size": "xclose",
+     "height": "chest",
+     "az": -5,
+     "punch": "w9"
+    },
+    {
+     "at": "w11",
+     "on": "lady",
+     "size": "medium",
+     "height": "high",
+     "az": 25
+    }
+   ]
+  },
+  {
+   "text": "Dex, the bully, grinned. \"Roll, Zoe. I dare you.\" His phone was charging off my glow.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     -5,
+     3,
+     25
+    ],
+    "dex": [
+     4,
+     3,
+     0
+    ],
+    "theo": [
+     -9,
+     3,
+     10
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w3",
+     "pose": "arms_crossed"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w4",
+     "pose": "point"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w4",
+     "face": "worried"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w5",
+     "pose": "cover"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "dex",
+     "do": "hold",
+     "at": "w9",
+     "item": "phone",
+     "until": "end"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w9",
+     "face": "evil"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w13",
+     "face": "shock"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GLOW 9/10",
+     "over": "zoe",
+     "show": 0,
+     "color": "#f97316",
+     "z": 6.6
+    },
+    {
+     "text": "BATTERY 20%",
+     "over": "dex",
+     "show": "w9",
+     "color": "#ef4444",
+     "z": 6.6,
+     "hide": "w13"
+    },
+    {
+     "text": "BATTERY 100%",
+     "over": "dex",
+     "show": "w13",
+     "color": "#22c55e",
+     "z": 6.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     0,
+     0.6
+    ],
+    [
+     "ding",
+     "w9",
+     0.5
+    ],
+    [
+     "rise",
+     "w10",
+     0.7
+    ],
+    [
+     "ding",
+     "w13",
+     0.8
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w4",
+     "on": "zoe",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w6",
+     "on": [
+      "zoe",
+      "dex"
+     ],
+     "size": "wide",
+     "height": "ground",
+     "az": 30
+    },
+    {
+     "at": "w9",
+     "on": "dex",
+     "size": "medium",
+     "height": "ground",
+     "az": -20,
+     "kick": "w9"
+    },
+    {
+     "at": "w12",
+     "on": "dex",
+     "size": "close",
+     "height": "high",
+     "az": 5,
+     "punch": "w13"
+    }
+   ]
+  },
+  {
+   "text": "He was stealing my light to win the talent show!",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     -5,
+     3,
+     25
+    ],
+    "dex": [
+     4,
+     3,
+     0
+    ],
+    "theo": [
+     -9,
+     3,
+     10
+    ],
+    "lady": [
+     10,
+     -1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "dex",
+     "do": "hold",
+     "at": 0,
+     "item": "phone",
+     "until": "end"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": "w6",
+     "pose": "both_arms_up"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w2",
+     "face": "furious"
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      4,
+      3
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w4",
+     "face": "shock"
+    },
+    {
+     "who": "lady",
+     "do": "hop",
+     "at": "w6"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GLOW 3/10",
+     "over": "zoe",
+     "show": 0,
+     "color": "#9ca3af",
+     "z": 6.6
+    },
+    {
+     "text": "TALENT SHOW",
+     "pos": [
+      0,
+      -5,
+      8
+     ],
+     "show": "w6",
+     "color": "#22c55e"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w2",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w6",
+     0.6
+    ],
+    [
+     "ding",
+     "w8",
+     0.6
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "dex",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "kick": 0.2
+    },
+    {
+     "at": "w3",
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 25,
+     "punch": "w3"
+    },
+    {
+     "at": "w6",
+     "on": [
+      "zoe",
+      "dex"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 40
+    }
+   ]
+  },
+  {
+   "text": "The principal began his lecture. Perfect. I rolled my eyes, and aimed.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     -5,
+     3,
+     25
+    ],
+    "dex": [
+     4,
+     3,
+     0
+    ],
+    "theo": [
+     -9,
+     3,
+     10
+    ],
+    "principal": [
+     10,
+     -1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "principal",
+     "do": "face",
+     "at": 0,
+     "face": "talk"
+    },
+    {
+     "who": "principal",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      0,
+      3
+     ]
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w5",
+     "face": "smug"
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w7"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w8",
+     "face": "blank"
+    },
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": "w10",
+     "xy": [
+      4,
+      3
+     ]
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w6",
+     "face": "grin"
+    },
+    {
+     "who": "dex",
+     "do": "pose",
+     "at": 0,
+     "pose": "arms_crossed"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GLOW 9/10",
+     "over": "zoe",
+     "show": 0,
+     "color": "#f97316",
+     "z": 6.6,
+     "hide": "w8"
+    },
+    {
+     "text": "GLOW 10/10",
+     "over": "zoe",
+     "show": "w8",
+     "color": "#ffffff",
+     "z": 6.6
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "rise",
+     "w8",
+     0.8
+    ],
+    [
+     "sparkle",
+     "w9",
+     0.7
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "principal",
+     "size": "close",
+     "height": "chest",
+     "az": -20
+    },
+    {
+     "at": "w3",
+     "on": "principal",
+     "size": "medium",
+     "height": "ground",
+     "az": 20
+    },
+    {
+     "at": "w5",
+     "on": "zoe",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "punch": "w5"
+    },
+    {
+     "at": "w9",
+     "on": "zoe",
+     "size": "medium",
+     "height": "ground",
+     "az": -30,
+     "kick": "w10"
+    }
+   ]
+  },
+  {
+   "text": "Ten! Dex flared white, shrank, and shrank. A tiny nightlight.",
+   "set": "school_hall",
+   "place": {
+    "zoe": [
+     -5,
+     3,
+     25
+    ],
+    "dex": [
+     4,
+     3,
+     0
+    ],
+    "theo": [
+     -9,
+     3,
+     10
+    ],
+    "principal": [
+     10,
+     -1,
+     -20
+    ],
+    "lady": [
+     0,
+     -2,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "zoe",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      4,
+      3
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": 0,
+     "pose": "point"
+    },
+    {
+     "who": "dex",
+     "do": "face",
+     "at": "w1",
+     "face": "scream"
+    },
+    {
+     "who": "dex",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "dex",
+     "do": "hide",
+     "at": "w3"
+    },
+    {
+     "who": "principal",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "principal",
+     "do": "fall_back",
+     "at": "w1"
+    },
+    {
+     "who": "lady",
+     "do": "face",
+     "at": "w1",
+     "face": "shock"
+    },
+    {
+     "who": "theo",
+     "do": "face",
+     "at": "w7",
+     "face": "joy"
+    },
+    {
+     "who": "theo",
+     "do": "hop",
+     "at": "w8"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "smug"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GLOW 10/10",
+     "over": "zoe",
+     "show": 0,
+     "color": "#ffffff",
+     "z": 6.6,
+     "hide": "w6"
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "night-lights",
+     "pos": [
+      4,
+      3,
+      0.1
+     ],
+     "scale": 7,
+     "show": "w3",
+     "path": [
+      [
+       "w3",
+       4,
+       3,
+       0,
+       0.1,
+       0,
+       7
+      ],
+      [
+       "w5",
+       4,
+       3,
+       0,
+       0.1,
+       0,
+       3
+      ],
+      [
+       "w7",
+       4,
+       3,
+       0,
+       0.1,
+       0,
+       1.5
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     "w1",
+     0.8
+    ],
+    [
+     "whoosh",
+     "w1",
+     1.0
+    ],
+    [
+     "sparkle",
+     "w3",
+     1.0
+    ],
+    [
+     "rise",
+     "w3",
+     0.7
+    ],
+    [
+     "ding",
+     "w9",
+     0.9
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "xclose",
+     "height": "ground",
+     "az": 10,
+     "kick": 0.3
+    },
+    {
+     "at": "w1",
+     "on": "dex",
+     "size": "medium",
+     "height": "chest",
+     "az": -15,
+     "punch": "w1"
+    },
+    {
+     "at": "w3",
+     "on": "principal",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "kick": "w3"
+    },
+    {
+     "at": "w5",
+     "on": "prop:night-lights",
+     "size": "medium",
+     "height": "ground",
+     "az": 20,
+     "kick": "w5"
+    },
+    {
+     "at": "w7",
+     "on": "theo",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    }
+   ]
+  },
+  {
+   "text": "I plugged him in beside Theo's bed. He's my nightlight now.",
+   "set": "bedroom",
+   "place": {
+    "zoe": [
+     -3,
+     3,
+     20
+    ],
+    "theo": [
+     3,
+     1,
+     -20
+    ]
+   },
+   "do": [
+    {
+     "who": "theo",
+     "do": "sleep",
+     "at": 0,
+     "on": "bed"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w2",
+     "face": "smug"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w4",
+     "pose": "hands_on_face"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w9",
+     "face": "blank"
+    },
+    {
+     "who": "zoe",
+     "do": "look",
+     "at": "w9"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w10",
+     "face": "grin"
+    }
+   ],
+   "signs": [
+    {
+     "text": "GLOW 10/10",
+     "over": "zoe",
+     "show": "w9",
+     "color": "#ffffff",
+     "z": 6.6
+    }
+   ],
+   "props": [
+    {
+     "prop": "night_light",
+     "name": "night-lights",
+     "pos": [
+      -1,
+      2,
+      0.1
+     ],
+     "scale": 2
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ding",
+     "w1",
+     0.6
+    ],
+    [
+     "sparkle",
+     "w10",
+     1.0
+    ]
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "zoe",
+     "size": "medium",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w3",
+     "on": "prop:night-lights",
+     "size": "close",
+     "height": "ground",
+     "az": 0,
+     "kick": "w3"
+    },
+    {
+     "at": "w6",
+     "on": "theo",
+     "size": "medium",
+     "height": "high",
+     "az": 20
+    },
+    {
+     "at": "w8",
+     "on": "zoe",
+     "size": "xclose",
+     "height": "chest",
+     "az": -10,
+     "punch": "w9"
+    }
+   ]
+  }
+ ],
+ "standard": 2,
+ "cover": {
+  "text": "EYE ROLLS MAKE YOU GLOW \ud83d\ude31",
+  "chars": [
+   {
+    "who": "zoe",
+    "face": "shock",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "dex",
+    "face": "smug",
+    "pose": "arms_crossed"
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "scores": {
+  "hook": 6,
+  "problem": 7,
+  "escalation": 6,
+  "complication": 6,
+  "climax": 6,
+  "reward": 6,
+  "rewatch": 4,
+  "camera": 6,
+  "acting": 7,
+  "comedy_pace": 6
+ },
+ "total": 60,
+ "verdict": "A stranger would likely watch the first 10 s because the glow rule is clear and visual, but the video would probably lose them from beat 4 on: the Dex reveal is told rather than shown, the ending winds down in a bedroom after the punchline, and nothing loops back to the opening.",
+ "fixes": [
+  "beat 0: Frame 0 should show the peak, which is Zoe at glow 10 with the cafeteria already blown out white. It currently opens on a GLOW 7/10 label that sets the rule up. Open on Zoe at 9/10, xclose low, with a crash sfx and the first spoken words at 0. Lead with the hook line 'Past ten, you burn out.' or cut straight to 'In this town, every eye roll makes you glow' over an already-blazing xclose.",
+  "beat 0: The opening says the rule and the burn-out limit in one breath, with a wide of tiny people at w8. Replace that wide with an overhead showing the glow spreading across the whole cafeteria, so the scale is on screen. Keep the ground-level xclose for the scream.",
+  "beat 0-1: The escalation is only a sign counter (GLOW 1, 2, 3) plus melting trays. Show bigger consequences: the glow bleaches the walls, the lunch lady's welding mask goes on in frame, kids' shadows burn onto the wall, a tray flies in and melts mid-air, and the windows blow out. Each roll should do something new (a light bulb pops, a fire alarm and sprinklers, then the ceiling lights fall).",
+  "beat 2: Theo is introduced by 'my little brother Theo ran in with his cake', which is exactly the character introduction the lessons forbid. Cut it to 'Theo ran in with cake. Ping! He glowed.' Then make the cake the stake: the cake is on screen, it melts or catches fire, and Theo's face crumples.",
+  "beat 2-3: Zoe's shove and the countdown, 'Eight rolls. Nine.', play almost entirely as cuts between Zoe and Theo reaction closes. Add a physical set piece. Zoe dives and slides across the melted floor, Theo skids into the tray rack, and the glow bar on screen ticks up with each thud. Add a ticking clock sfx so the suspense builds.",
+  "beat 4: The Dex reveal and 'His phone was charging off my glow' is pure exposition, narrated while he stands with arms crossed. Show it. Dex plugs his phone cable into Zoe's glowing back, the battery sign climbs, and he drains her. The line 'Roll, Zoe. I dare you.' should land as a dare that visibly pays off for him.",
+  "beat 4-5: Dex's plan, 'stealing my light to win the talent show', is told over a close of his face. Add a physical complication. Dex's phone-powered stage lights flare, the talent show curtains open, and the crowd cheers as he steals Zoe's glow. A GLOW 3/10 drain sign at beat 5 is a good touch, but it needs a visual to go with it (Zoe visibly dimming, the hall going dark around her).",
+  "beat 6: The climax is 'I rolled my eyes, and aimed'. Make it a real action beat. Zoe is at 9/10, the principal's lecture drones on, she rolls her eyes at the principal and a white beam sweeps across the hall to hit Dex. Use a low angle on Zoe, a dolly or punch in on the eye roll, and a bass-drop sfx. Add real jeopardy: Zoe has to roll at the one person it will hurt, but that also burns her out at ten. Give a hard choice, not just a plan.",
+  "beat 6-7: The twist that Zoe also hits ten and should burn out is never paid. Beat 7 shows Dex shrinking, but Zoe is at 10 and nothing happens to her. Either resolve it (the beam transfers the glow, so Zoe goes dark and safe) or make it the twist. Right now the rule 'past ten, you burn out' has no consequence for the hero, which breaks the setup.",
+  "beat 7: Dex shrinks into a night light while four other characters stand and react. Make the shrink the biggest gag: a ground-level low shot, Dex's phone falling and cracking, the talent-show crowd gasping, his tiny voice squeaking. The shrink needs a visible stretch from Dex-sized to tiny, and the prop path currently starts at scale 7, which is bigger than a person. Check that it doesn't look like a giant night light.",
+  "beat 8: The ending winds down in a new set (the bedroom) with a quiet line, 'I plugged him in beside Theo's bed', and then a second line for the joke. A viewer can leave right after 'plugged him in'. Cut the bedroom explanation. End on the punchline within one second of the shrink, for example Dex as a nightlight, glaring, and Theo whispering 'goodnight, Dex.', with a final sparkle and a hard cut.",
+  "beat 8 / loop: Nothing loops. Make the final line flow back into 'In this town, every eye roll makes you glow brighter': the last image is the nightlight rolling its tiny eyes and glowing one notch brighter, or Theo rolls his eyes and the nightlight flares. Cut to frame 0 with the same GLOW sign and sound. Then the first line works as the punchline's setup on a second watch.",
+  "all beats: The camera leans on 'medium chest' and 'close chest' at standard angles, and several beats have no low or high shot at all (2, 4, 6). Add low angles for Dex's power moment (beat 4) and for Zoe's aim (beat 6), and use overhead for the cafeteria blaze (beat 1 w7 is high; make it a true overhead) and the talent-show hall. Keep close-ups on every reaction.",
+  "all beats: There is no second laugh between the first gag (melting trays and the welding mask) and the Dex shrink. Add one real laugh in the middle, for example the principal's lecture making everyone roll their eyes at once and the whole hall lighting up, or the lunch lady's welding mask getting a glow-in-the-dark face on it. Give her a line or sfx to land it."
+ ]
+}

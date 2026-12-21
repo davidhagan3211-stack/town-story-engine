@@ -1,0 +1,30 @@
+{
+ "scores": {
+  "hook": 5,
+  "problem": 6,
+  "escalation": 5,
+  "complication": 6,
+  "climax": 5,
+  "reward": 6,
+  "rewatch": 6,
+  "camera": 7,
+  "acting": 6,
+  "comedy_pace": 5
+ },
+ "total": 57,
+ "verdict": "A stranger probably watches the first 10 s for the glowing-cafeteria gag, but the rule/counter setup is slow, the middle shuffles between two sets with no new physical gag, and the nightlight ending is cute rather than a shock, so many would swipe before the end and few would rewatch.",
+ "fixes": [
+  "beat 0: the rule is spoken but the viewer sees only a hero screaming and a tray flying. Open on Zoe already blazing white in an xclose low shot, the lunch lady's welding mask melting, crash/sparkle sfx at 0, and the 'GLOW 7' sign at its biggest. Cut 'Past ten, you burn out' down to 'Past ten, you burn out.' said over a visible glow-meter bar that fills on screen.",
+  "beat 0: the opening is a wide top shot at w9 on tiny people. Replace it with a low shot looking up at Zoe's light flooding the ceiling, with every tray, cup and window reacting.",
+  "beat 1: 'Lunch. Mystery meat.' repeats setup the viewer already has. Delete it and open the beat on the eye roll, with Zoe's eyes in an xclose and the glow growing on every roll. This is narrated stillness (zoe:look, face changes only), so add a physical change on every line.",
+  "beat 2: 'Trays melted' is only a small plate_stack prop. Show a whole table of trays slumping into puddles, a lunch lady in a welding mask carrying a fire extinguisher, and the kids' faces lit up by the glow. This is the first real escalation, so make it big: the light should bend the walls or blow out a window.",
+  "beat 3: Theo walking into the beam is a quiet beat. Have Theo run in carrying a birthday cake or his favourite toy, so the viewer cares about him, then have the cake candles light up from the glow. Open on his face in an xclose with 'GLOW 1' popping above him, and have Zoe dive across the room to push him out. That gives the problem a personal cost by ~8 s.",
+  "beat 4: 'Eight rolls. Nine. I squeezed my eyes shut.' is a counting beat with nobody moving. Show Zoe and Theo's glow bars rising as the room shakes, Zoe pinching her own eyelids shut with both hands, and the lunch lady's welding mask cracking. Add a heartbeat thud sfx on each number for real suspense.",
+  "beat 5: the cut from cafeteria to school_hall loses the escalation, and 'His phone was charging off my glow' is a gadget the viewer can't read at a glance. Show a phone cable plugged into Zoe's glowing hand-shadow with a battery icon filling up (a battery sign 20% -> 100%). Make Dex's grin and his dare the first line, a two-second thing.",
+  "beat 6: the reveal 'stealing my light to win the talent show' is all talk. Add a physical complication: Dex's glowing phone lights the stage and the crowd cheers him. Zoe's glow flickers out as he steals it, so she can't roll anymore. That is a real unexpected reversal.",
+  "beat 7: the principal's lecture gives the plan a lull. Shorten it to a one-second shot and show Zoe angling a mirror or a shiny trophy so her beam bounces onto Dex before she rolls. A visible plan makes the climax a set-up payoff, not a surprise from nowhere.",
+  "beat 8: the climax is the best moment but is only a medium shot. Give it the biggest image in the video: an xclose low shot of Zoe's eye roll, a beam blasting across the hall, Dex flaring white and shrinking under a hard cut every second, crowd and principal blown backwards, a big whoosh and ding on the last word. Show the shrinking Dex stuck in the socket to land the nightlight line.",
+  "beat 9: three sentences of wind-down after the punchline lets viewers leave. Cut 'In this town, I roll my eyes once a night.' and end on the nightlight with a tiny scream or Dex's face on it ('He's my nightlight now.') as the very last word, with a cut at that word. For the loop, end with Zoe rolling her eyes at the night light and the glow flaring white into frame 0's flare, so the replay starts on the glow.",
+  "whole video: the second half only has one gag (glow). Add a small second running joke that pays off at the end, like the lunch lady's welding mask, and have her appear in the last frame wearing it on the school-hall stage so the ending has a callback."
+ ]
+}
