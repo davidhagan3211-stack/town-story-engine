@@ -1,0 +1,33 @@
+{
+  "title": "Never Yell DIBS",
+  "youtube_title": "In this town, if you yell dibs, it's stuck to you forever",
+  "youtube_description": "In this town, if you yell dibs, it's stuck to you forever.\n\n#roblox #robloxstory #shorts #dibs #funny",
+  "youtube_tags": [
+    "roblox",
+    "roblox story",
+    "roblox shorts",
+    "in this town",
+    "dibs",
+    "funny story",
+    "animation"
+  ],
+  "tiktok_caption": "Whatever you do, don't yell DIBS in this town 😳 #roblox #robloxstory #dibs #funny #storytime",
+  "review": {
+    "draft": 56,
+    "final": 53,
+    "verdict": "A stranger gets the gag in three seconds, then sees it repeat six times (pizza, chair, lamp, Ben, TV, cake), loses the thread on a late second rule and an unprepared Lily twist, and has no reason to replay."
+  },
+  "claude": {
+    "passes": [
+      "draft",
+      "critic",
+      "final",
+      "score"
+    ],
+    "turns": 34,
+    "minutes": 9.6,
+    "tokens": 3576688,
+    "output_tokens": 62097,
+    "cost_equiv_usd": 1.79
+  }
+}

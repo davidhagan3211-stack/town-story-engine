@@ -1,0 +1,5146 @@
+{
+ "standard": 2,
+ "belly": false,
+ "cast": {
+  "milo": "milo",
+  "tess": "tess",
+  "lily": "lily",
+  "mom": "mom",
+  "kai": "kai",
+  "zoe": "zoe",
+  "ben": "ben"
+ },
+ "cover": {
+  "text": "YELL DIBS, KEEP IT 😳",
+  "chars": [
+   {
+    "who": "milo",
+    "face": "scream",
+    "pose": "hands_on_head"
+   },
+   {
+    "who": "tess",
+    "face": "evil",
+    "pose": "arms_crossed"
+   }
+  ]
+ },
+ "beats": [
+  {
+   "text": "In this town, if you yell dibs, it's stuck to you forever.",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ],
+    "kai": [
+     -5.8,
+     1.6,
+     -40
+    ],
+    "zoe": [
+     5.8,
+     1.4,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": 0.35
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w5",
+     "face": "terror"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w7"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "fall",
+     "at": 0.55,
+     "direction": -1
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "fall",
+     "at": 0.6,
+     "direction": -1
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "kick": 0.35
+    },
+    {
+     "at": "w3",
+     "on": "milo",
+     "size": "xclose",
+     "height": "ground",
+     "az": -15,
+     "punch": "w5"
+    },
+    {
+     "at": "w7",
+     "on": "milo",
+     "size": "close",
+     "height": "ground",
+     "az": 30,
+     "kick": "w7"
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      0.0,
+      0.2,
+      5.3
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "medical_cabinet",
+     "name": "cabinet",
+     "pos": [
+      -2.4,
+      -0.9,
+      0.6
+     ],
+     "yaw": 20,
+     "scale": 0.9
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      0.0,
+      0.09999999999999998,
+      8.4
+     ],
+     "yaw": 90,
+     "scale": 0.95,
+     "show": 0.04999999999999999,
+     "path": [
+      [
+       0.04999999999999999,
+       11.0,
+       1.1,
+       210,
+       12.4,
+       -50
+      ],
+      [
+       0.35,
+       0.0,
+       0.09999999999999998,
+       90,
+       8.4,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "jungle_gym",
+     "name": "gym",
+     "pos": [
+      0.0,
+      -0.30000000000000004,
+      11.2
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "show": "w7-0.45",
+     "path": [
+      [
+       "w7-0.45",
+       -11.0,
+       0.7,
+       -120,
+       15.2,
+       50
+      ],
+      [
+       "w7",
+       0.0,
+       -0.30000000000000004,
+       0,
+       11.2,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      0.15,
+      1.22,
+      5.12
+     ],
+     "yaw": 0,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       0.15,
+       1.22,
+       0,
+       5.12,
+       90
+      ],
+      [
+       9,
+       0.15,
+       1.22,
+       0,
+       5.12,
+       90
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     0,
+     1.0
+    ],
+    [
+     "bodyfall",
+     0.55,
+     0.9
+    ],
+    [
+     "metal_heavy",
+     "w7",
+     0.9
+    ]
+   ]
+  },
+  {
+   "text": "Mom's dinner is in one minute, and I can't stop yelling dibs.",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ],
+    "ben": [
+     -7,
+     1.2,
+     -35
+    ],
+    "kai": [
+     6.5,
+     1.0,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w4"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w10",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w10",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w11+0.2",
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w11+0.2",
+     "face": "worried"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w10",
+     "pose": "cover",
+     "keep": true
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w10",
+     "face": "joy"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w10",
+     "pose": "point",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w4",
+     "on": "milo",
+     "size": "wide",
+     "height": "high",
+     "az": 20,
+     "punch": "w4"
+    },
+    {
+     "at": "w7",
+     "on": "milo",
+     "size": "xclose",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w10",
+     "on": "milo",
+     "size": "close",
+     "height": "ground",
+     "az": -15,
+     "kick": "w10"
+    }
+   ],
+   "props": [],
+   "life": [
+    2,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w4",
+     0.7
+    ],
+    [
+     "punch",
+     "w11+0.2",
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "MOM'S DINNER 1:00",
+     "pos": [
+      0,
+      -1.0,
+      6.9
+     ],
+     "show": "w1",
+     "color": "#ef4444",
+     "size": 0.9
+    }
+   ]
+  },
+  {
+   "text": "One pizza. \"Dibs!\" Splat!",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     -1.6,
+     0.5,
+     -10
+    ],
+    "tess": [
+     3.4,
+     0.3,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w2",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w3",
+     "face": "dizzy"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w3",
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w3",
+     "pose": "point",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:pizza",
+     "size": "close",
+     "height": "high",
+     "az": 10
+    },
+    {
+     "at": "w2",
+     "on": "milo",
+     "size": "xclose",
+     "height": "ground",
+     "az": 0,
+     "punch": "w3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "pizza_box_open",
+     "name": "pizza",
+     "pos": [
+      0.6,
+      1.6,
+      1.8
+     ],
+     "scale": 0.9,
+     "hide": "w2"
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -1.4,
+      1.25,
+      5.12
+     ],
+     "yaw": 10,
+     "scale": 0.62,
+     "show": "w2",
+     "path": [
+      [
+       "w2",
+       0.6,
+       1.8,
+       0,
+       2.2,
+       0
+      ],
+      [
+       "w3",
+       -1.32,
+       1.21,
+       10,
+       5.12,
+       90
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.8
+    ],
+    [
+     "punch",
+     "w3",
+     1.0
+    ]
+   ]
+  },
+  {
+   "text": "Tess held up a chair. \"Free chair!\" \"DIBS!\" Wham!",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     -1.6,
+     0.5,
+     -10
+    ],
+    "tess": [
+     3.6,
+     0.3,
+     30
+    ],
+    "kai": [
+     -8,
+     1.0,
+     -35
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w5",
+     "face": "love"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w8",
+     "face": "pain"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w8",
+     "face": "evil"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w8",
+     "pose": "point",
+     "keep": true
+    },
+    {
+     "who": "tess",
+     "do": "hop",
+     "at": "w8+0.3"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": "w8",
+     "face": "shock"
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": "w8",
+     "dx": -2
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": "w5",
+     "on": "tess",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    },
+    {
+     "at": "w7",
+     "on": "milo",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "punch": "w7"
+    },
+    {
+     "at": "w8",
+     "on": "milo",
+     "size": "wide",
+     "height": "ground",
+     "az": 25,
+     "kick": "w8"
+    },
+    {
+     "at": "w8+0.6",
+     "on": "tess",
+     "size": "close",
+     "height": "high",
+     "az": -10
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      -1.6,
+      0.2,
+      5.3
+     ],
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       3.6,
+       0.3,
+       0,
+       5.6,
+       0
+      ],
+      [
+       "w7",
+       3.6,
+       0.3,
+       0,
+       5.6,
+       0
+      ],
+      [
+       "w8",
+       -1.6,
+       0.2,
+       360,
+       5.3,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -1.32,
+      1.21,
+      5.12
+     ],
+     "yaw": -10,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       -1.32,
+       1.21,
+       -10,
+       5.12,
+       90
+      ],
+      [
+       9,
+       -1.32,
+       1.21,
+       -10,
+       5.12,
+       90
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w7",
+     0.8
+    ],
+    [
+     "wood_knock",
+     "w8",
+     1.0
+    ],
+    [
+     "bodyfall",
+     "w8",
+     0.7
+    ]
+   ]
+  },
+  {
+   "text": "Mom will cry if she sees this.",
+   "set": "dining_room",
+   "place": {
+    "mom": [
+     -0.8,
+     0.8,
+     0
+    ],
+    "lily": [
+     3.2,
+     1.2,
+     25
+    ]
+   },
+   "do": [
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": 0,
+     "pose": "ta-da",
+     "keep": true
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w2",
+     "face": "teary"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "sob"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w3",
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w3",
+     "face": "sus"
+    },
+    {
+     "who": "lily",
+     "do": "look",
+     "at": "w3",
+     "turn": 20
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "mom",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    },
+    {
+     "at": "w3",
+     "on": "mom",
+     "size": "xclose",
+     "height": "high",
+     "az": -10
+    },
+    {
+     "at": "w5",
+     "on": "lily",
+     "size": "close",
+     "height": "ground",
+     "az": 15
+    }
+   ],
+   "props": [
+    {
+     "prop": "cake",
+     "name": "cake",
+     "on": "dining_table",
+     "x": -1,
+     "scale": 0.8
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_question",
+     "w5",
+     0.6
+    ]
+   ],
+   "signs": [
+    {
+     "text": "0:40",
+     "pos": [
+      -4.4,
+      0,
+      6.6
+     ],
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 1.0
+    },
+    {
+     "text": "Bib?",
+     "pos": [
+      3.2,
+      1.2,
+      6.3
+     ],
+     "show": "w5",
+     "color": "#38bdf8",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "text": "A lamp! \"DIBS!\" Lights out.",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     -2.0,
+     0.5,
+     -10
+    ],
+    "tess": [
+     3.4,
+     0.3,
+     35
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "grin"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": 0,
+     "pose": "ta-da",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w2",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w2",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w3",
+     "face": "dizzy"
+    },
+    {
+     "who": "milo",
+     "do": "jump",
+     "at": "w3+0.25",
+     "dx": 1.0,
+     "height": 0.6
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w3+0.4",
+     "face": "shock"
+    },
+    {
+     "who": "tess",
+     "do": "shock",
+     "at": "w3+0.5"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "close",
+     "height": "ground",
+     "az": -10
+    },
+    {
+     "at": "w2",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 10,
+     "punch": "w3"
+    },
+    {
+     "at": "w3+0.35",
+     "on": [
+      "milo",
+      "tess"
+     ],
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      -2.0,
+      0.2,
+      5.3
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -1.72,
+      1.21,
+      5.12
+     ],
+     "yaw": -10,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       -1.72,
+       1.21,
+       -10,
+       5.12,
+       90
+      ],
+      [
+       9,
+       -1.72,
+       1.21,
+       -10,
+       5.12,
+       90
+      ]
+     ]
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      -2.0,
+      0.5,
+      8.3
+     ],
+     "scale": 1.2,
+     "path": [
+      [
+       0,
+       3.4,
+       0.6,
+       0,
+       8.6,
+       180
+      ],
+      [
+       "w2",
+       3.4,
+       0.6,
+       0,
+       8.6,
+       180
+      ],
+      [
+       "w3",
+       -2.0,
+       0.55,
+       0,
+       8.3,
+       180
+      ],
+      [
+       "w3+0.25",
+       -2.0,
+       0.55,
+       0,
+       8.3,
+       180
+      ],
+      [
+       "w3+0.9",
+       -1.0,
+       0.55,
+       0,
+       8.3,
+       180
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w2",
+     0.7
+    ],
+    [
+     "metal",
+     "w3",
+     1.0
+    ]
+   ],
+   "signs": [
+    {
+     "text": "0:30",
+     "pos": [
+      -6.0,
+      -1.0,
+      7.0
+     ],
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ],
+   "contacts": [
+    [
+     "milo",
+     "tess",
+     "w3",
+     "end"
+    ]
+   ]
+  },
+  {
+   "text": "Tess shoved Ben at me. \"Dibs!\" Sorry, Ben.",
+   "set": "school_hall",
+   "place": {
+    "milo": [
+     -1.8,
+     0.5,
+     -10
+    ],
+    "ben": [
+     3.2,
+     0.4,
+     40
+    ],
+    "tess": [
+     6.4,
+     0.3,
+     40
+    ],
+    "zoe": [
+     -9,
+     1.5,
+     -40
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "tess",
+     "do": "point",
+     "at": "w1",
+     "xy": [
+      -1.8,
+      0.5
+     ]
+    },
+    {
+     "who": "tess",
+     "do": "hop",
+     "at": "w5"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w1"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w2",
+     "face": "terror"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w5",
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w5",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "jump",
+     "at": "w5",
+     "dx": -6.9,
+     "dy": -1.9,
+     "height": 3.0
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w5+0.25",
+     "h": 4.2,
+     "dur": 0.3
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w6",
+     "face": "teary"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w6",
+     "face": "furious"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w6",
+     "face": "joy"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w6",
+     "pose": "point",
+     "keep": true
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w2",
+     "on": "ben",
+     "size": "close",
+     "height": "chest",
+     "az": -15
+    },
+    {
+     "at": "w5",
+     "on": "milo",
+     "size": "wide",
+     "height": "ground",
+     "az": -20,
+     "kick": "w5"
+    },
+    {
+     "at": "w6",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 25
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      -1.8,
+      0.2,
+      5.3
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      0.1,
+      -0.2,
+      3.9
+     ],
+     "yaw": 0,
+     "scale": 1.0
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -1.52,
+      1.21,
+      5.12
+     ],
+     "yaw": -10,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       -1.52,
+       1.21,
+       -10,
+       5.12,
+       90
+      ],
+      [
+       9,
+       -1.52,
+       1.21,
+       -10,
+       5.12,
+       90
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w5",
+     0.8
+    ],
+    [
+     "bodyfall",
+     "w5+0.5",
+     0.9
+    ]
+   ],
+   "contacts": [
+    [
+     "milo",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "tess",
+     0,
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "0:25",
+     "pos": [
+      -7,
+      -1.0,
+      7.0
+     ],
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Then a TV bigger than the door. Don't... do... it... \"DIBS!\"",
+   "set": "school_hall",
+   "place": {
+    "milo": [
+     -2.4,
+     0.5,
+     -15
+    ],
+    "tess": [
+     11.5,
+     2.2,
+     45
+    ],
+    "ben": [
+     -4.8,
+     -1.4,
+     0
+    ],
+    "zoe": [
+     1.6,
+     -2.2,
+     0
+    ],
+    "kai": [
+     -2.4,
+     -2.8,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": 0,
+     "pose": "ta-da",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w5",
+     "face": "love"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "cover",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w7",
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w8",
+     "face": "teary"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w9",
+     "face": "love"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w9",
+     "pose": "neutral"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w10",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w10",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "ben",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hands_on_head",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": "w10",
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "zoe",
+     "do": "pose",
+     "at": "w9",
+     "pose": "wave"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": "w10",
+     "face": "scream"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "kai",
+     "do": "pose",
+     "at": "w10",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w10",
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "hop",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "prop:TV",
+     "size": "medium",
+     "height": "ground",
+     "az": -10
+    },
+    {
+     "at": "w5",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": 20
+    },
+    {
+     "at": "w7",
+     "on": "milo",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0
+    },
+    {
+     "at": "w9",
+     "on": "milo",
+     "size": "xclose",
+     "height": "high",
+     "az": -20
+    },
+    {
+     "at": "w10",
+     "on": "milo",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "punch": "w10"
+    },
+    {
+     "at": "w10+0.3",
+     "on": "milo",
+     "size": "wide",
+     "height": "high",
+     "az": 15,
+     "kick": "w10+0.45"
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      -2.4,
+      0.2,
+      5.3
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      -0.5,
+      -0.2,
+      3.9
+     ],
+     "yaw": 0,
+     "scale": 1.0
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      -2.4,
+      0.1,
+      8.4
+     ],
+     "yaw": 90,
+     "scale": 0.95
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -2.06,
+      1.2,
+      5.12
+     ],
+     "yaw": -15,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       -2.06,
+       1.2,
+       -15,
+       5.12,
+       90
+      ],
+      [
+       9,
+       -2.06,
+       1.2,
+       -15,
+       5.12,
+       90
+      ]
+     ]
+    },
+    {
+     "prop": "console",
+     "name": "TV",
+     "pos": [
+      7.5,
+      -0.8,
+      0
+     ],
+     "scale": 1.8,
+     "path": [
+      [
+       0,
+       9.5,
+       -0.8,
+       0,
+       0,
+       0,
+       3.0
+      ],
+      [
+       "w3",
+       7.0,
+       -0.8,
+       0,
+       0,
+       0,
+       3.0
+      ],
+      [
+       "w10",
+       7.0,
+       -0.8,
+       0,
+       0,
+       0,
+       3.0
+      ],
+      [
+       "w10+0.45",
+       -2.4,
+       -2.1,
+       370,
+       2.4,
+       0,
+       1.8
+      ]
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "locker door",
+     "pos": [
+      3,
+      -4.5,
+      1
+     ],
+     "show": "w10+0.45",
+     "path": [
+      [
+       "w10+0.45",
+       2.0,
+       -5.0,
+       0,
+       3,
+       0
+      ],
+      [
+       "w10+1.2",
+       7.0,
+       1.5,
+       250,
+       0.3,
+       90
+      ]
+     ]
+    },
+    {
+     "prop": "door_leaf",
+     "name": "locker door two",
+     "pos": [
+      -7,
+      -4.5,
+      1
+     ],
+     "show": "w10+0.45",
+     "path": [
+      [
+       "w10+0.45",
+       -6.0,
+       -5.0,
+       0,
+       3.5,
+       0
+      ],
+      [
+       "w10+1.2",
+       -10.0,
+       1.5,
+       -220,
+       0.3,
+       90
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "wood_knock",
+     "w3",
+     0.6
+    ],
+    [
+     "whoosh",
+     "w10",
+     1.0
+    ],
+    [
+     "metal_heavy",
+     "w10+0.45",
+     1.0
+    ]
+   ],
+   "flying": {
+    "ben": 4.2,
+    "zoe": 6.0,
+    "kai": 7.0
+   },
+   "contacts": [
+    [
+     "milo",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "kai",
+     0,
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "0:20",
+     "pos": [
+      -8.5,
+      -1.0,
+      7.0
+     ],
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "text": "I crashed into dinner wearing half the school. Mom screamed.",
+   "set": "dining_room",
+   "place": {
+    "milo": [
+     -10,
+     0.8,
+     -90
+    ],
+    "ben": [
+     -12.4,
+     -1.1,
+     -90
+    ],
+    "zoe": [
+     -6.0,
+     -1.9,
+     -90
+    ],
+    "kai": [
+     -10,
+     -2.5,
+     -90
+    ],
+    "mom": [
+     6.0,
+     1.2,
+     40
+    ],
+    "lily": [
+     10.0,
+     1.6,
+     50
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.0,
+      0.8
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -3.4,
+      -1.1
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      3.0,
+      -1.9
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "at": 0,
+     "to": [
+      -1.0,
+      -2.5
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    },
+    {
+     "who": "milo",
+     "do": "turn",
+     "at": "w5",
+     "yaw": 0
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w8",
+     "face": "scream"
+    },
+    {
+     "who": "mom",
+     "do": "shock",
+     "at": "w8"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w9",
+     "pose": "cover",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w4",
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w8"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "wide",
+     "height": "ground",
+     "az": -50,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "milo",
+     "size": "wide",
+     "height": "high",
+     "az": -10,
+     "kick": "w5",
+     "world_az": true
+    },
+    {
+     "at": "w6",
+     "on": "milo",
+     "size": "close",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w8",
+     "on": "mom",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "punch": "w8"
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      -1.0,
+      0.5,
+      5.3
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       -10.0,
+       0.5,
+       0,
+       5.3,
+       0
+      ],
+      [
+       0.5,
+       -5.1,
+       0.5,
+       0,
+       5.3,
+       0
+      ],
+      [
+       1.05,
+       -1.0,
+       0.5,
+       0,
+       5.3,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      0.8999999999999999,
+      0.10000000000000009,
+      3.9
+     ],
+     "yaw": 0,
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -8.1,
+       0.10000000000000009,
+       0,
+       3.9,
+       0
+      ],
+      [
+       0.5,
+       -3.1999999999999997,
+       0.10000000000000009,
+       0,
+       3.9,
+       0
+      ],
+      [
+       1.05,
+       0.8999999999999999,
+       0.10000000000000009,
+       0,
+       3.9,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      -1.0,
+      0.4,
+      8.4
+     ],
+     "yaw": 90,
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       -10.0,
+       0.4,
+       90,
+       8.4,
+       0
+      ],
+      [
+       0.5,
+       -5.1,
+       0.4,
+       90,
+       8.4,
+       0
+      ],
+      [
+       1.05,
+       -1.0,
+       0.4,
+       90,
+       8.4,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "console",
+     "name": "TV",
+     "pos": [
+      -1.0,
+      -1.8,
+      2.4
+     ],
+     "yaw": 10,
+     "scale": 1.8,
+     "path": [
+      [
+       0,
+       -10.0,
+       -1.8,
+       10,
+       2.4,
+       0
+      ],
+      [
+       0.5,
+       -5.1,
+       -1.8,
+       10,
+       2.4,
+       0
+      ],
+      [
+       1.05,
+       -1.0,
+       -1.8,
+       10,
+       2.4,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "medical_cabinet",
+     "name": "cabinet",
+     "pos": [
+      -3.4,
+      -0.5999999999999999,
+      0.6
+     ],
+     "yaw": 20,
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       -12.4,
+       -0.5999999999999999,
+       20,
+       0.6,
+       0
+      ],
+      [
+       0.5,
+       -7.5,
+       -0.5999999999999999,
+       20,
+       0.6,
+       0
+      ],
+      [
+       1.05,
+       -3.4,
+       -0.5999999999999999,
+       20,
+       0.6,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "jungle_gym",
+     "name": "gym",
+     "pos": [
+      -1.0,
+      0.0,
+      11.2
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       -10.0,
+       0.0,
+       0,
+       11.2,
+       0
+      ],
+      [
+       0.5,
+       -5.1,
+       0.0,
+       0,
+       11.2,
+       0
+      ],
+      [
+       1.05,
+       -1.0,
+       0.0,
+       0,
+       11.2,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -0.85,
+      1.52,
+      5.12
+     ],
+     "yaw": 0,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       -9.85,
+       1.52,
+       0,
+       5.12,
+       90
+      ],
+      [
+       0.5,
+       -4.95,
+       1.52,
+       0,
+       5.12,
+       90
+      ],
+      [
+       1.05,
+       -0.85,
+       1.52,
+       0,
+       5.12,
+       90
+      ]
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "plates",
+     "on": "dining_table",
+     "x": -2,
+     "hide": "w3"
+    },
+    {
+     "prop": "plate_stack",
+     "name": "flying plates",
+     "pos": [
+      -2,
+      -5,
+      3.1
+     ],
+     "show": "w3",
+     "path": [
+      [
+       "w3",
+       -2,
+       -5,
+       0,
+       3.1,
+       0
+      ],
+      [
+       "w3+0.4",
+       1.5,
+       -2.0,
+       200,
+       8.0,
+       160
+      ],
+      [
+       "w3+0.9",
+       4.5,
+       2.5,
+       400,
+       0,
+       360
+      ]
+     ]
+    },
+    {
+     "prop": "plate_stack",
+     "name": "flying plates two",
+     "pos": [
+      -4,
+      -5,
+      3.1
+     ],
+     "show": "w3",
+     "path": [
+      [
+       "w3",
+       -4,
+       -5,
+       0,
+       3.1,
+       0
+      ],
+      [
+       "w3+0.4",
+       -6.0,
+       -1.0,
+       -200,
+       7.0,
+       -160
+      ],
+      [
+       "w3+0.9",
+       -7.0,
+       3.0,
+       -400,
+       0,
+       -360
+      ]
+     ]
+    },
+    {
+     "prop": "plates_broken",
+     "name": "broken plates",
+     "pos": [
+      4.0,
+      2.6,
+      0
+     ],
+     "show": "w3+0.9"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "bodyfall",
+     "w3",
+     1.0
+    ],
+    [
+     "plate",
+     "w3+0.9",
+     1.0
+    ]
+   ],
+   "flying": {
+    "ben": 4.2,
+    "zoe": 6.0,
+    "kai": 7.0
+   },
+   "contacts": [
+    [
+     "milo",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "kai",
+     0,
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "0:10",
+     "pos": [
+      6.0,
+      -1.0,
+      7.4
+     ],
+     "show": "w4",
+     "color": "#ef4444",
+     "size": 1.0
+    },
+    {
+     "text": "Dib...?",
+     "pos": [
+      10.0,
+      1.6,
+      6.3
+     ],
+     "show": "w4",
+     "color": "#38bdf8",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Tess grabbed Mom's cake. \"Want it?\"",
+   "set": "dining_room",
+   "place": {
+    "milo": [
+     -1.0,
+     0.8,
+     -25
+    ],
+    "tess": [
+     2.8,
+     1.6,
+     55
+    ],
+    "mom": [
+     -7.0,
+     1.6,
+     -40
+    ],
+    "lily": [
+     7.5,
+     1.6,
+     45
+    ],
+    "ben": [
+     -3.4,
+     -1.0999999999999999,
+     0
+    ],
+    "zoe": [
+     3.0,
+     -1.9000000000000001,
+     0
+    ],
+    "kai": [
+     -1.0,
+     -2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": 0,
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w4",
+     "face": "love"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": "w5",
+     "turn": -15
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "terror"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w2",
+     "pose": "hands_on_head",
+     "keep": true
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "happy"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w4"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "close",
+     "height": "ground",
+     "az": -20
+    },
+    {
+     "at": "w2",
+     "on": "mom",
+     "size": "medium",
+     "height": "high",
+     "az": 15
+    },
+    {
+     "at": "w4",
+     "on": "milo",
+     "size": "xclose",
+     "height": "chest",
+     "az": 0,
+     "punch": "w4"
+    },
+    {
+     "at": "w5",
+     "on": "prop:cake",
+     "size": "close",
+     "height": "chest",
+     "az": 15
+    }
+   ],
+   "props": [
+    {
+     "prop": "jungle_gym",
+     "name": "gym",
+     "pos": [
+      -5.5,
+      0.0,
+      11.2
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       -1.0,
+       0.0,
+       0,
+       11.2,
+       0
+      ],
+      [
+       "w3",
+       -5.5,
+       0.0,
+       0,
+       10.7,
+       0
+      ],
+      [
+       "w5",
+       -3.6999999999999997,
+       0.0,
+       0,
+       11.2,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      -4.0,
+      0.4,
+      8.4
+     ],
+     "yaw": 90,
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       -1.0,
+       0.4,
+       90,
+       8.4,
+       0
+      ],
+      [
+       "w3",
+       -4.0,
+       0.4,
+       90,
+       7.9,
+       0
+      ],
+      [
+       "w5",
+       -2.8,
+       0.4,
+       90,
+       8.4,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      -1.8,
+      0.5,
+      5.3
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       -1.0,
+       0.5,
+       0,
+       5.3,
+       0
+      ],
+      [
+       "w3",
+       -1.8,
+       0.5,
+       0,
+       4.8,
+       0
+      ],
+      [
+       "w5",
+       -1.48,
+       0.5,
+       0,
+       5.3,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      0.9,
+      0.1,
+      3.9
+     ],
+     "yaw": 0,
+     "scale": 1.0
+    },
+    {
+     "prop": "console",
+     "name": "TV",
+     "pos": [
+      -1.0,
+      -1.8,
+      2.4
+     ],
+     "yaw": 10,
+     "scale": 1.8
+    },
+    {
+     "prop": "medical_cabinet",
+     "name": "cabinet",
+     "pos": [
+      -3.4,
+      -0.6,
+      0.6
+     ],
+     "yaw": 20,
+     "scale": 0.9
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -0.55,
+      1.45,
+      5.12
+     ],
+     "yaw": -25,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       -0.55,
+       1.45,
+       -25,
+       5.12,
+       90
+      ],
+      [
+       9,
+       -0.55,
+       1.45,
+       -25,
+       5.12,
+       90
+      ]
+     ]
+    },
+    {
+     "prop": "cake",
+     "name": "cake",
+     "pos": [
+      0.9,
+      1.9,
+      2.6
+     ],
+     "scale": 0.45
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_error",
+     "w4",
+     0.7
+    ]
+   ],
+   "flying": {
+    "ben": 4.2,
+    "zoe": 6.0,
+    "kai": 7.0
+   },
+   "contacts": [
+    [
+     "milo",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "kai",
+     "tess",
+     0,
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "0:05",
+     "pos": [
+      5.0,
+      -1.0,
+      7.4
+     ],
+     "show": "w0",
+     "color": "#ef4444",
+     "size": 1.0
+    }
+   ]
+  },
+  {
+   "text": "\"DIBS!\" We all fell. Mom burst into tears.",
+   "set": "dining_room",
+   "place": {
+    "milo": [
+     -1.0,
+     0.8,
+     -10
+    ],
+    "tess": [
+     5.0,
+     1.6,
+     45
+    ],
+    "mom": [
+     -7.0,
+     1.6,
+     -40
+    ],
+    "lily": [
+     9.0,
+     1.6,
+     45
+    ],
+    "ben": [
+     -3.4,
+     -1.0999999999999999,
+     0
+    ],
+    "zoe": [
+     3.0,
+     -1.9000000000000001,
+     0
+    ],
+    "kai": [
+     -1.0,
+     -2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "sink",
+     "at": "w0+0.2",
+     "to": 1.6,
+     "dur": 0.25
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w1",
+     "face": "dizzy"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w6",
+     "face": "teary"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "shock"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w5",
+     "face": "cry"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w7",
+     "face": "sob"
+    },
+    {
+     "who": "mom",
+     "do": "pose",
+     "at": "w5",
+     "pose": "hands_on_face",
+     "keep": true
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w1",
+     "pose": "ta-da",
+     "keep": true
+    },
+    {
+     "who": "tess",
+     "do": "hop",
+     "at": "w3"
+    },
+    {
+     "who": "ben",
+     "do": "fly",
+     "at": "w0+0.2",
+     "h": 2.6,
+     "dur": 0.25
+    },
+    {
+     "who": "zoe",
+     "do": "fly",
+     "at": "w0+0.2",
+     "h": 4.2,
+     "dur": 0.25
+    },
+    {
+     "who": "kai",
+     "do": "fly",
+     "at": "w0+0.2",
+     "h": 5.2,
+     "dur": 0.25
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "pain"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "dizzy"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "milo",
+     "size": "close",
+     "height": "ground",
+     "az": 5,
+     "kick": "w0+0.2"
+    },
+    {
+     "at": "w1",
+     "on": "milo",
+     "size": "wide",
+     "height": "high",
+     "az": -15,
+     "kick": "w3"
+    },
+    {
+     "at": "w4",
+     "on": "mom",
+     "size": "xclose",
+     "height": "chest",
+     "az": 10,
+     "punch": "w5"
+    },
+    {
+     "at": "w6",
+     "on": "milo",
+     "size": "xclose",
+     "height": "chest",
+     "az": -10
+    }
+   ],
+   "props": [
+    {
+     "prop": "jungle_gym",
+     "name": "gym",
+     "pos": [
+      -4.5,
+      0.0,
+      6.2
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       "w0",
+       -1.0,
+       0.0,
+       0,
+       11.2,
+       0
+      ],
+      [
+       "w0+0.45",
+       -4.5,
+       0.0,
+       0,
+       6.2,
+       35
+      ]
+     ]
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      -3.0,
+      0.4,
+      5.4
+     ],
+     "yaw": 90,
+     "scale": 0.95,
+     "path": [
+      [
+       "w0",
+       -1.0,
+       0.4,
+       90,
+       8.4,
+       0
+      ],
+      [
+       "w0+0.45",
+       -3.0,
+       0.4,
+       90,
+       5.4,
+       20
+      ]
+     ]
+    },
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      -1.0,
+      0.5,
+      3.7
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       "w0",
+       -1.0,
+       0.5,
+       0,
+       5.3,
+       0
+      ],
+      [
+       "w0+0.45",
+       -1.0,
+       0.5,
+       0,
+       3.7,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      0.8999999999999999,
+      0.10000000000000009,
+      2.3
+     ],
+     "yaw": 0,
+     "scale": 1.0,
+     "path": [
+      [
+       "w0",
+       0.8999999999999999,
+       0.10000000000000009,
+       0,
+       3.9,
+       0
+      ],
+      [
+       "w0+0.45",
+       0.8999999999999999,
+       0.10000000000000009,
+       0,
+       2.3,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "console",
+     "name": "TV",
+     "pos": [
+      -1.0,
+      -1.8,
+      0.8
+     ],
+     "yaw": 10,
+     "scale": 1.8,
+     "path": [
+      [
+       "w0",
+       -1.0,
+       -1.8,
+       10,
+       2.4,
+       0
+      ],
+      [
+       "w0+0.45",
+       -1.0,
+       -1.8,
+       10,
+       0.8,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "medical_cabinet",
+     "name": "cabinet",
+     "pos": [
+      -3.4,
+      -0.5999999999999999,
+      0
+     ],
+     "yaw": 20,
+     "scale": 0.9,
+     "path": [
+      [
+       "w0",
+       -3.4,
+       -0.5999999999999999,
+       20,
+       0.6,
+       0
+      ],
+      [
+       "w0+0.45",
+       -3.4,
+       -0.5999999999999999,
+       20,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -0.72,
+      1.51,
+      3.52
+     ],
+     "yaw": -10,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       -0.72,
+       1.51,
+       -10,
+       3.52,
+       90
+      ],
+      [
+       9,
+       -0.72,
+       1.51,
+       -10,
+       3.52,
+       90
+      ]
+     ]
+    },
+    {
+     "prop": "cake",
+     "name": "cake",
+     "pos": [
+      -1.0,
+      0.9,
+      3.6
+     ],
+     "scale": 0.4,
+     "path": [
+      [
+       0,
+       0.9,
+       1.9,
+       0,
+       2.6,
+       0
+      ],
+      [
+       "w0+0.2",
+       -0.2,
+       1.4,
+       0,
+       6.0,
+       0
+      ],
+      [
+       "w0+0.5",
+       -1.0,
+       0.9,
+       0,
+       3.6,
+       0
+      ]
+     ]
+    },
+    {
+     "pos": [
+      -7.4,
+      1.6,
+      5.2
+     ],
+     "size": [
+      0.9,
+      0.9,
+      0.28
+     ],
+     "color": "#f9a8d4"
+    },
+    {
+     "pos": [
+      -6.8,
+      1.9,
+      5.3
+     ],
+     "size": [
+      0.5,
+      0.5,
+      0.26
+     ],
+     "color": "#f8fafc"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "metal_heavy",
+     "w0+0.2",
+     1.0
+    ],
+    [
+     "bodyfall",
+     "w0+0.45",
+     1.0
+    ],
+    [
+     "punch",
+     "w0+0.5",
+     0.8
+    ]
+   ],
+   "flying": {
+    "ben": 4.2,
+    "zoe": 6.0,
+    "kai": 7.0
+   },
+   "contacts": [
+    [
+     "milo",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "kai",
+     0,
+     "end"
+    ]
+   ]
+  },
+  {
+   "text": "\"Only a bigger dibs can steal it!\" sang Tess, grabbing Mom's presents.",
+   "set": "dining_room",
+   "place": {
+    "milo": [
+     -1.0,
+     0.8,
+     -15,
+     1.6
+    ],
+    "tess": [
+     5.0,
+     1.4,
+     35
+    ],
+    "mom": [
+     -7.5,
+     1.6,
+     -40
+    ],
+    "lily": [
+     -12,
+     2.2,
+     -50
+    ],
+    "ben": [
+     -3.4,
+     -1.0999999999999999,
+     0
+    ],
+    "zoe": [
+     3.0,
+     -1.9000000000000001,
+     0
+    ],
+    "kai": [
+     -1.0,
+     -2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "evil"
+    },
+    {
+     "who": "tess",
+     "do": "point",
+     "at": 0,
+     "xy": [
+      -1,
+      0.8
+     ]
+    },
+    {
+     "who": "tess",
+     "do": "pose",
+     "at": "w8",
+     "pose": "hold_forward",
+     "keep": true
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w8",
+     "face": "joy"
+    },
+    {
+     "who": "tess",
+     "do": "turn",
+     "at": "w10",
+     "yaw": -30
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "sob"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "furious"
+    },
+    {
+     "who": "ben",
+     "do": "shock",
+     "at": "w3"
+    },
+    {
+     "who": "zoe",
+     "do": "face",
+     "at": 0,
+     "face": "angry"
+    },
+    {
+     "who": "kai",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w5",
+     "face": "angry"
+    },
+    {
+     "who": "lily",
+     "do": "hop",
+     "at": "w10"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "tess",
+     "size": "close",
+     "height": "ground",
+     "az": -15
+    },
+    {
+     "at": "w4",
+     "on": "milo",
+     "size": "medium",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w8",
+     "on": "tess",
+     "size": "medium",
+     "height": "high",
+     "az": 15
+    },
+    {
+     "at": "w10",
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": 10
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      -1.0,
+      0.5,
+      3.7
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      0.9,
+      0.1,
+      2.3
+     ],
+     "yaw": 0,
+     "scale": 1.0
+    },
+    {
+     "prop": "console",
+     "name": "TV",
+     "pos": [
+      -1.0,
+      -1.8,
+      0.8
+     ],
+     "yaw": 10,
+     "scale": 1.8
+    },
+    {
+     "prop": "medical_cabinet",
+     "name": "cabinet",
+     "pos": [
+      -3.4,
+      -0.6,
+      0
+     ],
+     "yaw": 20,
+     "scale": 0.9
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      -3.0,
+      0.4,
+      5.4
+     ],
+     "yaw": 90,
+     "scale": 0.95
+    },
+    {
+     "prop": "jungle_gym",
+     "name": "gym",
+     "pos": [
+      -4.5,
+      0.0,
+      6.2
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -0.66,
+      1.5,
+      3.52
+     ],
+     "yaw": -15,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       -0.66,
+       1.5,
+       -15,
+       3.52,
+       90
+      ],
+      [
+       9,
+       -0.66,
+       1.5,
+       -15,
+       3.52,
+       90
+      ]
+     ]
+    },
+    {
+     "prop": "cake",
+     "name": "cake",
+     "pos": [
+      -1.0,
+      0.9,
+      3.6
+     ],
+     "scale": 0.4
+    },
+    {
+     "pos": [
+      4.5,
+      2.7,
+      2.0
+     ],
+     "size": [
+      1.0,
+      0.9,
+      0.9
+     ],
+     "color": "#ef4444"
+    },
+    {
+     "pos": [
+      4.5,
+      2.72,
+      2.02
+     ],
+     "size": [
+      0.16,
+      0.94,
+      0.92
+     ],
+     "color": "#fde047"
+    },
+    {
+     "pos": [
+      5.6,
+      2.7,
+      2.0
+     ],
+     "size": [
+      1.0,
+      0.9,
+      0.9
+     ],
+     "color": "#3b82f6"
+    },
+    {
+     "pos": [
+      5.6,
+      2.72,
+      2.02
+     ],
+     "size": [
+      0.16,
+      0.94,
+      0.92
+     ],
+     "color": "#fde047"
+    },
+    {
+     "pos": [
+      5.0,
+      2.7,
+      2.95
+     ],
+     "size": [
+      1.0,
+      0.9,
+      0.9
+     ],
+     "color": "#22c55e"
+    },
+    {
+     "pos": [
+      5.0,
+      2.72,
+      2.97
+     ],
+     "size": [
+      0.16,
+      0.94,
+      0.92
+     ],
+     "color": "#fde047"
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "ui_pop",
+     "w8",
+     0.7
+    ]
+   ],
+   "flying": {
+    "ben": 2.6,
+    "zoe": 4.2,
+    "kai": 5.2
+   },
+   "contacts": [
+    [
+     "milo",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "kai",
+     0,
+     "end"
+    ]
+   ],
+   "signs": [
+    {
+     "text": "Di... di...",
+     "pos": [
+      -12,
+      2.2,
+      6.4
+     ],
+     "show": "w5",
+     "color": "#38bdf8",
+     "size": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Then my sister Lily finally got it. \"DIBS ON MILO!\"",
+   "set": "dining_room",
+   "place": {
+    "milo": [
+     -1.0,
+     0.8,
+     -15,
+     1.6
+    ],
+    "tess": [
+     -4.6,
+     1.5,
+     0
+    ],
+    "lily": [
+     -8,
+     1.4,
+     -35
+    ],
+    "mom": [
+     8.0,
+     1.6,
+     40
+    ],
+    "ben": [
+     -3.4,
+     -1.0999999999999999,
+     0
+    ],
+    "zoe": [
+     3.0,
+     -1.9000000000000001,
+     0
+    ],
+    "kai": [
+     -1.0,
+     -2.5,
+     0
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "sus"
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w6",
+     "face": "furious"
+    },
+    {
+     "who": "lily",
+     "do": "jump",
+     "at": "w7",
+     "height": 1.8
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w8",
+     "face": "scream"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w8",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w6",
+     "face": "shock"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w8",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "sink",
+     "at": "w8",
+     "to": 0,
+     "dur": 0.3
+    },
+    {
+     "who": "milo",
+     "do": "jump",
+     "at": "w8+0.1",
+     "dx": -7.0,
+     "dy": 0.6,
+     "height": 2.5
+    },
+    {
+     "who": "milo",
+     "do": "fly",
+     "at": "w9+0.3",
+     "h": 4.8,
+     "dur": 0.25
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "smug"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": "w9",
+     "face": "scream"
+    },
+    {
+     "who": "tess",
+     "do": "fall",
+     "at": "w9+0.3",
+     "direction": -1
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": "w9",
+     "face": "shock"
+    },
+    {
+     "who": "ben",
+     "do": "jump",
+     "at": "w8+0.1",
+     "dx": -7.0,
+     "dy": 0.6
+    },
+    {
+     "who": "zoe",
+     "do": "jump",
+     "at": "w8+0.1",
+     "dx": -7.0,
+     "dy": 0.6
+    },
+    {
+     "who": "kai",
+     "do": "jump",
+     "at": "w8+0.1",
+     "dx": -7.0,
+     "dy": 0.6
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "ground",
+     "az": 10
+    },
+    {
+     "at": "w6",
+     "on": "lily",
+     "size": "xclose",
+     "height": "chest",
+     "az": -5
+    },
+    {
+     "at": "w8",
+     "on": "lily",
+     "size": "medium",
+     "height": "ground",
+     "az": 15,
+     "punch": "w8"
+    },
+    {
+     "at": "w9",
+     "on": "tess",
+     "size": "wide",
+     "height": "high",
+     "az": 10,
+     "kick": "w9+0.3"
+    },
+    {
+     "at": "w9+0.8",
+     "on": "milo",
+     "size": "wide",
+     "height": "ground",
+     "az": -15
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      -8.0,
+      1.0999999999999999,
+      10.1
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       "w8",
+       -1.0,
+       0.5,
+       0,
+       3.6999999999999997,
+       0
+      ],
+      [
+       "w9+0.5",
+       -8.0,
+       1.0999999999999999,
+       0,
+       10.1,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      -6.1,
+      0.7,
+      8.7
+     ],
+     "yaw": 0,
+     "scale": 1.0,
+     "path": [
+      [
+       "w8",
+       0.8999999999999999,
+       0.10000000000000009,
+       0,
+       2.3,
+       0
+      ],
+      [
+       "w9+0.5",
+       -6.1,
+       0.7,
+       0,
+       8.7,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "console",
+     "name": "TV",
+     "pos": [
+      -8.0,
+      -1.2000000000000002,
+      7.199999999999999
+     ],
+     "yaw": 10,
+     "scale": 1.8,
+     "path": [
+      [
+       "w8",
+       -1.0,
+       -1.8,
+       10,
+       0.7999999999999998,
+       0
+      ],
+      [
+       "w9+0.5",
+       -8.0,
+       -1.2000000000000002,
+       10,
+       7.199999999999999,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "medical_cabinet",
+     "name": "cabinet",
+     "pos": [
+      -10.4,
+      0.0,
+      5.3999999999999995
+     ],
+     "yaw": 20,
+     "scale": 0.9,
+     "path": [
+      [
+       "w8",
+       -3.4,
+       -0.5999999999999999,
+       20,
+       0,
+       0
+      ],
+      [
+       "w9+0.5",
+       -10.4,
+       0.0,
+       20,
+       5.3999999999999995,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      -8.0,
+      0.9999999999999999,
+      13.2
+     ],
+     "yaw": 90,
+     "scale": 0.95,
+     "path": [
+      [
+       "w8",
+       -1.0,
+       0.4,
+       90,
+       5.4,
+       0
+      ],
+      [
+       "w9+0.5",
+       -8.0,
+       0.9999999999999999,
+       90,
+       13.2,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "jungle_gym",
+     "name": "gym",
+     "pos": [
+      -8.0,
+      0.5999999999999999,
+      16.0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       "w8",
+       -1.0,
+       0.0,
+       0,
+       6.199999999999999,
+       0
+      ],
+      [
+       "w9+0.5",
+       -8.0,
+       0.5999999999999999,
+       0,
+       16.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      -7.66,
+      2.1,
+      9.92
+     ],
+     "yaw": -15,
+     "scale": 0.62,
+     "path": [
+      [
+       "w8",
+       -0.66,
+       1.5,
+       -15,
+       3.52,
+       90
+      ],
+      [
+       "w9+0.5",
+       -7.66,
+       2.1,
+       -15,
+       9.92,
+       90
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "sparkle",
+     "w8",
+     1.0
+    ],
+    [
+     "whoosh",
+     "w8+0.1",
+     1.0
+    ],
+    [
+     "bodyfall",
+     "w9+0.3",
+     1.0
+    ]
+   ],
+   "flying": {
+    "ben": 2.6,
+    "zoe": 4.2,
+    "kai": 5.2
+   },
+   "contacts": [
+    [
+     "milo",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "kai",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "kai",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "tess",
+     "lily",
+     0,
+     "end"
+    ]
+   ]
+  },
+  {
+   "text": "Now I belong to a three-year-old.",
+   "set": "dining_room",
+   "place": {
+    "lily": [
+     -4,
+     0.8,
+     -90
+    ],
+    "milo": [
+     -4,
+     0.8,
+     -90
+    ],
+    "ben": [
+     -6.4,
+     -1.1,
+     -90
+    ],
+    "zoe": [
+     0,
+     -1.9,
+     -90
+    ],
+    "kai": [
+     -4,
+     -2.5,
+     -90
+    ],
+    "tess": [
+     -7.5,
+     -1.0,
+     -90
+    ],
+    "mom": [
+     8.0,
+     1.6,
+     40
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": 0,
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "lily",
+     "do": "walk",
+     "at": 0.05,
+     "to": [
+      2.0,
+      0.8
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "walk",
+     "at": 0.05,
+     "to": [
+      2.0,
+      0.8
+     ]
+    },
+    {
+     "who": "ben",
+     "do": "walk",
+     "at": 0.05,
+     "to": [
+      -0.4,
+      -1.1
+     ]
+    },
+    {
+     "who": "zoe",
+     "do": "walk",
+     "at": 0.05,
+     "to": [
+      6.0,
+      -1.9
+     ]
+    },
+    {
+     "who": "kai",
+     "do": "walk",
+     "at": 0.05,
+     "to": [
+      2.0,
+      -2.5
+     ]
+    },
+    {
+     "who": "tess",
+     "do": "walk",
+     "at": 0.05,
+     "to": [
+      -1.5,
+      -1.0
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "teary"
+    },
+    {
+     "who": "tess",
+     "do": "face",
+     "at": 0,
+     "face": "scream"
+    },
+    {
+     "who": "ben",
+     "do": "face",
+     "at": 0,
+     "face": "cry"
+    },
+    {
+     "who": "mom",
+     "do": "face",
+     "at": 0,
+     "face": "joy"
+    },
+    {
+     "who": "mom",
+     "do": "point",
+     "at": "w3",
+     "xy": [
+      -2,
+      0
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w4",
+     "face": "dizzy"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "medium",
+     "height": "ground",
+     "az": -75,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "at": "w3",
+     "on": "milo",
+     "size": "close",
+     "height": "chest",
+     "az": -40,
+     "follow": true,
+     "world_az": true
+    },
+    {
+     "at": "w5",
+     "on": "mom",
+     "size": "close",
+     "height": "ground",
+     "az": -10
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      2.0,
+      0.5,
+      10.1
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       -4.0,
+       0.5,
+       0,
+       10.1,
+       0
+      ],
+      [
+       0.3,
+       -1.7,
+       0.5,
+       0,
+       10.1,
+       0
+      ],
+      [
+       0.65,
+       2.0,
+       0.5,
+       0,
+       10.1,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "lamp",
+     "name": "lamp",
+     "pos": [
+      3.9,
+      0.10000000000000009,
+      8.7
+     ],
+     "yaw": 0,
+     "scale": 1.0,
+     "path": [
+      [
+       0,
+       -2.1,
+       0.10000000000000009,
+       0,
+       8.7,
+       0
+      ],
+      [
+       0.3,
+       0.19999999999999996,
+       0.10000000000000009,
+       0,
+       8.7,
+       0
+      ],
+      [
+       0.65,
+       3.9,
+       0.10000000000000009,
+       0,
+       8.7,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      2.0,
+      0.4,
+      13.2
+     ],
+     "yaw": 90,
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       -4.0,
+       0.4,
+       90,
+       13.2,
+       0
+      ],
+      [
+       0.3,
+       -1.7,
+       0.4,
+       90,
+       13.2,
+       0
+      ],
+      [
+       0.65,
+       2.0,
+       0.4,
+       90,
+       13.2,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "console",
+     "name": "TV",
+     "pos": [
+      2.0,
+      -1.8,
+      7.199999999999999
+     ],
+     "yaw": 10,
+     "scale": 1.8,
+     "path": [
+      [
+       0,
+       -4.0,
+       -1.8,
+       10,
+       7.199999999999999,
+       0
+      ],
+      [
+       0.3,
+       -1.7,
+       -1.8,
+       10,
+       7.199999999999999,
+       0
+      ],
+      [
+       0.65,
+       2.0,
+       -1.8,
+       10,
+       7.199999999999999,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "medical_cabinet",
+     "name": "cabinet",
+     "pos": [
+      -0.3999999999999999,
+      -0.5999999999999999,
+      5.3999999999999995
+     ],
+     "yaw": 20,
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       -6.4,
+       -0.5999999999999999,
+       20,
+       5.3999999999999995,
+       0
+      ],
+      [
+       0.3,
+       -4.1,
+       -0.5999999999999999,
+       20,
+       5.3999999999999995,
+       0
+      ],
+      [
+       0.65,
+       -0.3999999999999999,
+       -0.5999999999999999,
+       20,
+       5.3999999999999995,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "jungle_gym",
+     "name": "gym",
+     "pos": [
+      2.0,
+      0.0,
+      16.0
+     ],
+     "yaw": 0,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       -4.0,
+       0.0,
+       0,
+       16.0,
+       0
+      ],
+      [
+       0.3,
+       -1.7,
+       0.0,
+       0,
+       16.0,
+       0
+      ],
+      [
+       0.65,
+       2.0,
+       0.0,
+       0,
+       16.0,
+       0
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      2.4,
+      1.48,
+      9.92
+     ],
+     "yaw": -20,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       -3.6,
+       1.48,
+       -20,
+       9.92,
+       90
+      ],
+      [
+       0.3,
+       -1.3,
+       1.48,
+       -20,
+       9.92,
+       90
+      ],
+      [
+       0.65,
+       2.4,
+       1.48,
+       -20,
+       9.92,
+       90
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "boing",
+     0,
+     0.8
+    ]
+   ],
+   "flying": {
+    "milo": 4.8,
+    "ben": 7.8,
+    "zoe": 9.6,
+    "kai": 10.6,
+    "tess": 3.0
+   },
+   "contacts": [
+    [
+     "milo",
+     "lily",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "milo",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "lily",
+     "ben",
+     0,
+     "end"
+    ],
+    [
+     "lily",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "lily",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "lily",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "zoe",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "ben",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "kai",
+     0,
+     "end"
+    ],
+    [
+     "zoe",
+     "tess",
+     0,
+     "end"
+    ],
+    [
+     "kai",
+     "tess",
+     0,
+     "end"
+    ]
+   ]
+  },
+  {
+   "text": "And she just saw a giant pizza. \"DIBS!\"",
+   "set": "cafeteria",
+   "place": {
+    "milo": [
+     0,
+     0.5,
+     0
+    ],
+    "lily": [
+     4.6,
+     1.8,
+     30
+    ]
+   },
+   "do": [
+    {
+     "who": "lily",
+     "do": "face",
+     "at": 0,
+     "face": "love"
+    },
+    {
+     "who": "lily",
+     "do": "point",
+     "at": "w2",
+     "xy": [
+      9,
+      -5
+     ]
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": 0,
+     "face": "worried"
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w4",
+     "face": "terror"
+    },
+    {
+     "who": "milo",
+     "do": "look",
+     "at": "w4",
+     "turn": -20
+    },
+    {
+     "who": "lily",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    },
+    {
+     "who": "lily",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "face",
+     "at": "w7",
+     "face": "scream"
+    },
+    {
+     "who": "milo",
+     "do": "pose",
+     "at": "w7",
+     "pose": "both_arms_up",
+     "keep": true
+    },
+    {
+     "who": "milo",
+     "do": "shock",
+     "at": "w7"
+    }
+   ],
+   "shots": [
+    {
+     "at": 0,
+     "on": "lily",
+     "size": "close",
+     "height": "chest",
+     "az": -10
+    },
+    {
+     "at": "w4",
+     "on": "prop:giant pizza",
+     "size": "wide",
+     "height": "high",
+     "az": 0
+    },
+    {
+     "at": "w7",
+     "on": "milo",
+     "size": "close",
+     "height": "ground",
+     "az": 10,
+     "kick": "w7+0.3"
+    }
+   ],
+   "props": [
+    {
+     "prop": "rocking_chair",
+     "name": "chair",
+     "pos": [
+      0.0,
+      0.2,
+      5.3
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "medical_cabinet",
+     "name": "cabinet",
+     "pos": [
+      -2.4,
+      -0.9,
+      0.6
+     ],
+     "yaw": 20,
+     "scale": 0.9
+    },
+    {
+     "prop": "bike",
+     "name": "bike",
+     "pos": [
+      0.0,
+      0.1,
+      8.4
+     ],
+     "yaw": 90,
+     "scale": 0.95
+    },
+    {
+     "prop": "jungle_gym",
+     "name": "gym",
+     "pos": [
+      0.0,
+      -0.3,
+      11.2
+     ],
+     "yaw": 0,
+     "scale": 0.8
+    },
+    {
+     "prop": "pizza_slice",
+     "name": "stuck slice",
+     "pos": [
+      0.15,
+      1.22,
+      5.12
+     ],
+     "yaw": 0,
+     "scale": 0.62,
+     "path": [
+      [
+       0,
+       0.15,
+       1.22,
+       0,
+       5.12,
+       90
+      ],
+      [
+       9,
+       0.15,
+       1.22,
+       0,
+       5.12,
+       90
+      ]
+     ]
+    },
+    {
+     "prop": "pizza_box_open",
+     "name": "giant pizza",
+     "pos": [
+      9,
+      -5,
+      3
+     ],
+     "scale": 4.0,
+     "path": [
+      [
+       0,
+       9,
+       -5,
+       0,
+       3,
+       0
+      ],
+      [
+       "w7+0.5",
+       9,
+       -5,
+       0,
+       3,
+       0
+      ],
+      [
+       "w7+0.95",
+       1.0,
+       3.5,
+       180,
+       4.0,
+       60
+      ]
+     ]
+    }
+   ],
+   "life": [
+    0,
+    0
+   ],
+   "sfx": [
+    [
+     "whoosh",
+     "w7",
+     1.0
+    ],
+    [
+     "metal_heavy",
+     "w7+0.9",
+     1.0
+    ]
+   ]
+  }
+ ]
+}

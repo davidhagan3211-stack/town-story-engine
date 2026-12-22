@@ -1,0 +1,38 @@
+{
+ "scores": {
+  "hook": 7,
+  "problem": 4,
+  "escalation": 6,
+  "complication": 5,
+  "climax": 5,
+  "reward": 5,
+  "rewatch": 6,
+  "camera": 7,
+  "acting": 6,
+  "comedy_pace": 5
+ },
+ "total": 56,
+ "verdict": "A stranger would stop for the stacked-furniture opening but likely drift by the third falling object, because the stakes arrive around 15 s, it's unclear whose 'Dibs!' is whose, and the late bigger-dibs rule and soft Lily ending need too much thinking to reward a replay.",
+ "fixes": [
+  "beat 0: at frame 0, have the bike slam onto an already towering chair-and-cabinet stack on Milo (xclose/close ground, metal crash at 0, Milo screaming), with the pizza slice visibly stuck to his forehead. Kai and Zoe get bowled over instead of just running off. No wide before 2 s.",
+  "beat 0: tighten the line to 'In this town, if you yell dibs, it's stuck to you forever.' It is one clear rule and is never re-explained.",
+  "beat 1: put the stakes here, by about 6 s: 'Mom's birthday dinner is in one minute, and I can't stop yelling dibs.' Show the DINNER 0:60 sign slamming in and Milo grabbing his mouth. This also explains why he keeps yelling and cuts the calm rewind to 'I only wanted the last pizza slice'.",
+  "beat 1: if the pizza origin stays, compress it to 'One pizza slice. \"Dibs!\" Splat!'. The slice must smack onto his face and stay there in every later shot, not sit in his hand.",
+  "beat 2: as written it sounds like Tess yells dibs, so the chair should stick to Tess. Change to 'Tess held up a chair. \"Free chair!\" \"DIBS!\" Wham!', with Milo's mouth clearly doing the yelling in an xclose before the hit. Tess cackles and points.",
+  "beat 3: move this line to beat 1. In its place, raise the stakes: 'If I show up like this, Mom will cry.' Show a close-up of Mom's photo or invitation and the sign dropping to 0:40. Keep the countdown visible in every later set (0:30, 0:20, 0:05).",
+  "beat 4: cut 'Don't say it, don't say it' to a half-second cheek-puffing xclose. The lamp should hit with a visible effect: its shade lands over Milo's head like a hat and he stumbles blind into Tess.",
+  "beat 5: replace the bike, which repeats the gag, with something that changes the game: 'A class hamster. \"Dibs!\" ...Then its whole class.' Or have the next dibs hit a person, such as Ben, who gets yanked onto the stack kicking and screaming and stays there in later shots.",
+  "beat 6: make the TV bigger than the door. Milo wedges in the hallway, the TV knocks lockers open, and Zoe and Kai are trapped behind the pile. Give it a real suspense hold: hands over mouth, hands slipping, xclose eyes, then 'DIBS!'.",
+  "beat 7: show 'half the school' literally, with Ben, Kai and Zoe stuck in the tower and flailing. Milo bursts through the dining room doorway, knocks the table over and sends plates flying. Mom screams and ducks. No line should play over Milo just standing.",
+  "beat 8: show Tess taunting with the cake inches from Milo's nose while the stack tips over Mom's head. 'Tess grabbed Mom's cake. \"Want it?\"' The sign reads 0:05.",
+  "beat 9: make this the biggest hit. The cake smashes onto Milo, the whole tower collapses on the dinner table, Mom gets frosted and starts crying, and Milo sees it (teary close-up). The candle stays lit on his head.",
+  "beat 10: cut the long new rule, which is explanation with nobody moving. Replace with a betrayal in action: 'Tess yelled, \"Dibs on his house!\"' and the roof or wall rips toward Tess. Or use at most 'Only a bigger dibs can steal it!' while Tess is loading Mom's presents into a wagon.",
+  "beat 10: set up Lily earlier. Show the little sister in beats 7 and 8 trying to say the word ('Bib... dib...') so her shout is a payoff and not a new character introduced late.",
+  "beat 11: 'Then Lily finally got it. \"DIBS ON MILO!\"' Milo and the entire tower are yanked across the room, bowling Tess over. Tess is swept into the pile, which gives a visible comeuppance.",
+  "beat 12: the rule says Milo sticks to Lily, not Lily to Milo. Change to 'Now I belong to a three-year-old.' and show tiny Lily carrying Milo, the whole tower and Tess over her head, running for the door. Cut 'Forever.' as wind-down.",
+  "beat 13: end bigger than one slice: 'And she just saw the pizza truck. \"DIBS!\"' The truck flies at the lens, Milo screams, and it cuts on impact with no frame after. The composition should match beat 0 (same angle and scream, stack on his head) so 'In this town, if you yell dibs' flows straight from it.",
+  "camera, beats 3, 7 and 12: replace the plain wides with a low shot up the swaying tower or an overhead with the tower filling the frame. Keep the wide only for the reveal of how big the pile has got.",
+  "acting, all beats: give every on-screen bystander an action on each dibs (dive, duck, point, laugh, film it, get dragged). Mom should visibly go from excited to horrified to crying to laughing at Tess's comeuppance.",
+  "word budget: these changes must not add length. Cut 'Then a bike', 'I covered my mouth', 'Tess laughed' and 'Forever' to stay at about 120-125 words."
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "scores": {
+  "hook": 6,
+  "problem": 5,
+  "escalation": 6,
+  "complication": 5,
+  "climax": 5,
+  "reward": 5,
+  "rewatch": 4,
+  "camera": 6,
+  "acting": 6,
+  "comedy_pace": 5
+ },
+ "total": 53,
+ "verdict": "A stranger gets the gag in three seconds, then sees it repeat six times (pizza, chair, lamp, Ben, TV, cake), loses the thread on a late second rule and an unprepared Lily twist, and has no reason to replay.",
+ "fixes": [
+  "beat 0: open on the shout, not an explanation. At frame 0 Milo is already under the chair, cabinet and bike while a jungle gym slams on top at 0.0 with metal_heavy. Use a low shot that fits the whole stack to the top of frame, because a close shot on Milo may crop the pile that is the hook. Have Kai and Zoe already diving at frame 0. First audio: '\"DIBS!\" In this town, that sticks to you till someone out-dibs you.'",
+  "beat 0: say the whole rule here, once, including the way out. 'Forever' at the start and 'only a bigger dibs can steal it' at beat 11 contradict each other and read as a cheat.",
+  "beat 0 -> beat 2: the cold open shows him already loaded, then 'One pizza' shows him empty, with nothing marking the rewind. Either add 'It started with one pizza.' with a whoosh, or keep the pile on him and only ever add to it.",
+  "beat 1: make the cost concrete and personal: 'It's Mom's birthday. Dinner's in one minute, and I'm carrying her present.' Show a fragile, clearly wrapped present (or a photo frame) in his hands, then keep it visible and cracking a little more with each hit. That gives the viewer something to lose instead of 'Mom will cry'.",
+  "beat 1: replace the small floating 1:00 and later countdown signs with one large clock in the same screen position in every shot. Add a tick sfx that speeds up from beat 8. Ticks and a big 0:10 make a deadline; small signs at x=-8 or x=10 are likely off frame.",
+  "beats 2-3: compress both into about 4 s ('Pizza. DIBS! Splat. \"Free chair!\" DIBS! Wham!'). The chair must knock Kai flat and smash a table, not just land on Milo.",
+  "beat 4: replace 'Mom will cry if she sees this' with action and a real set-up for Lily: 'Mom can't see me like this. Lily's still learning the word.' Lily says 'Di... di...' out loud, close up, pointing at Milo. A 'Bib?' sign sets up nothing.",
+  "beat 5: cut the lamp. It is the same gag, smaller than the chair, and 'Lights out' changes nothing that matters.",
+  "beat 6: keep Ben, as this is the first gag with a new idea (a person sticks). Add a laugh: Ben, upside down on Milo's head, deadpans 'I had plans.' in a xclose shot.",
+  "beat 7: put the suspense on his body. He clamps both hands over his mouth in xclose while the TV rolls closer, Tess peels one finger away, and hold half a second of silence before 'DIBS!'. Ben shakes his head frantically in the same frame.",
+  "beat 9: don't repeat 'want it?' then DIBS. Make it backfire: Milo bites a stuck pizza slice to gag himself, Tess tickles him, and the muffled 'mmDIBS!' takes Mom's cake with Mom still holding it, so Mom is stuck to him too.",
+  "beats 10-11: delete 'Only a bigger dibs can steal it' (a re-explanation that stalls the video). Turn Tess into a real betrayal with a motive: she out-dibs only Mom's present ('DIBS ON THE PRESENT!'), rips it off him and presents it to Mom as her own. That is the unpredicted complication, and it belongs around 25-35 s, so move it ahead of the TV.",
+  "climax (beats 10-12): replace falling and crying with physical action. Milo, carrying the whole pile, charges Tess to get the present back, smashing through the dining-room wall with tables, Ben and Zoe swinging off him, while the clock hits 0:03 and the present slips. Show it in one high wide shot, then an extreme low one.",
+  "beat 12: make Lily's win earned and visible. Echo her beat 4 pose exactly ('Di... di... DIBS ON MILO!'), the whole pile snaps across the room to her, and the three-year-old stands perfectly balanced under all of it, sucking her thumb. Milo, now on top, hands Mom the present at 0:01.",
+  "beat 13: keep 'Now I belong to a three-year-old.' and add the humiliation on screen: she drags him by the ankle in a bib while Tess laughs and Ben takes a photo.",
+  "beats 13-14: the pizza ending just repeats beat 2, and it's unclear who gets stuck to what. End bigger: Lily turns to the window, the whole town outside, takes a huge breath and yells 'DIBS ON THE TOWN!' Cut on the first house ripping loose, with no reaction tail, so it runs straight into 'In this town...'.",
+  "last frame -> frame 0: match the final composition (same low angle, same framing, a huge object crashing down from the top) to the opening shot so the replay is seamless.",
+  "camera: add two real overhead shots of the growing pile (beats 6 and 10) with furniture and characters filling the frame, plus one sustained low shot looking up the full stack. Check that the TV, climax and final shots aren't mostly empty floor or ceiling.",
+  "acting: give side characters one distinct running reaction each, not just face swaps: Kai crawls under a table, Zoe films it, Ben complains from the pile, Tess keeps a tally and grins. Mom should physically try to yank items off Milo and get dragged.",
+  "pace: cut to about 120-125 words. Drop the lamp, the second rule and 'We all fell', and give the saved time to the TV suspense and Ben's deadpan line, the two intended laughs."
+ ]
+}
