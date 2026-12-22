@@ -1,0 +1,37 @@
+{
+ "scores": {
+  "hook": 7,
+  "problem": 4,
+  "escalation": 6,
+  "complication": 6,
+  "climax": 6,
+  "reward": 7,
+  "rewatch": 4,
+  "camera": 7,
+  "acting": 7,
+  "comedy_pace": 6
+ },
+ "total": 60,
+ "verdict": "A stranger would stay for the opening monster, but would likely swipe around 5-12 s, when the action drops to a balcony and signs, the hero's transformation is never clearly seen and the sunset threat arrives late; the ending is a fair twist that doesn't loop.",
+ "fixes": [
+  "beat 0: shorten the line to 'In this town, say \"not it\" last, and you turn monster.' Move 'tag someone' to beat 2. This gets the premise out about 2 s sooner.",
+  "beat 0: at frame 0, make one monster face and fist fill the frame in an xclose or close ground shot, with a screaming kid in its grip or flying past the lens. Cut the 'kai high' and wide split that shows two monster poses, so the town doesn't seem to have several monsters before the rule has played out.",
+  "beat 1: cut the introduction and the calm balcony tableau. New line: 'Milo's always last. So I stayed quiet for him.' Kids slap their mouths and yell, with 'NOT IT!' popping one per kid in quick succession. Milo's mouth is opening slowly while Red clamps their own shut and shoves Milo's hand up. Each word gets a new shot.",
+  "beat 1: keep the mayor plaque to under 1 s as a background detail behind the action (statue, sign 'INVENTOR OF NOT IT'), not as its own wide shot on the balcony with nothing happening.",
+  "beat 2: show the transformation on screen. Start with an xclose on Red's face, then Red balloons into the red monster in three scale steps, with clothes ripping and a crash, before the fence gets smashed. Without this, a muted viewer doesn't know the narrator is the monster.",
+  "beat 2: state the stakes by about 8 s: 'BOOM! Tag someone by sunset, or it's forever.' Show the sun visibly dropping and Milo crying while hugging the monster's leg, so the viewer sees what Red loses (Milo would be left alone).",
+  "beat 3: make the sneeze clearly bigger than the fence smash. It should blow the school doors or roof off and send kids, the car and the SUNSET sign past the camera, with one kid splatting on the lens in an xclose.",
+  "beat 4: the three tags are one gag repeated. Make each one bigger: Nora's monster flips the bench, Grandma's monster is twice the size and uproots a tree, then Grandma tags Red back with a slap that sends Red through a wall. Give each monster a distinct silhouette (ponytail, glasses, cane) so the chain reads muted. Add one laugh line in place of the list's last clause, such as 'Grandma tagged me back. GRANDMA!'",
+  "beats 4-5: put a new surprise in the 20-35 s window. Move the Jax betrayal up to start by about 30 s by trimming beat 5 to 'Sunset. Ten seconds.' with a countdown on screen.",
+  "beats 5-13: fix the time of day. The look goes dusk, then golden (beats 6-11), then dusk again, so the sun appears to come back up. Use one steadily darkening progression with the sun visibly lower at each cut.",
+  "beat 6: change the line to 'I reached for Jax.' and drop the 'my best friend' introduction. Show the friendship instead with a matching bracelet or a fist bump that Jax yanks away from.",
+  "beat 8: drop the unexplained cookie, or set it up in beat 1 (Milo offering Red a cookie) so it lands as the reason Red stops. Hold on the monster's huge finger one inch from Milo's nose, with the last sliver of sun behind it, a heartbeat sfx and half a second of near-silence for real suspense.",
+  "beat 9: show why the mayor is fair game: an xclose of the mayor laughing and filming Milo from the balcony or with the trophy, then terror as the monster's shadow covers the mayor. The tag should send the trophy and the mayor crashing into the town hall in the same hit.",
+  "beat 10: cut 'Poof!' on Red as a separate calm close-up. Show Red shrinking back in the foreground while the mayor monster's head bursts through the roof behind, in one low shot, so the reward and the new danger arrive together.",
+  "beat 11: give the climax physical action, not just a yell. The mayor snatches Milo off the ground, Red grabs Milo's legs and pulls in a tug-of-war, then the whole town's shouted 'NOT IT!' blasts the mayor flat. Show Milo yelling it too, finally not last for the first time (xclose, proud face). This pays off beat 1 and sets up the statue.",
+  "beat 12: use a low shot with rubble falling as the statue's stone eyes snap open and the crowd in the foreground turns, then freezes in horror. Milo's victory dance continues obliviously for a beat, which gives a second laugh.",
+  "beat 13: loop it. After 'You're it.', smash to an xclose of Milo swelling into the monster in the same composition, scale and colour as frame 0, with a roar cut off mid-sound, so it runs straight into 'In this town...'. No hold on a reaction after that.",
+  "beats 0 and 13: plant a rewatch detail. The statue's eyes flicker or its stone mouth is visibly still shut in frame 0's background and during each 'NOT IT!', so a second viewing shows it was always going to be last.",
+  "all beats: the script is about 129 words (about 61 s). Trim to about 115 by applying the cuts above, so there is a new picture every 1-2 s and no calm list-reading."
+ ]
+}

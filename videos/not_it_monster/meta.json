@@ -1,0 +1,34 @@
+{
+  "title": "Say NOT IT",
+  "youtube_title": "In this town, the last to say \"not it\" turns monster",
+  "youtube_description": "In this town, the last to say \"not it\" turns monster, till they tag someone.\n\n#roblox #robloxstory #shorts #robloxanimation #notit",
+  "youtube_tags": [
+    "roblox",
+    "roblox story",
+    "roblox animation",
+    "not it",
+    "monster",
+    "tag",
+    "shorts",
+    "in this town"
+  ],
+  "tiktok_caption": "Say NOT IT fast or you turn into a monster 😱 Would you take your brother's place? #roblox #robloxstory #robloxanimation #notit #storytime",
+  "review": {
+    "draft": 55,
+    "final": 60,
+    "verdict": "A stranger would stay for the opening monster, but would likely swipe around 5-12 s, when the action drops to a balcony and signs, the hero's transformation is never clearly seen and the sunset threat arrives late; the ending is a fair twist that doesn't loop."
+  },
+  "claude": {
+    "passes": [
+      "draft",
+      "critic",
+      "final",
+      "score"
+    ],
+    "turns": 36,
+    "minutes": 9.3,
+    "tokens": 3805749,
+    "output_tokens": 78253,
+    "cost_equiv_usd": 2.09
+  }
+}

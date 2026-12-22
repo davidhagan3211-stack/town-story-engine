@@ -78,6 +78,14 @@ PROPS = {
     "cake":         dict(size=(3.4, 3.4, 3.0)),
     "balloon_yellow": dict(size=(1.6, 1.6, 5.0)),
     "scissors":     dict(size=(0.5, 1.6, 0.15), hand=True),
+    "fence_panel":  dict(size=(4.0, 0.4, 3.1)),
+    "townhall":     dict(size=(15.0, 4.6, 9.0)),
+    "townhall_roof": dict(size=(12.0, 12.0, 5.4)),
+    "balcony":      dict(size=(6.0, 3.0, 7.6)),
+    "toy_car":      dict(size=(4.0, 6.0, 3.2)),
+    "park_bench":   dict(size=(5.2, 1.8, 3.3)),
+    "sunball":      dict(size=(5.2, 5.2, 0.2)),
+    "trophy":       dict(size=(1.2, 1.2, 1.8), hand=True),
 }
 HAND = {k for k, v in PROPS.items() if v.get("hand")}
 

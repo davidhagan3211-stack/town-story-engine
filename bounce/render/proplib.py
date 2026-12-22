@@ -656,12 +656,73 @@ def scissors(k):
     k.torus(0.16, 0.04, (-0.16, -0.25, 0.06), "#ef4444", seg=14, ring=6)
 
 
+def fence_panel(k):
+    """One section of a white school fence (made to be smashed and thrown about)."""
+    for x in (-1.6, -0.8, 0.0, 0.8, 1.6):
+        k.box((0.4, 0.2, 2.8), (x, 0.0, 1.4), "#f8fafc", bevel=0.08)
+        k.cyl(0.28, 0.35, (x, 0.0, 2.95), "#f8fafc", r2=0.01, sides=4, bevel=0.0)
+    for z in (0.8, 2.1):
+        k.box((4.0, 0.16, 0.28), (0.0, -0.1, z), "#e2e8f0", bevel=0.04)
+
+
+def townhall(k):
+    """The town hall front (roof is its own prop, so it can be blown off)."""
+    k.box((14.0, 3.0, 9.0), (0, 0, 4.5), "#e7d3b0", bevel=0.2)
+    for x in (-5.4, -2.7, 2.7, 5.4):
+        k.cyl(0.5, 8.0, (x, 1.8, 4.0), "#f8fafc", sides=16)
+    k.box((3.0, 0.2, 4.6), (0, 1.55, 2.3), "#7c2d12", bevel=0.1)
+    k.box((15.0, 4.6, 0.7), (0, 0.5, 8.7), "#f1e3c6", bevel=0.15)
+    for x in (-4.0, 4.0):
+        k.box((1.8, 0.15, 1.8), (x, 1.56, 5.6), "#60a5fa", bevel=0.08)
+
+
+def townhall_roof(k):
+    k.cyl(8.4, 3.2, (0, 0, 1.6), "#b91c1c", rot=(0, 0, 45), r2=0.6, sides=4, bevel=0.1)
+    k.box((0.3, 0.3, 2.4), (0, 0, 4.2), "#475569")
+    k.box((1.6, 0.12, 1.0), (0.85, 0, 4.9), "#facc15")
+
+
+def balcony(k):
+    """A railed balcony on two posts; its floor is 6 studs up."""
+    for x in (-2.4, 2.4):
+        k.box((0.6, 0.6, 5.6), (x, -0.8, 2.8), "#cbd5e1", bevel=0.1)
+    k.box((6.0, 3.0, 0.5), (0, 0, 5.75), "#e2e8f0", bevel=0.12)
+    for x in (-2.8, -1.9, -0.95, 0.0, 0.95, 1.9, 2.8):
+        k.box((0.18, 0.18, 1.4), (x, 1.35, 6.7), "#334155", bevel=0.04)
+    k.box((6.0, 0.3, 0.25), (0, 1.35, 7.45), "#334155", bevel=0.06)
+
+
+def toy_car(k):
+    k.box((3.4, 6.0, 1.4), (0, 0, 1.3), "#2563eb", bevel=0.4)
+    k.box((3.0, 3.0, 1.3), (0, -0.3, 2.55), "#bfdbfe", bevel=0.4)
+    for x in (-1.7, 1.7):
+        for y in (-2.0, 2.0):
+            k.cyl(0.75, 0.6, (x, y, 0.75), "#111827", rot=(0, 90, 0), sides=16)
+
+
+def park_bench(k):
+    for x in (-2.2, 2.2):
+        k.box((0.35, 1.4, 1.5), (x, 0, 0.75), "#334155")
+    k.box((5.2, 1.6, 0.3), (0, 0, 1.6), "#b45309", bevel=0.08)
+    k.box((5.2, 0.3, 1.4), (0, -0.8, 2.6), "#b45309", bevel=0.08)
+
+
+def sunball(k):
+    k.sphere(2.6, (0, 0, 0), "#ff8a1f", emit=4.0)
+
+
+def trophy(k):
+    k.box((0.8, 0.8, 0.35), (0, 0, 0.18), "#3f2d20")
+    k.cyl(0.12, 0.6, (0, 0, 0.65), "#facc15", sides=10)
+    k.cyl(0.25, 0.9, (0, 0, 1.35), "#facc15", r2=0.6, sides=16, rough=0.25)
+
+
 BUILDERS = {name: fn for name, fn in globals().items() if callable(fn) and name in (
     "controller mug knife soda toothbrush ticket remote remote_floor cookie pizza_slice homework homework_desk lamp "
     "lamp_broken mud cookie_jar plates_broken plate_stack tray pizza_box nest night_light console skateboard bike "
     "swing_set bleachers stairs marker clippers pool_noodle oven_mitt mailbag microphone soccer_ball cereal_bowl wedding_arch "
     "rocking_chair shelf_photo sandbox slide jungle_gym exam_bed medical_cabinet maze_door maze_slab door_leaf "
-    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon balloon_bunch balloon cake balloon_yellow scissors").split()}
+    "statue_broken puddle fallen_slab map_paper map_stack map_pile pizza_box_open finish_ribbon balloon_bunch balloon cake balloon_yellow scissors fence_panel townhall townhall_roof balcony toy_car park_bench sunball trophy").split()}
 
 
 def build(name, parent=None):

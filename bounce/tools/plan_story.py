@@ -702,6 +702,18 @@ def build_beat(plan, i):
                 done = U.hold_ropes(a, done)
             SI.sit_idle(a, done, at(d["until"]) if "until" in d else dur)
             reactions.append((t, a))
+        elif verb == "upturned":                     # {"x", "y", "z"}: flung onto something, on the back, legs in air
+            U.lie(a, t, d.get("x", a.value("root.x", t)), d.get("y", a.value("root.y", t)), d.get("z", 0.0),
+                  d.get("yaw", 180.0), face=d.get("face", "dizzy"))
+            a.move(t + 0.45, 0.2, {"lleg.swing": 105.0, "rleg.swing": 75.0, "lleg.raise": 18.0, "rleg.raise": 18.0},
+                   ease="smooth")
+        elif verb == "reappear":                     # visible again after "hide" (keeps the earlier visibility)
+            a.show(t, True)
+            S.effect(t, "sparkle", pos=(a.value("root.x", t), a.value("root.y", t), 2.5), n=5, area=1.5)
+        elif verb == "boom":                         # {"x", "y", "radius"}: a shockwave ring + dust on the ground
+            px, py = d.get("x", a.value("root.x", t)), d.get("y", a.value("root.y", t))
+            S.effect(t, "impact", pos=(px, py, 0.05), style="ground", radius=d.get("radius", 6.0))
+            S.effect(t, "dust", pos=(px, py, 0.0), n=18, spread=6.0)
         elif verb == "stand":
             SI.stand_up(a, t, face=d.get("face"))
         elif verb in ("lie", "sleep"):              # {"x", "y", "z" (bed top 2.5), "yaw"} or {"on": "bed"}
