@@ -1,4 +1,4 @@
-# What our real YouTube numbers say (2026-12-21)
+# What our real YouTube numbers say (2026-12-24)
 
 Built by code (bot/retention.py, no AI pass); read by pick.py, write_prompt.md and the critic. Goals: fewer swipe-aways, higher % viewed, completion, rewatches.
 ## Lessons for the next stories
@@ -29,18 +29,22 @@ User's directives (2026-12-09, from the Height Thief review), keep every earlier
 
 ### When a pattern may become a permanent rule
 
-Judged videos so far: 14 (>= 100 views, >= 2 days old). A pattern seen here becomes a permanent creative rule only when it holds in >= 3 judged videos in the same direction, in two retention reports, with >= 12 judged videos on the channel, and the user agrees. Until then it is a hypothesis: use it, but never as a rule.
+Judged videos so far: 17 (>= 100 views, >= 2 days old). A pattern seen here becomes a permanent creative rule only when it holds in >= 3 judged videos in the same direction, in two retention reports, with >= 12 judged videos on the channel, and the user agrees. Until then it is a hypothesis: use it, but never as a rule.
 
 ## New videos vs the baseline (68 % viewed, 46 % completion; set 2026-12-08)
 
 - The Tattle Count: ❌ below: 56 % viewed (-12 pts), 40 % completion (-6 pts)
-- Lights Out: waiting for data (0 views; judged at >= 100 views and 2 days old)
+- Lights Out: ❌ below: 52 % viewed (-16 pts), 30 % completion (-17 pts)
 - The Promise Door: ✅ above: 89 % viewed (+21 pts), 60 % completion (+14 pts)
 - Height Thief: ❌ below: 50 % viewed (-18 pts), 27 % completion (-20 pts)
 - Golden Compliments: ❌ below: 65 % viewed (-3 pts), 42 % completion (-4 pts)
 - It Wasn't Me: ❌ below: 42 % viewed (-26 pts), 19 % completion (-27 pts)
-- Birthday Lift: ❌ below: 38 % viewed (-30 pts), 17 % completion (-29 pts)
-- Sorry Echo: waiting for data (0 views; judged at >= 100 views and 2 days old)
+- Birthday Lift: ❌ below: 38 % viewed (-30 pts), 17 % completion (-30 pts)
+- Sorry Echo: ❌ below: 54 % viewed (-14 pts), 23 % completion (-23 pts)
+- Too Bright: waiting for data (0 views; judged at >= 100 views and 2 days old)
+- Blame Swap: waiting for data (0 views; judged at >= 100 views and 2 days old)
+- Never Yell DIBS: waiting for data (0 views; judged at >= 100 views and 2 days old)
+- Say NOT IT: waiting for data (0 views; judged at >= 100 views and 2 days old)
 
 ## Where recent videos lost viewers
 
@@ -61,44 +65,56 @@ Judged videos so far: 14 (>= 100 views, >= 2 days old). A pattern seen here beco
 - at 8.9 s it lost 6 % of the remaining viewers: beat 2 "The lunch lady, a stern giant named Mrs. Grumble, rolled him out like a decoration." (set cafeteria; shots medium/chest, close/chest, medium/ground; actions ben:pose, lady:face, lady:pose)
 - at 14.6 s it lost 4 % of the remaining viewers: beat 4 "Then my little sister Zoe tugged my sleeve." (set cafeteria; shots medium/chest, close/chest; actions zoe:walk, zoe:face, leo:face, leo:turn)
 ### Heavy Hugs (videos/hug_heavy_maze/): at or above the channel average
-- at 5.7 s it lost 5 % of the remaining viewers: beat 2 "Hug your dad? Thud. Another inch." (set park; shots medium/chest, close/chest; actions red:hug, red:sink, red:face, dad:face)
-- at 7.8 s it lost 5 % of the remaining viewers: beat 3 "But there's a second rule. A hug given back splits the weight in half." (set park; shots medium/chest, medium/chest, close/chest; actions red:hug, red:sink, nora:sink, red:face, nora:face)
-- at 68.1 s it lost 4 % of the remaining viewers: beat 25 "In this town, every hug makes you heavier. So we all hug." (set park; shots medium/chest, medium/chest; actions red:hug, red:face, red:sink)
+- at 5.6 s it lost 5 % of the remaining viewers: beat 2 "Hug your dad? Thud. Another inch." (set park; shots medium/chest, close/chest; actions red:hug, red:sink, red:face, dad:face)
+- at 7.7 s it lost 5 % of the remaining viewers: beat 3 "But there's a second rule. A hug given back splits the weight in half." (set park; shots medium/chest, medium/chest, close/chest; actions red:hug, red:sink, nora:sink, red:face, nora:face)
+- at 67.6 s it lost 4 % of the remaining viewers: beat 25 "In this town, every hug makes you heavier. So we all hug." (set park; shots medium/chest, medium/chest; actions red:hug, red:face, red:sink)
 ### Golden Compliments (videos/compliment_gold_rush/): at or above the channel average
 - at 8.8 s it lost 5 % of the remaining viewers: beat 2 "Suddenly everyone complimented everyone. Nice hat! Clunk. Great shirt! Clunk." (set park; shots medium/ground, close/chest, close/ground, xclose/chest; actions kai:pose, lily:pose, lily:pose, theo:pose, leo:face, leo:pose)
 - at 1.8 s it lost 5 % of the remaining viewers: beat 0 "In this town, every compliment turns you into solid gold." (set school_front; shots close/ground, xclose/chest, wide/high; actions mia:drop, mia:pose, mia:pose, leo:face, leo:pose, nora:face, nora:hop)
 - at 7.0 s it lost 4 % of the remaining viewers: beat 1 "Mia was my best friend. Now Mayor Greed slammed down a bag of cash. Ten thousand per statue!" (set school_front; shots close/chest, medium/ground, xclose/chest; actions mia:pose, leo:face, mayor:hold, mayor:walk, mayor:face, mayor:pose, leo:hop, leo:face,)
-### Fading Out (videos/brag_see_through/): completion: 0.36 vs channel 0.41; rewatch (estimate): 0.31 vs channel 0.36
+### Fading Out (videos/brag_see_through/): completion: 0.36 vs channel 0.39; rewatch (estimate): 0.31 vs channel 0.33
 - at 2.1 s it lost 5 % of the remaining viewers: beat 0 "In this town, every brag makes you a little see-through." (set school_hall; shots wide/ground, medium/chest, close/chest; actions red:run, red:face, red:pose, red:turn, ben:face, mia:face)
 - at 2.8 s it lost 4 % of the remaining viewers: beat 1 "I'm Red, and I brag about everything." (set school_hall; shots medium/chest, close/chest; actions red:face, red:pose, mia:nod)
 - at 5.5 s it lost 4 % of the remaining viewers: beat 2 "I'm the fastest kid in school. Fade." (set school_hall; shots wide/ground, medium/chest; actions red:run, red:face, ben:look, ben:face, red:pose)
-### In this town, laughing at a fall costs one second (videos/fall_clock/): completion: 0.36 vs channel 0.41; rewatch (estimate): 0.31 vs channel 0.36
+### In this town, laughing at a fall costs one second (videos/fall_clock/): completion: 0.36 vs channel 0.39; rewatch (estimate): 0.31 vs channel 0.33
 - at 1.8 s it lost 6 % of the remaining viewers: beat 0 "In this town, laughing at a fall costs one second of life." (set playground; shots wide/ground, medium/chest, wide/chest; actions ben:run, ben:face, ben:fall, zoe:face, zoe:point, kai:face)
 - at 8.9 s it lost 4 % of the remaining viewers: beat 4 "Me? I'm Red, the clumsiest kid in school." (set school_front; shots medium/chest, close/chest, wide/chest; actions red:wave, red:face, red:face, red:pose)
 - at 5.4 s it lost 4 % of the remaining viewers: beat 2 "Trip on the stairs? Ha. Minus one second." (set school_hall; shots wide/chest, medium/ground, wide/chest, wide/chest; actions ben:run, ben:face, ben:fall, zoe:face, zoe:point)
-### The Tattle Count (videos/tattle_number_forehead/): average % viewed: 55.61 vs channel 63.61; rewatch (estimate): 0.29 vs channel 0.36
+### The Tattle Count (videos/tattle_number_forehead/): average % viewed: 55.61 vs channel 61.96; rewatch (estimate): 0.29 vs channel 0.33
 - at 2.3 s it lost 5 % of the remaining viewers: beat 0 "In this town, every tattle adds a number to your forehead." (set cafeteria; shots medium/chest, wide/chest, close/high; actions ben:run, ben:face, zoe:face, zoe:point, lady:face)
 - at 5.3 s it lost 5 % of the remaining viewers: beat 2 "Zoe tattles all day long. Her number is six." (set cafeteria; shots medium/chest, close/chest; actions zoe:face, zoe:wave, lady:face, kai:face)
 - at 15.9 s it lost 4 % of the remaining viewers: beat 5 "Nobody ever does that. Why take the blame, when you can just tell?" (set cafeteria; shots medium/chest, medium/chest; actions zoe:pose, ben:pose)
-### Picked Last (videos/reflection_pick/): average % viewed: 55.37 vs channel 63.61; completion: 0.37 vs channel 0.41; rewatch (estimate): 0.30 vs channel 0.36
+### The Door Nobody Sees (videos/phone_dinner_door/): average % viewed: 58.04 vs channel 61.96; rewatch (estimate): 0.25 vs channel 0.33
+- at 6.2 s it lost 6 % of the remaining viewers: beat 2 "I just scroll my phone." (set dining_room; shots close/chest; actions red:hold, red:face, mom:face)
+- at 6.9 s it lost 3 % of the remaining viewers: beat 3 "Pop! A glowing door appeared beside the table." (set dining_room; shots medium/chest; actions red:hold, red:face, red:jump)
+- at 2.1 s it lost 3 % of the remaining viewers: beat 0 "In this town, ignoring Mom opens a door only you can see." (set dining_room; shots medium/chest, close/chest; actions red:hold, red:face, mom:face, mom:point, red:jump, red:face)
+### Picked Last (videos/reflection_pick/): average % viewed: 55.27 vs channel 61.96; rewatch (estimate): 0.30 vs channel 0.33
 - at 6.4 s it lost 7 % of the remaining viewers: beat 3 "Mia. Kai. Zoe. Nora. Everyone. Then me. Last." (set playground; shots wide/chest, medium/chest, close/chest; actions mia:walk, kai:walk, zoe:walk, nora:walk, red:face, red:pose)
 - at 5.6 s it lost 6 % of the remaining viewers: beat 2 "At recess, two captains picked teams." (set playground; shots medium/chest, medium/chest; actions ben:face, dex:face, ben:point, dex:point, red:face)
-- at 8.7 s it lost 5 % of the remaining viewers: beat 4 "I looked down at the puddle. My reflection waved. I never waved." (set playground; shots medium/high, medium/chest, close/chest; actions red:face, red:pose, refl:show, refl:face, refl:wave, red:face)
-### Stuck Feet (videos/cut_line_baseplate/): average % viewed: 54.73 vs channel 63.61; completion: 0.37 vs channel 0.41; rewatch (estimate): 0.26 vs channel 0.36
+- at 8.8 s it lost 5 % of the remaining viewers: beat 4 "I looked down at the puddle. My reflection waved. I never waved." (set playground; shots medium/high, medium/chest, close/chest; actions red:face, red:pose, refl:show, refl:face, refl:wave, red:face)
+### Stuck Feet (videos/cut_line_baseplate/): average % viewed: 54.65 vs channel 61.96; completion: 0.37 vs channel 0.39; rewatch (estimate): 0.26 vs channel 0.33
 - at 7.1 s it lost 6 % of the remaining viewers: beat 2 "I'm Red, and I was starving, so I squeezed in ahead of Kai." (set cafeteria; shots medium/chest, medium/chest, medium/chest; actions red:face, red:walk, red:turn, kai:face, kai:pose)
 - at 5.0 s it lost 5 % of the remaining viewers: beat 1 "Friday lunch. The cafeteria line was a mile long." (set cafeteria; shots wide/chest, medium/chest, wide/chest; actions lady:hold)
 - at 2.1 s it lost 5 % of the remaining viewers: beat 0 "In this town, cutting in line glues your feet down forever." (set cafeteria; shots medium/ground, medium/ground, close/ground; actions red:run, red:face, red:turn, red:sink, red:face, kai:face, zoe:face, lady:hold)
-### Height Thief (videos/bragging_height_swap/): average % viewed: 50.27 vs channel 63.61; completion: 0.27 vs channel 0.41; rewatch (estimate): 0.25 vs channel 0.36
+### Lights Out (videos/bedtime_teacher/): average % viewed: 51.67 vs channel 61.96; completion: 0.30 vs channel 0.39; rewatch (estimate): 0.21 vs channel 0.33
+- at 6.7 s it lost 5 % of the remaining viewers: beat 2 "Pop! A stern teacher stood right behind me, marking my homework in red pen." (set bedroom; shots medium/chest, close/chest; actions red:hold, teacher:pop, red:face, teacher:hold, teacher:face, red:look)
+- at 15.8 s it lost 4 % of the remaining viewers: beat 5 "One more minute later, pop! Another teacher. Another red pen." (set bedroom; shots medium/chest, medium/chest, close/chest; actions teacher:hold, t2:pop, t2:hold, t2:face, red:face)
+- at 21.6 s it lost 4 % of the remaining viewers: beat 7 "Then the whole house shook. Every teacher takes one room away from the house." (set bedroom; shots close/chest, wide/chest, medium/high; actions t4:pop, red:face, red:pose, teacher:face, t2:face, t3:face)
+### Height Thief (videos/bragging_height_swap/): average % viewed: 50.27 vs channel 61.96; completion: 0.27 vs channel 0.39; rewatch (estimate): 0.25 vs channel 0.33
 - at 5.2 s it lost 7 % of the remaining viewers: beat 2 "I bragged about the sleigh contest. Pip shrank to my boot." (set north_pole; shots close/ground, xclose/ground; actions red:pose, red:face, red:pose, pip:sink, pip:face, pip:hop)
 - at 20.1 s it lost 4 % of the remaining viewers: beat 8 "Left, right, left." (set north_pole; shots medium/ground, close/chest; actions santa:walk, santa:face, red:face)
 - at 8.0 s it lost 4 % of the remaining viewers: beat 3 "Nora gasped. She was next. Please stop, she whispered." (set north_pole; shots close/chest, wide/ground, xclose/chest; actions nora:shock, nora:face, nora:pose, nora:face, red:face, red:pose)
-### It Wasn't Me (videos/wasnt_me_arrow/): average % viewed: 42.49 vs channel 63.61; completion: 0.19 vs channel 0.41; rewatch (estimate): 0.18 vs channel 0.36
+### Sorry Echo (videos/sorry_echo/): average % viewed: 54.01 vs channel 61.96; completion: 0.23 vs channel 0.39; rewatch (estimate): 0.18 vs channel 0.33
+- at 7.1 s it lost 8 % of the remaining viewers: beat 1 "I bumped Nora's tray. "Sorry!" Pop. "SORRY!" A second me, screaming." (set cafeteria; shots medium/chest, close/chest, medium/ground, close/high; actions red:face, red:walk, nora:face, nora:hop, red:face, red:pose, clone1:drop, clo)
+- at 64.9 s it lost 6 % of the remaining viewers: beat 14 "In this town, one sorry is plenty. Trust me, I counted. Sorry." (set cafeteria; shots wide/high, medium/ground, close/chest, close/ground; actions nora:hold, red:face, nora:face, red:face, nora:hop, nora:face, clone1:show, cl)
+- at 5.6 s it lost 4 % of the remaining viewers: beat 0 "In this town, every time you say sorry, a clone of you says it louder." (set cafeteria; shots xclose/ground, close/ground, close/chest, medium/ground, wide/top; actions clone1:face, clone1:pose, red:face, red:jump, red:pose, nora:fac)
+### It Wasn't Me (videos/wasnt_me_arrow/): average % viewed: 42.49 vs channel 61.96; completion: 0.19 vs channel 0.39; rewatch (estimate): 0.18 vs channel 0.33
 - at 7.7 s it lost 9 % of the remaining viewers: beat 1 "His ball smashed Dad's garage glass. "It wasn't me!" he lied. Dad's face turned purple. Mom's birthday party started in " (set driveway; shots close/chest, close/ground, close/ground, wide/chest; actions leo:face, dad:pose, mom:pose, leo:pose)
 - at 22.4 s it lost 5 % of the remaining viewers: beat 4 "Leo sprinted away. Honk! Honk! Neighbors laughed and pointed. The mailman fainted. Letters scattered everywhere. Kids ch" (set driveway; shots medium/ground, close/chest, wide/high, close/chest; actions leo:run, leo:face, lily:pose, theo:pose, fogg:hold, fogg:fall, lily:point, theo:)
 - at 12.3 s it lost 5 % of the remaining viewers: beat 2 "The arrow yanked him off his feet. Honk! He blamed his sister. The arrow swelled bigger." (set driveway; shots wide/ground, wide/high, medium/ground; actions leo:fall, leo:get_up, leo:pose, leo:point)
-### Birthday Lift (videos/birthday_balloon_lift/): average % viewed: 37.94 vs channel 63.61; completion: 0.17 vs channel 0.41; rewatch (estimate): 0.15 vs channel 0.36
+### Birthday Lift (videos/birthday_balloon_lift/): average % viewed: 37.92 vs channel 61.96; completion: 0.17 vs channel 0.39; rewatch (estimate): 0.15 vs channel 0.33
 - at 5.2 s it lost 9 % of the remaining viewers: beat 0 "In this town, forget a birthday and a balloon lifts you higher. Sam forgot Lily's." (set driveway; shots xclose/ground, wide/chest, close/chest, medium/ground, close/chest, close/ground; actions sam:pose, sam:fly, sam:hop, lily:pose, jake:pose, )
-- at 11.8 s it lost 8 % of the remaining viewers: beat 1 "No cake. Snap! The lamp ripped loose. No card. Boing! No candles. Crash! His head punched through the ceiling." (set dining_room; shots medium/ground, close/ground, close/chest, wide/chest, medium/ground, close/high, close/chest, medium/ground; actions sam:hold, sam:face, )
+- at 11.8 s it lost 7 % of the remaining viewers: beat 1 "No cake. Snap! The lamp ripped loose. No card. Boing! No candles. Crash! His head punched through the ceiling." (set dining_room; shots medium/ground, close/ground, close/chest, wide/chest, medium/ground, close/high, close/chest, medium/ground; actions sam:hold, sam:face, )
 - at 21.0 s it lost 4 % of the remaining viewers: beat 2 "Forty balloons dragged him over the park. A kid grabbed his shoe. Dad grabbed the kid. Mom screamed." (set park; shots wide/high, close/chest, close/ground, close/ground, medium/ground, close/chest; actions sam:hold, sam:face, jake:pose, jake:hold, theo:pose, the)
 
 ## The numbers (best first)
@@ -107,17 +123,20 @@ Exact from YouTube: views, avg % viewed. Derived from the retention curve (audie
 
 | video | views | avg % viewed | completion | engaged share (loops lower it; not swipe-away) | watch ratio at 3 s (incl. replays) | rewatch (estimate) | vs similar videos | biggest loss (beat: line) |
 |---|---|---|---|---|---|---|---|---|
-| Complaint Elves | 1095 | 85 % | 65 % | 36 % | 1.44 | 0.58 | 0.72 | 5.5 s, beat 2: "Brr, it's freezing!" Boing. My ears went pointy. |
+| Complaint Elves | 1099 | 85 % | 65 % | 36 % | 1.44 | 0.58 | 0.72 | 5.5 s, beat 2: "Brr, it's freezing!" Boing. My ears went pointy. |
 | The Promise Door | 1212 | 89 % | 60 % | 46 % | 1.44 | 0.53 | 0.66 | 5.9 s, beat 1: At the doctor's office, my little sister Lily was shaking like a leaf. |
 | Gold Teeth | 1648 | 80 % | 58 % | 60 % | 1.37 | 0.53 | 0.68 | 1.8 s, beat 0: In this town, every broken promise turns one of your teeth gold. |
 | Don't Whisper | 1233 | 79 % | 55 % | 42 % | 1.41 | 0.54 | 0.64 | 5.7 s, beat 1: Ben whispered his lunch order. Click. Frozen mid-sentence. |
-| Heavy Hugs | 1748 | 75 % | 49 % | n/a | 1.23 | 0.34 | 0.67 | 5.7 s, beat 2: Hug your dad? Thud. Another inch. |
-| Golden Compliments | 1871 | 65 % | 42 % | 59 % | 1.23 | 0.40 | 0.65 | 8.8 s, beat 2: Suddenly everyone complimented everyone. Nice hat! Clunk. Great shirt! |
+| Heavy Hugs | 1750 | 75 % | 48 % | 45 % | 1.23 | 0.34 | 0.67 | 5.6 s, beat 2: Hug your dad? Thud. Another inch. |
+| Golden Compliments | 1896 | 65 % | 42 % | 59 % | 1.23 | 0.40 | 0.65 | 8.8 s, beat 2: Suddenly everyone complimented everyone. Nice hat! Clunk. Great shirt! |
 | Fading Out | 1217 | 61 % | 36 % | 41 % | 1.15 | 0.31 | 0.48 | 2.1 s, beat 0: In this town, every brag makes you a little see-through. |
 | In this town, laughing at a fall costs one second | 2344 | 61 % | 36 % | 59 % | 1.11 | 0.31 | 0.48 | 1.8 s, beat 0: In this town, laughing at a fall costs one second of life. |
 | The Tattle Count | 1100 | 56 % | 40 % | 37 % | 1.12 | 0.29 | 0.55 | 2.3 s, beat 0: In this town, every tattle adds a number to your forehead. |
-| Picked Last | 1306 | 55 % | 37 % | 40 % | 1.15 | 0.30 | 0.66 | 6.4 s, beat 3: Mia. Kai. Zoe. Nora. Everyone. Then me. Last. |
-| Stuck Feet | 1348 | 55 % | 37 % | 44 % | 1.09 | 0.26 | 0.51 | 7.1 s, beat 2: I'm Red, and I was starving, so I squeezed in ahead of Kai. |
+| The Door Nobody Sees | 1343 | 58 % | 38 % | 46 % | 1.14 | 0.25 | 0.62 | 6.2 s, beat 2: I just scroll my phone. |
+| Picked Last | 1307 | 55 % | 37 % | 40 % | 1.14 | 0.30 | 0.66 | 6.4 s, beat 3: Mia. Kai. Zoe. Nora. Everyone. Then me. Last. |
+| Stuck Feet | 1351 | 55 % | 37 % | 44 % | 1.09 | 0.26 | 0.51 | 7.1 s, beat 2: I'm Red, and I was starving, so I squeezed in ahead of Kai. |
+| Lights Out | 1193 | 52 % | 30 % | 46 % | 1.09 | 0.21 | 0.47 | 6.7 s, beat 2: Pop! A stern teacher stood right behind me, marking my homework in red |
 | Height Thief | 1489 | 50 % | 27 % | 57 % | 1.16 | 0.25 | 0.52 | 5.2 s, beat 2: I bragged about the sleigh contest. Pip shrank to my boot. |
+| Sorry Echo | 1302 | 54 % | 23 % | 70 % | 1.14 | 0.18 | 0.53 | 7.1 s, beat 1: I bumped Nora's tray. "Sorry!" Pop. "SORRY!" A second me, screaming. |
 | It Wasn't Me | 1118 | 42 % | 19 % | 68 % | 1.11 | 0.18 | 0.43 | 7.7 s, beat 1: His ball smashed Dad's garage glass. "It wasn't me!" he lied. Dad's fa |
-| Birthday Lift | 1350 | 38 % | 17 % | 66 % | 1.14 | 0.15 | 0.53 | 5.2 s, beat 0: In this town, forget a birthday and a balloon lifts you higher. Sam fo |
+| Birthday Lift | 1375 | 38 % | 17 % | 65 % | 1.14 | 0.15 | 0.53 | 5.2 s, beat 0: In this town, forget a birthday and a balloon lifts you higher. Sam fo |
