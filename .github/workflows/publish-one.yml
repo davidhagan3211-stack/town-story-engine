@@ -1,0 +1,21 @@
+# Publishes one approved video, only when publish/request.json changes. Has no schedule and never makes a video.
+name: publish-one
+on:
+  push:
+    branches: [publish-well-see]
+    paths: ["publish/request.json"]
+permissions:
+  contents: read
+concurrency: {group: publish-one, cancel-in-progress: false}
+jobs:
+  publish:
+    if: github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 publish/publish_one.py
